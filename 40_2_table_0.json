@@ -1,0 +1,740 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2 : 1",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard. ",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": " Ir[(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%",
+                        "Idt": " PC1",
+                        "other_info": "Eᴛ = 61.8 kcal mol⁻¹"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LED (427 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard. ",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t",
+                "light_condition": "blue LED (427 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "PC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "In the dark",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard. ",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "PC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "150 °C",
+                "light_condition": "In the dark",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "51%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.3 : 1",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Xanthone",
+                        "amount": "5 mol%",
+                        "Idt": "PC2",
+                        "other_info": "Eᴛ = 74 kcal mol⁻¹"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LED (370 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "25%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2 : 1",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "Idt": "PC3",
+                        "other_info": "Eᴛ = 58.1 kcal mol⁻¹"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LED (427 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "30%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2 : 1",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[(ppy)₂bpy]PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "PC4",
+                        "other_info": "Eᴛ = 53.1 kcal mol⁻¹"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LED (427nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5 : 1",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "5 mol%",
+                        "Idt": "PC5",
+                        "other_info": "Eᴛ = 53 kcal mol⁻¹"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LED (427 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "45%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2 : 1",
+                "other_info": "Ar = 4-FC₆H₄\nYield and endo : exo ratio of 3 were determined by ¹H NMR analysis by using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 4-FC₆H₄",
+                "SMILES": "C((=O)C)C1=CC2CC([H])(C3=CC=C(F)C=C3)C1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[(ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%",
+                        "Idt": " PC6",
+                        "other_info": "Eᴛ = 49.2 kcal mol⁻¹"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LED (427 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "40_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

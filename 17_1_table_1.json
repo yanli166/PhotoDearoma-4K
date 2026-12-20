@@ -1,0 +1,769 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = H",
+                "SMILES": "O=CC1=CC2=C(C=CC=C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = H\nThe ee was determined by chiral-phase HPLC analysis.   ",
+                "SMILES": "[H]C12C3=C(C=CC=C3)C3=CC=CC=C3C1(C=O)C(C)(C)C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂ ",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-Me;Y = 6-CF₃",
+                "SMILES": "CC1=CC2=C(C=C1)C=C(C=O)C1=CC=C(C(F)(F)F)C=C12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-Me;Y = 6-CF₃\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "CC1=CC2=C(C=C1)C1([H])C(C)(C)C(C)(C)C1(C=O)C1=CC=C(C(F)(F)F)C=C21"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-F;Y = 6-CF₃",
+                "SMILES": "FC(F)(F)C1=CC=C2C(C=O)=CC3=C(C=C(F)C=C3)C2=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "96%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-F;Y = 6-CF₃\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "FC(F)(F)C1=CC=C2C(=C1)C1=C(C=CC(F)=C1)C1([H])C(C)(C)C(C)(C)C21C=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 2-Me;Y = H",
+                "SMILES": "CC1=CC2=C(C=C1)C1=CC=CC=C1C(C=O)=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "The olefin",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 2-Me;Y = H\nThe ee was determined by chiral-phase HPLC analysis.   ",
+                "SMILES": "CC1=CC2=C(C=C1)C1=CC=CC=C1C1(C=O)C(C)(C)C(C)(C)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 2-Cl;Y = H",
+                "SMILES": "O=CC1=CC2=C(C=CC(Cl)=C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "89%",
+                "enantiomeric_excess": "88%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 2-Cl;Y = H\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "[H]C12C3=C(C=CC(Cl)=C3)C3=CC=CC=C3C1(C=O)C(C)(C)C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-F;Y = H",
+                "SMILES": "O=CC1=CC2=C(C=C(F)C=C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-F;Y = H\nThe ee was determined by chiral-phase HPLC analysis.   ",
+                "SMILES": "[H]C12C3=C(C=C(F)C=C3)C3=CC=CC=C3C1(C=O)C(C)(C)C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂ ",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-Me;Y = H",
+                "SMILES": "CC1=CC2=C(C=C1)C=C(C=O)C1=CC=CC=C12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 3-Me;Y = H\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "CC1=CC2=C(C=C1)C1([H])C(C)(C)C(C)(C)C1(C=O)C1=CC=CC=C21"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "catalysts": [
+                    {
+                        "content": "",
+                        "Idt": "3c",
+                        "amount": "20 mol%",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = 5-Me",
+                "SMILES": "CC1=C2C(=CC=C1)C(C=O)=CC1=C2C=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = 5-Me\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "CC1=C2C3=C(C=CC=C3)C3([H])C(C)(C)C(C)(C)C3(C=O)C2=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = 6-CF₃",
+                "SMILES": "FC(F)(F)C1=CC=C2C(C=O)=CC3=C(C=CC=C3)C2=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "92%",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = 6-CF₃\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "FC(F)(F)C1=CC=C2C(=C1)C1=C(C=CC=C1)C1([H])C(C)(C)C(C)(C)C21C=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "catalysts": [
+                    {
+                        "content": "",
+                        "Idt": "3c",
+                        "amount": "20 mol%",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = 6-F",
+                "SMILES": "O=CC1=CC2=C(C=CC=C2)C2=CC(F)=CC=C12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "The olefin",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "82%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H;Y = 6-F\nThe ee was determined by chiral-phase HPLC analysis.",
+                "SMILES": "[H]C12C3=C(C=CC=C3)C3=CC(F)=CC=C3C1(C=O)C(C)(C)C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "20 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 2-Me;Y = 6-CF₃",
+                "SMILES": "CC1=CC2=C(C=C1)C1=CC(C(F)(F)F)=CC=C1C(C=O)=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "30 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "89%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = 2-Me;Y = 6-CF₃\nThe ee was determined by chiral-phase HPLC analysis. ",
+                "SMILES": "CC1=CC2=C(C=C1)C1=CC(C(F)(F)F)=CC=C1C1(C=O)C(C)(C)C(C)(C)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3c"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "λ = 457 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "17_1_table_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

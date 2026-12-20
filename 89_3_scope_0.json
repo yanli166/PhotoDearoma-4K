@@ -1,0 +1,2069 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=C(Br)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3g",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\n Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=C(Br)C=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(N1CCOCC1)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3h",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CC(C)(C)C1=CC2C(CC1=O)C1(C3=CC=CC=C3)CC2(C(=O)N2CCOCC2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "20 mol %",
+                        "Idt": "",
+                        "other_info": "PC",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.025 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2i",
+                "content": "",
+                "amount": "1.0 equiv.\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(N1CCNC(=O)OC(C)(C)CCC1)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3i",
+                "content": "",
+                "yield_ratio": "56%",
+                "isolated_yield": "46%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CC(C)(C)C1=CC2C(CC1=O)C1(C3=CC=CC=C3)CC2(C(=O)N2CCNC(=O)OC(C)(C)CCC2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "20 mol %",
+                        "Idt": "",
+                        "other_info": "PC",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.025 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2j",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC(C23CC2(C(=O)N2CCOC2=O)C3)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3j",
+                "content": "",
+                "yield_ratio": "33%",
+                "isolated_yield": "32%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CC1=CC(C23CC(C(=O)N4CCOC4=O)(C2)C2C=C(C(C)(C)C)C(=O)CC23)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3k",
+                "content": "",
+                "yield_ratio": "31%",
+                "isolated_yield": "24%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\n Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "C6=CC=CC=C6C(=O)C12CC(C3=CC=CC=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2l",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "17%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "COC(=O)C12CC(C3=CC=CC=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2m",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=C(S(=O)(=O)C23CC2(C2=CC=CC=C2)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "43%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CC1=CC=C(S(=O)(=O)C23CC(C4=CC=CC=C4)(C2)C2CC(=O)C(C(C)(C)C)=CC23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2n",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "[H]C12CC1(C(=O)N(C)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nBicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "[H]C12CC(C(=O)N(C)OC)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": "3n, R = H, n.d."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n'",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2n'",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC12CC1(C(=O)N(C)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3n'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Me\n Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CC12CC(C(=O)N(C)OC)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "1",
+            "ref_info": "3n', R = Me, n.d."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCC1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Phenols",
+                "SMILES": "CCC1=CC2C(CC1=O)C1(C3=CC=CC(C)=C3)CC2(C(=O)N(C)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "20 mol %",
+                        "Idt": "",
+                        "other_info": "PC",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.025 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2p",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3p",
+                "content": "",
+                "yield_ratio": " 60%",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Phenols",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2q",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Phenols",
+                "SMILES": "CCC(C)(C)C1=CC2C(CC1=O)C1(C3=CC=CC(C)=C3)CC2(C(=O)N(C)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(O)C(C(C)(C)C)=CC=C1"
+            },
+            {
+                "Idt": "2r",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3r",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "79:21",
+                "other_info": "Phenols\nDiastereomeric and regiisomeric ratios were determined by ¹H NMR analysis of the crude reaction mixture.",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1C(C)C(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=C(C(C)(C)C)C(O)=C1"
+            },
+            {
+                "Idt": "2s",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3s",
+                "content": "",
+                "yield_ratio": "51%",
+                "isolated_yield": "39%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\nPhenols",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1(C)CC(=O)C(C(C)(C)C)=CC21"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC(C)=C1O"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3t",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "64:36",
+                "other_info": " Phenols\nDiastereomeric and regiisomeric ratios were determined by ¹H NMR analysis of the crude reaction mixture.",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1C(C)C(=O)C(C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCC1=CC=CC(CC)=C1O"
+            },
+            {
+                "Idt": "2u",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3u",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "93:7",
+                "other_info": "Phenols\nDiastereomeric and regiisomeric ratios were determined by ¹H NMR analysis of the crude reaction mixture.",
+                "SMILES": "CCC1=CC2C(C(CC)C1=O)C1(C3=CC=CC(C)=C3)CC2(C(=O)N(C)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C)C(O)=CC=C1"
+            },
+            {
+                "Idt": "2v",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3v",
+                "content": "",
+                "yield_ratio": "42%",
+                "isolated_yield": "37%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\n Phenols",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C)=C(C)C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCC1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3w",
+                "content": "",
+                "yield_ratio": "30%",
+                "isolated_yield": "29%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Phenols",
+                "SMILES": "C=CCC1=CC2C(CC1=O)C1(C3=CC=CC(C)=C3)CC2(C(=O)N(C)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(F)C=CC=C1O"
+            },
+            {
+                "Idt": "2x",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3x",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "40%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Phenols",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C)=C(F)C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(Br)C=CC=C1O"
+            },
+            {
+                "Idt": "2y",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3y",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\nPhenols",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C)=C(Br)C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C#CC1=C(C)C(O)=CC=C1"
+            },
+            {
+                "Idt": "2z",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3z",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "44%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\n Phenols",
+                "SMILES": "C6=CC=CC=C6C#CC1=C(C)C(=O)CC2C1C1(C(=O)N(C)OC)CC2(C2=CC=CC(C)=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(O)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Phenols",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)O)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "30",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(C)(O)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ab",
+                "content": "",
+                "yield_ratio": "51%",
+                "isolated_yield": "39%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "70:30",
+                "other_info": " Phenols\nDiastereomeric and regiisomeric ratios were determined by ¹H NMR analysis of the crude reaction mixture.",
+                "SMILES": "C6=CC=CC=C6C(C)(O)C1=CC2C(CC1=O)C1(C3=CC=CC(C)=C3)CC2(C(=O)N(C)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "Idt": "",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "31",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-Ray]\nBicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC2=[N+](C(4=C(C)C=C(C)C=C(C)4))C3=CC(C(C)(C)C)=CC=C3C(C(4=C(C)C=C(C)C=C(C)4))=C2C=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "3a, 58% (72%) [X-Ray]"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC(C)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "0.87 g\nBicyclo[1.1.0]butanes- BCBs",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "4.0 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "3a,4.0 mmol scale: 0.87 g (57%)"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=CC=C(C23CC2(C(=O)N(C)OC)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "40%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "C6=CC=CC=C6C1=CC=C(C23CC(C(=O)N(C)OC)(C2)C2C=C(C(C)(C)C)C(=O)CC23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol%",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC=C(C23CC2(C(=O)N(C)OC)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "42%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "FC(F)(F)C1=CC=C(C23CC(C(=O)N(C)OC)(C2)C2C=C(C(C)(C)C)C(=O)CC23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2e",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC(C23CC2(C(=O)N(C)OC)C3)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "COC1=CC(C23CC(C(=O)N(C)OC)(C2)C2C=C(C(C)(C)C)C(=O)CC23)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "5.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC=C(C)C(F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Bicyclo[1.1.0]butanes - BCBs",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=C(C)C(F)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol %",
+                        "SMILES": "CC(C)(C)C1=CC=C2C(C(4=C(C)C=C(C)C=C(C)4))=C3C=CC(C(C)(C)C)=CC3=[N+](C(4=C(C)C=C(C)C=C(C)4))C2=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm, 30 W)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

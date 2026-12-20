@@ -1,0 +1,954 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1ak",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ak",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.8",
+                "other_info": "one quaternary center in the cyclobutane scaffolds.",
+                "SMILES": "C[C@@]12SC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1al",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)C1=CC2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3al",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3:1",
+                "other_info": "one quaternary center in the cyclobutane scaffolds.",
+                "SMILES": "CC(=O)[C@@]12SC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1am",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3am",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "one quaternary center in the cyclobutane scaffolds.",
+                "SMILES": "COC(=O)[C@@]12SC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1aa",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=CC(Br)=CC=C2O1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "74%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.4",
+                "other_info": "R = 5-Br",
+                "SMILES": "[H][C@@]12OC3=C(C=C(Br)C=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": " CF₃CH₂OH ",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "R = 5-Br"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ab",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=CC=CC(Br)=C2O1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ab",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:4.3",
+                "other_info": "R = 7-Br",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3Br)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "R = 7-Br"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ac",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=C2SC([H])=CC2=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ac",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2.1 ",
+                "other_info": "R = 5-ᵗBu",
+                "SMILES": "CC(C)(C)C1=CC2=C(C=C1)S[C@@]1([H])[C@]3([H])C(=O)N(C4=CC=CC=C4)C(=O)[C@]3([H])[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "R = 5-ᵗBu"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ad",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=C(Cl)C=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ad",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:3 ",
+                "other_info": "R = 4-Cl",
+                "SMILES": "[H][C@@]12SC3=C(C(Cl)=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "R = 4-Cl"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ae",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=CC(Cl)=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ae",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.6:1",
+                "other_info": "R = 5-Cl",
+                "SMILES": "[H][C@@]12SC3=C(C=C(Cl)C=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "2",
+            "ref_info": "R = 5-Cl"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1af",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=CC=C(Br)C=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3af",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2.6",
+                "other_info": "R = 6-Br",
+                "SMILES": "[H][C@@]12SC3=C(C=CC(Br)=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "3",
+            "ref_info": "R = 6-Br"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ag",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=CC(Br)=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ag",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2.6",
+                "other_info": "R = 5-Br",
+                "SMILES": "[H][C@@]12SC3=C(C=C(Br)C=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "4",
+            "ref_info": "R = 5-Br"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1an",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(Br)C2=CC=CC=C2O1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC(=O)N(C2=CC=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3an",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "two adjacent quaternary centers in the cyclobutane scaffolds.",
+                "SMILES": "CO[C@]12C(=O)N(C3=CC=CC=C3)C(=O)[C@@]1([H])[C@]1([H])OC3=C(C=CC=C3)[C@@]12Br"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ah",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(Br)C2=CC=CC=C2O1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ah",
+                "content": "",
+                "yield_ratio": "54%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:3",
+                "other_info": "one quaternary center in the cyclobutane scaffolds.",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1(Br)[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ai",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCC1=CC2=CC=CC=C2O1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ai",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "one quaternary center in the cyclobutane scaffolds.",
+                "SMILES": "CC[C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1aj",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(Br)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C1C=CC(=O)N1C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aj",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3:1",
+                "other_info": "one quaternary center in the cyclobutane scaffolds.",
+                "SMILES": "[H][C@@]12SC3=C(C=CC=C3)[C@]1(Br)[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH   \n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

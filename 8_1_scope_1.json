@@ -1,0 +1,843 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2i",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "4.8:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.\ncrude: 5.2:1 rr, 8.5:1 d.r.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.\ncrude: 1.5:1 rr, 2.5:1 d.r.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=CS1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    },
+                    {
+                        "content": "MeOH"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(Br)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "> 20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "crude: 11.8:1 rr,12.1:1 d.r.\nYields of prouducts, isolated as a combination of regioisomers, are provided.\nThe absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=C(Br)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "98% ",
+                "regioisomeric_ratio": "9.0:1 ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.\ncrude: 5.1:1 rr, 16.2:1 d.r.",
+                "SMILES": "COC(=O)C1=CC=C([C@H]2C[C@]3([H])C4=C(C=CC=C4)O[C@]23C(=O)OC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "96% ",
+                "regioisomeric_ratio": "10.5:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.\ncrude:9.1:1 rr, 11.1:1 d.r.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=C(C(F)(F)F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "Idt": "Δ-RhS",
+                        "amount": "4 mol%",
+                        "other_info": ""
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC(Cl)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "10.1:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "crude: 8.4:1 rr;8.3:1 d.r.\nThe absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=CC(Cl)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC(Br)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "98% ",
+                "regioisomeric_ratio": "13.0:1 ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "crude: 6.3:1 rr, 7.2:1 d.r.\nYields of prouducts, isolated as a combination of regioisomers, are provided.\nThe absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=CC(Br)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2OC1=CC=CC(C=C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "4.3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "crude: 3.5:1 rr, 5.3:1 d.r.\nThe absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=CC(OC5=CC=CC=C5)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C=C1"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C=C)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "93% ",
+                "regioisomeric_ratio": "1.7:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "crude: 1.3:1 rr, 3.8:1 d.r.\nThe absolute configuration of a derivative of 4i was determined by X-ray crystallography and  all other products assigned by analogy.",
+                "SMILES": "COC(=O)[C@]12OC3=C(C=CC=C3)[C@@]1([H])C[C@@H]2C1=CC=CC=C1C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "Δ-RhS"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiCl",
+                        "amount": ""
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

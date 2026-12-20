@@ -1,0 +1,964 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonyipyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "33%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "50%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.4:1",
+                "other_info": "DG = 2-carbonyipyridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L1",
+                        "SMILES": "CC(C)[C@H]1COC(C2=NC(C3=N[C@@H](C(C)C)CO3)=CC=C2)=N1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "N.D.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine\nyield:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "N.D.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine\n",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "ligand": [
+                    {
+                        "content": "",
+                        "Idt": "L4",
+                        "amount": "",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "18%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.0:1",
+                "other_info": "DG = 2-carbonylpyridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "N.D.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine\nyield:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "in dark",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "18%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "7%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.0:1",
+                "other_info": "DG = 2-carbonylpyridine\nDetermined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nDetermined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L2",
+                        "SMILES": "C4=CC=CC=C4[C@H]1COC(C2=CC=CC(C3=N[C@@H](C4=CC=CC=C4)CO3)=N2)=N1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "58%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "DG = 2-carbonylpridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L3",
+                        "other_info": "R = H",
+                        "SMILES": "[H]C1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC([H])=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "99%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "DG = 2-carbonylpyridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "5 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "DG = 2-carbonylpyridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "32 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "99%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "＞20:1",
+                "other_info": "DG = 2-carbonylpyridine\nyield, dr: Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee: Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L4",
+                        "other_info": "R=Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": ">99%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "DG = 2-carbonylpyridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=NC=CC=C1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "15 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.75 mol %",
+                        "Idt": "L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "DG = 2-carbonylpyridine;\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "10 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "12.5 mol %",
+                        "Idt": "L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "60 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC=CC2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "DG = 2-carbonylpyridine\nyield,dr:Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard.\nee:Determined by HPLC analysis.",
+                "SMILES": "C6=CC=CC=C6C1([H])CC2C=CC1(C(=O)C1=CC=CC=N1)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol %",
+                        "Idt": "L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC2=C(C=C1)C[C@H]1OC(C3=CC=CC(C4=N[C@H]5C6=C(C=CC(Br)=C6)C[C@H]5O4)=N3)=N[C@@H]21"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

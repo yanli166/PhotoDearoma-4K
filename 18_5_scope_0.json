@@ -1,0 +1,1894 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene ",
+                "SMILES": "COC(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = OMe",
+                "SMILES": "COC(=O)C12C=C(C)C1([H])C1(C(=O)OC)CC(C5=CC=CC=C5)(C1)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": "3h, R = OMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "CON(C)C(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2i",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = N(Me)OMe",
+                "SMILES": "COC(=O)C12CC(C5=CC=CC=C5)(C1)SC1(C(=O)N(OC)C)C=C(C)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "1",
+            "ref_info": "3i, R = N(Me)OMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene  ",
+                "SMILES": "C2=CC=CC=C2C1=CC=C(C(C)=O)S1"
+            },
+            {
+                "Idt": "2j",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = Ph\nRegio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C5=CC=CC=C5C12CC(C(=O)OC)(C1)C1([H])C(C(C)=O)=CC1(C5=CC=CC=C5)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": "3j, Ar = Ph"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene  ",
+                "SMILES": "C2(C([2H])=C([2H])C([2H])=C([2H])C([2H])=2)C1=CC=C(C(C)=O)S1"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = D₅Ph\nRegio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C5(C([2H])=C([2H])C([2H])=C([2H])C([2H])=5)C12C=C(C(C)=O)C1([H])C1(C(=O)OC)CC(C6=CC=CC=C6)(C1)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "1",
+            "ref_info": "3k, Ar = D₅Ph"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene  ",
+                "SMILES": "COC1=CC=C(C2=CC=C(C(C)=O)S2)C=C1"
+            },
+            {
+                "Idt": "2l",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.\n>95:5 r.r., [X-ray]",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC=C(OC)C=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "C[Si](C)(C)C1=CC(C2=CC=C(C(C)=O)S2)=CC=C1"
+            },
+            {
+                "Idt": "2m",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC([Si](C)(C)C)=CC=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene  ",
+                "SMILES": "CC(=O)C1=CC=C(C2=CC=CC(Cl)=C2)S1"
+            },
+            {
+                "Idt": "2n",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC(Cl)=CC=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene ",
+                "SMILES": "CC(=O)NC1=CC=C(C2=CC=C(C(C)=O)S2)C=C1"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC=C(NC(C)=O)C=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene ",
+                "SMILES": "CC(=O)C1=CC=C(C2=CC=NC=C2)S1"
+            },
+            {
+                "Idt": "2p",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC=NC=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene ",
+                "SMILES": "N#CC1=CC=C(C2=CC=C(C(C)=O)S2)C=C1"
+            },
+            {
+                "Idt": "2q",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.\n> 95:5 r.r., [X-ray]",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC=C(C#N)C=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "FC(F)(F)C1=CC=C(C2=CC=C(C(C)=O)S2)C=C1"
+            },
+            {
+                "Idt": "2r",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC=C(C(F)(F)F)C=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "COC(=O)C1=CC=C(C2=CC=C(C(C)=O)S2)C=C1"
+            },
+            {
+                "Idt": "2s",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3s",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C3=CC=C(C(=O)OC)C=C3)C=C(C(C)=O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene   ",
+                "SMILES": "CC(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "76:24 ",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])C(C)=CC2(C(C)=O)S1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5.0 equiv",
+                        "Idt": "4",
+                        "other_info": "respective alkenes"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene   ",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CS1"
+            },
+            {
+                "Idt": "2u",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "N#CC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3u",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "84:16 ",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.\n84:16 d.r., [X-ray]",
+                "SMILES": "C3=CC=CC=C3C(=O)C12C=CC1([H])CC(C#N)S2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5.0 equiv",
+                        "Idt": "4",
+                        "other_info": "respective alkenes"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene ",
+                "SMILES": "CC(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2v",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "C1=CC=CC=C1S(=O)(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3v",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "90:10",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3S(=O)(=O)C1CC2([H])C(C)=CC2(C(C)=O)S1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5.0 equiv",
+                        "Idt": "4",
+                        "other_info": "respective alkenes"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "CC(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "C(=O)(N(C)(C))C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3w",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "90:10 ",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C(=O)(N(C)(C))C1CC2([H])C(C)=CC2(C(C)=O)S1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "4",
+                        "amount": "5.0 equiv",
+                        "other_info": "respective alkenes "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "CC1=CSC(C(=O)C(C)C2=CC=C(C3=CC=CC=C3)C=C2F)=C1"
+            },
+            {
+                "Idt": "2x",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3x",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "42%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "from flurbiprofen\nRegio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C7=CC=CC=C7)(C1)SC1(C(=O)C(C)C3=CC=C(C4=CC=CC=C4)C=C3F)C=C(C)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "CC1=CSC(C(=O)C(C)(C)CCCOC2=CC=C(C)C=C2C)=C1"
+            },
+            {
+                "Idt": "2y",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3y",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "44%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "from gemfibrozil\nRegio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C(=O)C(C)(C)CCCOC3=CC=C(C)C=C3C)C=C(C)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene  ",
+                "SMILES": "CC(=O)C1=C2OCCOC2=CS1"
+            },
+            {
+                "Idt": "2z",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3z",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C6=CC=CC=C6C12CC(C(=O)OC)(C1)C1([H])C3=C(OCCO3)C1(C(C)=O)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1aa",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene  ",
+                "SMILES": "CCC1=CSC(C(=O)CC2=C(Br)C=C(C(F)(F)F)C=C2)=C1"
+            },
+            {
+                "Idt": "2aa",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "91:9",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C6=CC=CC=C6)(C1)SC1(C(=O)CC3=C(Br)C=C(C(F)(F)F)C=C3)C=C(CC)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1.0 equiv;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CS1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "76:24 ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.\n76:24 r.r., [X-ray]",
+                "SMILES": "C5=CC=CC=C5C(=O)C12C=CC1([H])C1(C(=O)OC)CC(C5=CC=CC=C5)(C1)S2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "CC(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "88:12 ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C5=CC=CC=C5)(C1)SC1(C(C)=O)C=C(C)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C5=CC=CC=C5C(=O)C12C=C(C)C1([H])C1(C(=O)OC)CC(C5=CC=CC=C5)(C1)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=C(C)C=CS1"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C5=CC=CC=C5C(=O)C12SC3(C5=CC=CC=C5)CC(C(=O)OC)(C3)C1([H])C=C2C"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "C2=CC=CC=C2CCC(=O)C1=C(C)C=CS1"
+            },
+            {
+                "Idt": "2e",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "83:17",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C12CC(C5=CC=CC=C5)(C1)SC1(C(=O)CCC5=CC=CC=C5)C(C)=CC21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene ",
+                "SMILES": "C2=CC=CC=C2C1=C(C)C=CS1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "39%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "> 95:5",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.",
+                "SMILES": "C5=CC=CC=C5C12CC(C(=O)OC)(C1)C1([H])C=C(C)C1(C5=CC=CC=C5)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "thiophene",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC(C)=CS1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "1.2 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "[H]C12CC1(C(=O)N(C)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "93:7",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Regio- and diastereomeric ratios (r.r. and d.r.) were determined by ¹H NMR analysis of the crude reaction mixtures using CH₂Br₂ as an internal standard.\n93:7 r.r., [X-ray]",
+                "SMILES": "C5=CC=CC=C5C(=O)C12C=C(C)C1([H])C1CC(C(=O)N(C)OC)(C1)S2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "fac-Ir(dFppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_5_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

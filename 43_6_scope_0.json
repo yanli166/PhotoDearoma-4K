@@ -1,0 +1,1591 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC=C(Br)C=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "59",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:11:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=C(Br)C=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(Br)=CC=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "60",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:15:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC(Br)=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(F)=CC=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "61",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:13:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC(F)=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(Cl)=CC=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "62",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:13:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC(Cl)=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(Br)=C(Cl)C=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "63",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:13:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC(Br)=C(Cl)C=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CN=CC=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "64",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "55%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:16:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CN=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C(Cl)C=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "65",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:14:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=C(Cl)C=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C(Cl)N=CC=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "66",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:10:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=C(Cl)N=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "67",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:13:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CN=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "68",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:15:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CN=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CN=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C=CCC(C)(C)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "69",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:6:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H](CC(C)(C)O)[C@]1([H])C1=CN=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C(Cl)N=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "70",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:15:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=C(Cl)N=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(F)=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "CCOC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "71",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:4:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H](C(OCC)=O)[C@]1([H])C1=CC(F)=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(Cl)=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "CCOC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "72",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:4:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H](C(OCC)=O)[C@]1([H])C1=CC(Cl)=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Azaindole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC(Br)=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "CCOC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "73",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "96%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:4:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H](C(OCC)=O)[C@]1([H])C1=CC(Br)=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C(Cl)C=CN=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "CC(C)(C)OC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "74",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "98%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:4:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H](C(OC(C)(C)C)=O)[C@]1([H])C1=C(Cl)C=CN=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester scope.",
+                "SMILES": "CCOC(=O)C1=CC2=CC=CC=C2N1C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "52",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude: 15:1",
+                "other_info": " the minor diastereomers were easily separated by silica gel column chromatography.",
+                "SMILES": "CCOC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=C(C)C2=CC=CC=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "53",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "89%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:>20:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "C[C@@]12C3=CC=CC=C3N(C(=O)OC(C)(C)C)[C@]1(C(=O)OC)C[C@H]2[Si](C4=CC=CC=C4)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC=C(C(F)(F)F)C=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "54",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:11:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=C(C(F)(F)F)C=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC=C(OC(=O)OC(C)(C)C)C=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "55",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:15:1\n",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=C(OC(=O)OC(C)(C)C)C=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC=C(C#N)C=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "56",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "97%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:9:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=C(C#N)C=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18–24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CCOC(=O)C1=CC2=CC(NC(=O)C)=CC=C2N1C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "57",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:13:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "CCOC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC(NC(=O)C)=CC=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "50",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Indole-2-carboxylic ester",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=CC=CC(Cl)=C21"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "58",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "crude:11:1",
+                "other_info": "the minor diastereomers were easily separated by silica gel column chromatography\n",
+                "SMILES": "COC(=O)[C@@]12C[C@@H]([Si](C4=CC=CC=C4)(C)C)[C@]1([H])C1=CC=CC(Cl)=C1N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue-LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_6_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

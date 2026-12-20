@@ -1,0 +1,731 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy)]PF₆\n",
+                        "amount": "2 mol%",
+                        "Idt": "PC-II",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CC=C2C3=C(C=C(F)C=C3F)[Ir]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=N->4C=CC(C(C)(C)C)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂\n"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%",
+                        "Idt": "PC-I\n",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "70 °C",
+                "light_condition": "in the dark",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "23%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%",
+                        "Idt": "PC-I\n",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·Et₂O",
+                        "amount": "1.25 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy)]PF₆\n",
+                        "amount": "1 mol%",
+                        "Idt": "PC-II",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CC=C2C3=C(C=C(F)C=C3F)[Ir]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=N->4C=CC(C(C)(C)C)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy)]PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "PC-II",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CC=C2C3=C(C=C(F)C=C3F)[Ir]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=N->4C=CC(C(C)(C)C)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "9%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    },
+                    {
+                        "content": "B₂pin₂",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy)]PF₆\n",
+                        "amount": "1 mol%",
+                        "Idt": "PC-II",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CC=C2C3=C(C=C(F)C=C3F)[Ir]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=N->4C=CC(C(C)(C)C)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,4-Dioxane",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "68%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%",
+                        "Idt": "PC-I",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "42%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy)]PF₆\n",
+                        "amount": "5 mol%",
+                        "Idt": "PC-II",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CC=C2C3=C(C=C(F)C=C3F)[Ir]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=N->4C=CC(C(C)(C)C)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "\n",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "21%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂\n"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%",
+                        "Idt": "PC-I",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂\n"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC2=C1N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC-FlD using mesitylene as the internal standard.\n",
+                "SMILES": "COC1=C2N=CC3=C(C2=CC=C1)C1CC3NC2=C1C=CC=C2OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%",
+                        "Idt": "PC-I",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "N₂\n"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_3_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

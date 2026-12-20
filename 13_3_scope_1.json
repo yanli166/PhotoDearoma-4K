@@ -1,0 +1,455 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=NC=CC=C1)C1=CC(O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ka",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "DG = 2-carbonylpridine\nchemoselectivity > 20:1\nThe dr values and ratios of 3:3′ were determined by ¹H NMR analysis of crude reaction mixtures.\nThe ee values were determined by HPLC analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)CC2C(=O)CC1(C(=O)C1=NC=CC=C1)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "15 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.8 mol %",
+                        "Idt": "L4"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_3_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=NC=CC=C1)C1=CC(O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R =  4-OMe",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3kw",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "92% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "R =  4-OMe;DG = 2-carbonylpyridine\nchemoselectivity > 20:1\nThe dr values and ratios of 3:3′ were determined by ¹H NMR analysis of crude reaction mixtures.\nThe ee values were determined by HPLC analysis.",
+                "SMILES": "COC1=CC=C(C2([H])CC3C(=O)CC2(C(=O)C2=NC=CC=C2)C2=CC=CC=C23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "15 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.8 mol %",
+                        "Idt": "L4"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_3_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "R = 4-OMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=NC=CC=C1)C1=CC(O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2x",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3kx",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "81%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7:1",
+                "other_info": "R = 2-OMe\nDG = 2-carbonylpyridine\nchemoselectivity > 20:1\nThe dr values and ratios of 3:3′ were determined by ¹H NMR analysis of crude reaction mixtures.\nThe ee values were determined by HPLC analysis.",
+                "SMILES": "COC1=CC=CC=C1C1([H])CC2C(=O)CC1(C(=O)C1=NC=CC=C1)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "15 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.8 mol %",
+                        "Idt": "L4"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "27 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_3_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "R = 2-OMe(3kx)"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=NC=CC=C1)C1=CC(O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2z",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3kz",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "81%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "DG = 2-carbonylpyridine\nchemoselectivity > 20:1\nThe dr values and ratios of 3:3′ were determined by ¹H NMR analysis of crude reaction mixtures.\nThe ee values were determined by HPLC analysis.",
+                "SMILES": "C7=CC=CC=C7OC1=CC=C(C2([H])CC3C(=O)CC2(C(=O)C2=NC=CC=C2)C2=CC=CC=C23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "15 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.8 mol %",
+                        "Idt": "L4"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_3_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine.",
+                "SMILES": "O=C(C1=NC=CC=C1)C1=CC(O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2aa",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC2=C(C=C1)OCO2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3kaa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "72%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "17:1",
+                "other_info": "DG = 2-carbonylpyridine.\nchemoselectivity > 20:1\nThe dr values and ratios of 3:3′ were determined by ¹H NMR analysis of crude reaction mixtures.\nThe ee values were determined by HPLC analysis.",
+                "SMILES": "[H]C1(C2=CC3=C(C=C2)OCO3)CC2C(=O)CC1(C(=O)C1=CC=CC=N1)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "15 mol %",
+                        "other_info": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.8 mol %",
+                        "Idt": "L4"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_3_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "DG = 2-carbonylpyridine",
+                "SMILES": "O=C(C1=CC=CC=N1)C1=CC(O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2ab",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C=C/C=C/C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3kab",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "72%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "DG = 2-carbonylpyridine\nchemoselectivity > 20:1\nThe dr values and ratios of 3:3′ were determined by ¹H NMR analysis of crude reaction mixtures.\nThe ee values were determined by HPLC analysis.",
+                "SMILES": "[H]C1(/C=C/C2=CC=CC=C2)CC2C(=O)CC1(C(=O)C1=CC=CC=N1)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "15 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "18.8 mol %",
+                        "Idt": "L4"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "blue LEDs (λ = 448 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "13_3_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

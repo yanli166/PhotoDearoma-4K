@@ -1,0 +1,1306 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC=C(OC)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ah",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "53%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(OC)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2i",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC=C(C(F)(F)F)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ai",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(C(F)(F)F)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2j",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC=C(C#N)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aj",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "94%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(C#N)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "FC(F)(F)C1=CC(C(F)(F)F)=CC(C(=O)C23CC2(C4=CC=CC=C4)C3)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ak",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2l",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC3=C(C=C1)OCO3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Al",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C8=CC=CC=C8[C@]12C[C@](C(=O)C3=CC4=C(C=C3)OCO4)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2m",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=COC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Am",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=COC=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2n",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC=C3SC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3An",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C8=CC=CC=C8[C@]12C[C@](C(=O)C3=CC4=C(C=C3)SC=C4)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2p",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB;R²-variants",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)C12CC1(C1=CC=C(F)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ap",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@](C3=CC=C(F)C=C3)(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2q",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)C12CC1(C1=CC=C(C)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aq",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "55%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@](C3=CC=C(C)C=C3)(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2r",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)C12CC1(C=C)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ar",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@](C=C)(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2s",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)C12CC1(C)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3As",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[C@]12C[C@](C(C1(=CC=C2C=CC=CC2=C1))=O)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "CCCCC(=O)C12CC1(C3=CC=CC=C3)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ao",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(CCCC)=O)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.30 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Mono-substituted BCB;R³-variants",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)C=C1)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "0.30 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Mono-substituted BCB",
+                "SMILES": "O=C(C1=CC=CC=C1)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ab",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC=CC=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "0.30 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Mono-substituted BCB",
+                "SMILES": "COC1=CC=C(C(=O)C23CC2C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ac",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C(=O)[C@]23C[C@]([H])(C2)C2=C4C=CC=CC4=CC=C23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "0.30 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Mono-substituted BCB",
+                "SMILES": "FC(F)(F)C1=CC=C(C(=O)C23CC2C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ad",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC=C(C(=O)[C@]23C[C@]([H])(C2)C2=C4C=CC=CC4=CC=C23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2e",
+                "content": "",
+                "amount": "0.30 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Mono-substituted BCB",
+                "SMILES": "CCCCC(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ae",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCCCC(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB;R³-variants",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Af",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X-ray of 3Af (CCDC 2450216)",
+                "SMILES": "C8=CC=CC=C8[C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Di-substituted BCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ag",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=CC=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

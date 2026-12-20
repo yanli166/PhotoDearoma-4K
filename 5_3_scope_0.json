@@ -1,0 +1,3259 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B8",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C8",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "73%",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC(C)C1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B9",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C9",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "94% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC(C)(C)C1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B10",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C10",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "C[Si](C)(C)C1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B11",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(CCl)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C11",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C(CCl)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B12",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C12",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=CC=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B13",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C13",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5C1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B14",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C14",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC(=O)OC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B15",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(N2C=CC=N2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C15",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C(N3C=CC=N3)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B16",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C16",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "92% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC(C)(C)OC(=O)NC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B17",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CSC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C17",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CSC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B18",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C#CC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C18",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "C#CC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B19",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C19",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "95%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C(F)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B20",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(Cl)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C20",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C(Cl)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B21",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(Br)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C21",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "83%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C(Br)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B22",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(I)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C22",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "94%",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C(I)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B23",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C23",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC(=O)C1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B24",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C24",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "16%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "FC(F)(F)C1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B25",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C25",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "64%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "N#CC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B26",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC(C=C)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C26",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "96%",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=CC=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B27",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C27",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=CC=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B1",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B28",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC(F)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C28",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC(F)=CC=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "30",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B29",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC(Cl)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C29",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "80%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC(Cl)=CC=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "31",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B30",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC(Br)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C30",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC(Br)=CC=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "32",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B31",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C31",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=C(OC)C=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "33",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B32",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(C)C(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C32",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=C(C)C=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "34",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B33",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(C)C(F)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C33",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "85%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=C(F)C=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "35",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B34",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(Cl)C(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C34",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "88% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=C(Cl)C=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "Idt": "L₄-TQCPH₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "36",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B35",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC(C=C)=CC=C1F"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C35",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=C(F)C=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "37",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B36",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC(C=C)=CC=C1Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C36",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "85%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=C(Cl)C=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "38",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B37",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(Cl)C(Cl)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C37",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC(Cl)=C(Cl)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "39",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B2",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C2",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CCOC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb (OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B38",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(Br)C(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C38",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=C(Br)C=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "40",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B39",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC(OC)=CC(C=C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C39",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "98%",
+                "enantiomeric_excess": "86% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=CC([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)=CC(OC)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "41",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B40",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C2OCOC2=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C40",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "98%",
+                "enantiomeric_excess": "92% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC=C3OCOC3=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "42",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B41",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C2C=CC=CC2=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C41",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "O=C1C2=C(C[C@H]1C1=CC3=C(C=CC=C3)C=C1)C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "43",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B42",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)[C@H]1CC[C@H](C)C[C@@H]1OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C42",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19/1 ",
+                "other_info": "From L-Menthol",
+                "SMILES": "CC(C)[C@H]1CC[C@H](C)C[C@@H]1OC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "44",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B43",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12CCC(=O)[C@]1(C)CC[C@@]1([H])C3=CC=C(C=C)C=C3CC[C@]21[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C43",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9/1",
+                "other_info": "From (+)-Estrone\nEe was determined by HPLC on a chiral stationary phase.\n",
+                "SMILES": "[H][C@]12CCC(=O)[C@]1(C)CC[C@@]1([H])C3=C(C=C([C@@H]4CC5=C(NC6=C5C=CC=C6)C4=O)C=C3)CC[C@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "45",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B44",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(OC(=O)[C@@H](C)C2=CC3=C(C=C2)C=C(OC)C=C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C44",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9/1 ",
+                "other_info": "From Naproxen;\nEe was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "COC1=CC2=CC=C([C@H](C)C(=O)OC3=CC=C([C@@H]4CC5=C(NC6=C5C=CC=C6)C4=O)C=C3)C=C2C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "46",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B45",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=CC(OC(=O)C(C)(C)CCCOC2=CC(C)=CC=C2C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C45",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "From Gemfibrozil\nEe was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=CC=C(C)C(OCCCC(C)(C)C(=O)OC2=CC=CC([C@@H]3CC4=C(NC5=C4C=CC=C5)C3=O)=C2)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%",
+                        "other_info": ""
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "47",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B3",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "88%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC(C)OC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TqCPh₄"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B4",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase",
+                "SMILES": "CC(C)(C)OC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B5",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C5",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "97%",
+                "enantiomeric_excess": "85% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5OC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B6",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)OC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C6",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "92%",
+                "enantiomeric_excess": "80%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "FC(F)(F)OC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            },
+            {
+                "Idt": "B7",
+                "content": "",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1=CC=C(C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C7",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ee was determined by HPLC on a chiral stationary phase.",
+                "SMILES": "CC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "0.5 W LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "5_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

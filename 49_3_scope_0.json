@@ -1,0 +1,1558 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC(=O)C1(C(=O)OC(C)C)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "8/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "CC(C)OC(=O)C1(C(=O)OC(C)C)C/C=C/C2([H])CCOC23C(C(C)=O)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC(=O)C1(C(=O)OC(C)C)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4COC(=O)C1(C(=O)OCC4=CC=CC=C4)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "8.8/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "CC(C)OC(=O)C1(C(=O)OC(C)C)C/C=C/C2([H])CCOC23C(C(C)=O)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5COC(=O)C1(C(=O)OCC5=CC=CC=C5)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)C1=C(OCCC=CC2CC2([H])[H])C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "2.6/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.;\nyield:70%(Combined yield of E-2j and Z-2j).",
+                "SMILES": "CC(=O)C1=C[C@]2([H])C3=C(C=CC=C3)[C@]13OCCC3([H])/C=C/CC2([H])[H]"
+            },
+            {
+                "Idt": "Z-2j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)C1=C[C@]2([H])C3=C(C=CC=C3)[C@]13OCCC3([H])/C=C\\CC2([H])[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(OC)=O)C=CC2=C1C=CC=C2Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "5.3/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(OC)=O)=C[C@]1([H])C1=C3C=CC=C1Cl"
+            },
+            {
+                "Idt": "Z-2k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(OC)=O)=C[C@]1([H])C1=C3C=CC=C1Cl"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(OC)=O)C=CC2=C1C=CC(Br)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "5.6/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(OC)=O)=C[C@]1([H])C1=C3C=CC(Br)=C1"
+            },
+            {
+                "Idt": "Z-2l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(OC)=O)=C[C@]1([H])C1=C3C=CC(Br)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(F)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "6.1/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(F)=C1"
+            },
+            {
+                "Idt": "Z-2m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(F)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(Cl)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "5/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(Cl)=C1"
+            },
+            {
+                "Idt": "Z-2n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(Cl)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(Br)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "8.2/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(Br)=C1"
+            },
+            {
+                "Idt": "Z-2o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(Br)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(I)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "7.7/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(I)=C1"
+            },
+            {
+                "Idt": "Z-2p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(I)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(C4=CC=CC=C4)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "6.4/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(C5=CC=CC=C5)=C1"
+            },
+            {
+                "Idt": "Z-2q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(C5=CC=CC=C5)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(C#CC4=CC=CC=C4)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "6.4/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(C#CC5=CC=CC=C5)=C1"
+            },
+            {
+                "Idt": "Z-2r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(C#CC5=CC=CC=C5)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(OC)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "4.8/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(OC)=C1"
+            },
+            {
+                "Idt": "Z-2s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(OC)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC(B4OC(C(C)(C)O4)(C)C)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "8/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(B5OC(C(C)(C)O5)(C)C)=C1"
+            },
+            {
+                "Idt": "Z-2t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC(B5OC(C(C)(C)O5)(C)C)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "7.7/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCOC23C(C(C)=O)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "86%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "amount": "1.15 g",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "7.3/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.\n1.15 g",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCOC23C(C(C)=O)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "3.9 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "75% yield, at 3.9 mmol scale"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(=O)C2CC2)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "7.2/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCOC23C(C(=O)C2CC2)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(=O)C2CC2)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(=O)C2CCC2)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "6.7/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCOC23C(C(=O)C2CCC2)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(=O)C2CCC2)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(=O)C2CCCC2)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "7/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCOC23C(C(=O)C2CCCC2)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(=O)C2CCCC2)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(=O)C2CCCCC2)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "38%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "8.6/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCOC23C(C(=O)C2CCCCC2)=CC1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(=O)C2CCCCC2)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC1C=CCCOC1=C(C(OC)=O)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "7.1/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C/C2([H])CCO[C@@]23C(C(OC)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)C/C=C\\C2([H])CCO[C@@]23C(C(OC)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1(C(=O)OCC)CC1C=CCCOC1=C(C(C)=O)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "E-2g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "6.3/1",
+                "diastereomeric_ratio": "",
+                "other_info": "The E/Z ratios of 2 were determined by ¹H NMR spectrum of the crude reaction mixture.",
+                "SMILES": "CCOC(=O)C1(C(=O)OCC)C/C=C/C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            },
+            {
+                "Idt": "Z-2g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1(C(=O)OCC)C/C=C\\C2([H])CCO[C@@]23C(C(C)=O)=C[C@]1([H])C1=C3C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "",
+                        "Idt": "IV"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (24 W, 455 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "49_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

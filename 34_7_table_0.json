@@ -1,0 +1,314 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "10a",
+                "content": "",
+                "amount": "0.05 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5",
+                "SMILES": "OC(=O)C12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "NaOH",
+                        "amount": "5.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.8 mL"
+                    },
+                    {
+                        "content": "H₂O",
+                        "amount": "0.2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "80 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_7_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "10a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "12",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5",
+                "SMILES": "COC(=O)C12C3=CC=CC=C3C(CNC3=CC=CC=C3)CC1([H])C1([H])C3=C(C=CC=C3)SC21CO"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "NaBH₄",
+                        "amount": "5 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    },
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": "0.2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_7_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "10a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "13",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5 ",
+                "SMILES": "[H]C12CC(CNC3=CC=CC=C3)C3=CC=CC=C3C1(CO)C1(CO)SC3=C(C=CC=C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "LiAlH₄",
+                        "amount": "6.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_7_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "10a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5 ",
+                "SMILES": "[OS(=O)(=O)C2=CC=C(C)C=C2]CC12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12CO"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TsCl",
+                        "amount": "2.4 eq."
+                    },
+                    {
+                        "content": "Et₃N",
+                        "amount": "3.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "80 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_7_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "10a",
+                "content": "",
+                "amount": "0.05 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12SC3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5",
+                "SMILES": "COC(=O)C12S(=O)C3=C(C=CC=C3)C1([H])C1([H])CC(CNC3=CC=CC=C3)C3=CC=CC=C3C12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "H₂O₂",
+                        "amount": "1.2 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DCM/",
+                        "ratio": "",
+                        "amount": "0.2 mL"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "0.2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_7_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

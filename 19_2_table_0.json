@@ -1,0 +1,1061 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ= 62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ= 51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXO",
+                        "amount": "5%",
+                        "other_info": "thioxanthone;Eₜ= 65.5 kcal/mol",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr](ClO₄)",
+                        "amount": "10 %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "5%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=57.3 kcal/mol",
+                "SMILES": "CCOC(=O)C1=NOC(C2=CC=CC=C2)(C2=CC=CC=C2)C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N. D.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dF(CF₃)ppy)₂(dtbbpy)PF₆",
+                        "amount": "2%",
+                        "other_info": "Eₜ=61.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CC=C2C3=C(C=C(F)C=C3F)[Ir+]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=CC(C(C)(C)C)=CC=N->41.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=53.4 kcal/mol",
+                "SMILES": "CC1=NC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N. D.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dF(CF₃)ppy)₂(dtbbpy)PF₆",
+                        "amount": "2%",
+                        "other_info": "Eₜ=61.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CC=C2C3=C(C=C(F)C=C3F)[Ir+]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=CC(C(C)(C)C)=CC=N->41.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=55.7 kcal/mol",
+                "SMILES": "CC2=CC=C(C=C2)S(=O)(=O)N=CC1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N. D.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dF(CF₃)ppy)₂(dtbbpy)PF₆",
+                        "amount": "2%",
+                        "other_info": "Eₜ=61.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CC=C2C3=C(C=C(F)C=C3F)[Ir+]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=CC(C(C)(C)C)=CC=N->41.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXO",
+                        "amount": "10 mol%",
+                        "other_info": "Eₜ=65.5 kcal/mol",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ= 62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXO",
+                        "amount": "5%",
+                        "other_info": "thioxanthone;Eₜ= 65.5 kcal/mol",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "In dark",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ= 62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ= 57.3 kcal/mol;<10%",
+                "SMILES": "CCOC(=O)C1=NOC(C2=CC=CC=C2)(C2=CC=CC=C2)C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N. D.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXO",
+                        "amount": "5%",
+                        "other_info": "thioxanthone;Eₜ= 65.5 kcal/mol",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "purple LEDs (λₘₐₓ=405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=53.4 kcal/mol",
+                "SMILES": "CC1=NC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXO",
+                        "amount": "5%",
+                        "other_info": "thioxanthone;Eₜ=65.5 kcal/mol",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "CC2=CC=C(C=C2)S(=O)(=O)N=CC1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N. D.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXO",
+                        "amount": "5 mol%",
+                        "other_info": "thioxanthone;Eₜ=65.5 kcal/mol",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "purple LEDs (λₘₐₓ=405nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "23%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dF(CF₃)ppy)₂(dtbbpy)PF₆",
+                        "amount": "2%",
+                        "other_info": "Eₜ=61.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CC=C2C3=C(C=C(F)C=C3F)[Ir+]34(<-N2=C1)(<-N1=CC(C(F)(F)F)=CC=C1C1=C3C=C(F)C=C1F)<-N1=C(C=C(C(C)(C)C)C=C1)C1=CC(C(C)(C)C)=CC=N->41.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "8%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "2%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₂(dtbbpy)(PF₆)",
+                        "amount": "2%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=62.3 kcal/mol",
+                "SMILES": "CC1=CN(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ=51.7 kcal/mol",
+                "SMILES": "COC(=O)C1=NS(=O)(=O)C2=C1C=C(C)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "H-Hₑₓₒ",
+                "SMILES": "CC1=CC2=C(C=C1)S(=O)(=O)N1C3([H])N(C(=O)OC(C)(C)C)C4=C(C=CC=C4)C3(C)C21~C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ru(bpy)₃Cl₂",
+                        "amount": "2%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

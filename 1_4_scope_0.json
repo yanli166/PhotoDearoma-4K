@@ -1,0 +1,901 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-37",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1 ",
+                "other_info": "from Tryptamine ",
+                "SMILES": "CC(C)(C)OC(=O)N(CCC12C3=C(C=CC=C3)N(C(=O)OC(C)(C)C)C1([H])OC2(C4=CC=CC=C4)C4=CC=CC=C4)C(C(F)(F)F)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N(CCC1=CN(C(=O)OC(C)(C)C)C2=CC=CC=C12)C(C(F)(F)F)=O"
+            },
+            {
+                "Idt": "2a",
+                "other_info": "R = Ph",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-38",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from Tryptamine",
+                "SMILES": "CC(C)(C)OC(=O)N([H])CCC12C3=C(C=CC=C3)N(C(=O)OC(C)(C)C)C1([H])OC2(C4=CC=CC=C4)C4=CC=CC=C4"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reaction_temperature": "rt",
+                "light_condition": "405nm"
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃",
+                        "Idt": "",
+                        "amount": "",
+                        "other_info": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(CCC2)C2=C1C=CC([H])=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-30",
+                "content": "",
+                "yield_ratio": "48%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1 ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C23CCCC12OC3(C5=CC=CC=C5)C5=CC=CC=C5"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "PhMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(CCC2)C2=C1C=CC([H])=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-30",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from Melatonin",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C23CCCC12OC3(C5=CC=CC=C5)C5=CC=CC=C5"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "Ace"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(CCCC2)C2=C1C=CC([H])=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-31",
+                "content": "",
+                "yield_ratio": "69%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C23CCCCC12OC3(C5=CC=CC=C5)C5=CC=CC=C5"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "PhMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(CCCC2)C2=C1C=CC([H])=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-31",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1 ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C23CCCCC12OC3(C5=CC=CC=C5)C5=CC=CC=C5"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "Ace"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC2=C(C1)N(C(=O)OC(C)(C)C)C1=C2C=C([H])C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-32",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC23C4=CC=CC=C4N(C(=O)OC(C)(C)C)C2(C1)OC3(C5=CC=CC=C5)C5=CC=CC=C5"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "PhMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC2=C(C1)N(C(=O)OC(C)(C)C)C1=C2C=C([H])C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-32",
+                "content": "",
+                "yield_ratio": "68%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC23C4=CC=CC=C4N(C(=O)OC(C)(C)C)C2(C1)OC3(C5=CC=CC=C5)C5=CC=CC=C5"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "Ace"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC2=C(C1)N(C(=O)OC(C)(C)C)C1=C2C=C([H])C=C1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(=O)C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-33",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC23C4=CC=CC=C4N(C(=O)OC(C)(C)C)C2(C1)OC3(C(C6=CC=CC=C6)=O)C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "465 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": "PhMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC2=C(C1)N(C(=O)OC(C)(C)C)C1=C2C=C([H])C=C1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(=O)C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-33",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC(C)(C)OC(=O)N1CCC23C4=CC=CC=C4N(C(=O)OC(C)(C)C)C2(C1)OC3(C(C6=CC=CC=C6)=O)C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "465 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "1",
+            "ref_info": "Ace"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N(CCC1=C([H])N(C(=O)OC(C)(C)C)C2=C1C=C(OC)C=C2)C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-34",
+                "content": "",
+                "yield_ratio": "26%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": " from Tryptophan",
+                "SMILES": "CC(C)(C)OC(=O)N(CCC12C3=C(C=CC(OC)=C3)N(C(=O)OC(C)(C)C)C1([H])OC2(C4=CC=CC=C4)C4=CC=CC=C4)C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": "PhMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC(C)(C)OC(=O)N(CCC1=C([H])N(C(=O)OC(C)(C)C)C2=C1C=C(OC)C=C2)C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(±)-34",
+                "content": "",
+                "yield_ratio": "42% ",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1 ",
+                "other_info": "from Melatonin",
+                "SMILES": "CC(C)(C)OC(=O)N(CCC12C3=C(C=CC(OC)=C3)N(C(=O)OC(C)(C)C)C1([H])OC2(C4=CC=CC=C4)C4=CC=CC=C4)C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "1",
+            "ref_info": "Ace"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N(C(=O)C)[C@H](C(=O)OC)CC1=C([H])N(C(=O)OC(C)(C)C)C2=C1C=C([H])C=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(-)-35",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.5:1",
+                "other_info": " from Tryptophan",
+                "SMILES": "CC(C)(C)OC(=O)N(C(=O)C)[C@H](C(=O)OC)C[C@@]12C3=C(C=CC=C3)N(C(=O)OC(C)(C)C)[C@]1([H])OC2(C4=CC=CC=C4)C4=CC=CC=C4"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N(C(=O)C)[C@H](C(=O)OC)CC1=C([H])N(C(=O)OC(C)(C)C)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C(=O)C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "(-)-36",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "from Tryptophan",
+                "SMILES": "CC(C)(C)OC(=O)N(C(=O)C)[C@H](C(=O)OC)C[C@@]12C3=C(C=CC=C3)N(C(=O)OC(C)(C)C)[C@]1([H])O[C@]2(C4=CC=CC=C4)C(C4=CC=CC=C4)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Ace",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "465 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "1_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

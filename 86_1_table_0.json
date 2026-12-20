@@ -1,0 +1,1542 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1.2:1",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "32%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "28%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "AgOTf",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "17%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "40%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "AgOAc",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "52%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "trace",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Cs₂CO₃",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "trace",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOH",
+                        "amount": "20 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "40 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "35%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "60 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": null,
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": null,
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "40 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1.2:1",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "34%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "40 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "54%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "40 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields were determined from the isolated compound following chromatographic purification.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "40 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields were determined from the isolated compound following chromatographic purification.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "CsOAc",
+                        "amount": "40 mol %"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1.2:1",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "15%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1.2:1",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "trace",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhCl",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1.2:1",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "trace",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "40%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "40%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "0 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "amount 1a/2a=1:1.2",
+                "SMILES": "CC1=C(C(C3=CC=CC=C3)=O)C2=CC=CC=C2S1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1COC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "30%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Yields and the diastereomeric ratio (dr) were were determined by ¹H NMR analysis of the crude reaction mixture with 2,4,5-trichloropyrimidine as internal standard.",
+                "SMILES": "CC1(CC2=COC3=C(C=CC=C3)C2=O)SC2=CC=CC=C2C1C(C5=CC=CC=C5)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-20 °C",
+                "light_condition": "3 W LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.02 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "86_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

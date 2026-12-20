@@ -1,0 +1,1146 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group\n",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\";Yield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed\n",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": " 0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\"\nnot observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(ppy)₃",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbbpy)(PF₆)",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "Benzil",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "yield_ratio": "",
+                "other_info": "\"head to tail\";not observed\n",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "4 mol%"
+                    },
+                    {
+                        "content": "fac-Ir(ppy)₃",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "”head to head“\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed\n",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "amount": "0.1 M;0.5 mL",
+                        "content": "CH₂Cl₂"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "In the dark",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C1CCCC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "O=C1C2=C(CC13CCCC1=CC=CC=C13)C1=CC=CC=C1N2"
+            },
+            {
+                "other_info": "\"head to tail\";not observed",
+                "SMILES": "O=C1CC2(CCCC3=CC=CC=C32)C2=C1NC1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\"not observed\n",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "0.25 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed\n",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "0.1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "amount": "0.1 M;0.5 mL",
+                        "content": "CH₂Cl₂"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\";Yield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "455 nm light source",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\" \nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "yield_ratio": "",
+                "other_info": "\"head to head\";not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ=405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "yield_ratio": "",
+                "other_info": "\"head to tail\";not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd (OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "17%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.\n",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "19%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "\"head to head\"\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "\"head to tail\";not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Y(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Traceless directing group",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=CC=N1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.50 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "6%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "head to head\nYield was determined by GC-FID analysis.",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC2=C(NC3=C2C=CC=C3)C1=O"
+            },
+            {
+                "other_info": "head to tail;not observed",
+                "SMILES": "C4=CC(OC)=CC=C4C1CC(=O)C2=C1C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Eu(OTf)₃",
+                        "amount": "4 mol%;0.004 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    },
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;0.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "20-30 °C",
+                "light_condition": "16 W blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "11_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

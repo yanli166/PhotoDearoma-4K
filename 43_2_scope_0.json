@@ -1,0 +1,721 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "7g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC1=CC2=C(C=CC=C2)N1C(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10g",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "¹H NMR yield of the crude reaction. Homodimeric mixture of anti-head-to-head and anti-head-to-tail were observed and the structure of the major dimer is shown. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@]3([H])C4=C(C=CC=C4)N(C(=O)OC(C)(C)C)[C@]3(C#N)[C@@]12C#N"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂(dtbbpy)]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(C)=O)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "8",
+                "content": "",
+                "amount": "3 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9h",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C([Si](C)(C)C)C[C@@]12C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆  ",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": " N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(C)=O)=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10h",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "¹H NMR yield of the crude reaction.Homodimeric mixture of anti-head-to-head and anti-head-to-tail were observed and the structure of the major dimer is shown.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@]2([H])[C@@]1(C(=O)C)[C@@]1([H])C3=C(C=CC=C3)N(C(=O)OC(C)(C)C)[C@@]21C((=O)C)"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂(dtbbpy)]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7i",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC2=C(C=CC=C2)N1C(C3=CC=CC=C3)=O"
+            },
+            {
+                "Idt": "8",
+                "content": "",
+                "amount": "3 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9i",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H]([Si](C)(C)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆ ",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7i",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C1=CC2=C(C=CC=C2)N1C(C3=CC=CC=C3)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10i",
+                "content": "",
+                "yield_ratio": "28%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "¹H NMR yield of the crude reaction.Homodimeric mixture of anti-head-to-head and anti-head-to-tail were observed and the structure of the major dimer is shown. ",
+                "SMILES": "COC(=O)[C@]12N(C(C6=CC=CC=C6)=O)C3=C(C=CC=C3)[C@@]1([H])[C@]1(C(=O)OC)N(C(C6=CC=CC=C6)=O)C3=C(C=CC=C3)[C@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂(dtbbpy)]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ = 56.1 kcal/mol\nCalculated T₁ -S₀ free energy gaps at the (U)B3LYP/6-311+G(2d,p) level of theory.\n",
+                "SMILES": "COC(=O)C1=CC2=C(C=CC=C2)N1C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "",
+                "content": "SiMe₃",
+                "amount": "3 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "A control experiment with indole 7j in the absence of an alkene."
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9j",
+                "content": "",
+                "yield_ratio": ">95%",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1 ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "16:1 ",
+                "other_info": "crude\nIsolated yield after purification on silica gel.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H]([Si](C)(C)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆  ",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂ ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": "(b).A control experiment with indole 7j in the absence of an alkene."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eₜ = 56.1 kcal/mol\nCalculated T₁ -S₀ free energy gaps at the (U)B3LYP/6-311+G(2d,p) level of theory.\n",
+                "SMILES": "COC(=O)C1=CC2=C(C=CC=C2)N1C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "8",
+                "content": "",
+                "amount": "1 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9j",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H]([Si](C)(C)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆ ",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂ ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "1",
+            "ref_info": "with 1 equiv. of 8"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ = 54.4 kcal/mol\nCalculated T₁ -S₀ free energy gaps at the (U)B3LYP/6-311+G(2d,p) level of theory.\n",
+                "SMILES": "N#CC1=CC2=C(C=CC=C2)N1C(C3=CC=CC=C3)=O"
+            },
+            {
+                "Idt": "8",
+                "content": "",
+                "amount": "3 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9f",
+                "content": "",
+                "yield_ratio": "28%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "¹H NMR yield of the crude reaction.",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C2=CC=CC=C2[C@@]2([H])C([Si](C)(C)C)C[C@@]12C#N"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ=54.4 kcal/mol",
+                "SMILES": "N#CC1=CC2=C(C=CC=C2)N1C(C3=CC=CC=C3)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10f",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "¹H NMR yield of the crude reaction. Homodimeric mixture of anti-head-to-head and anti-head-to-tail were observed and the structure of the major dimer is shown.",
+                "SMILES": "C6=CC=CC=C6C(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@]3([H])C4=C(C=CC=C4)N(C(C6=CC=CC=C6)=O)[C@]3(C#N)[C@@]12C#N"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂(dtbbpy)]PF₆",
+                        "amount": "2 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ\n = 56.1 kcal/mol\nCalculated T₁ -S₀ free energy gaps at the (U)B3LYP/6-311+G(2d,p) level of theory.\n",
+                "SMILES": "COC(=O)C1=CC2=C(C=CC=C2)N1C(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "98%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Isolated yield after purification on silica gel.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@]2([H])[C@@]1(C(=O)OC)[C@@]1([H])C3=C(C=CC=C3)N(C(=O)OC(C)(C)C)[C@@]21C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆ ",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC2=C(C=CC=C2)N1C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "8",
+                "content": "",
+                "amount": "3 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9g",
+                "content": "",
+                "yield_ratio": "24%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "¹H NMR yield of the crude reaction.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C([Si](C)(C)C)C[C@@]12C#N"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(Me)ppy)₂dtbbpy]PF₆ ",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

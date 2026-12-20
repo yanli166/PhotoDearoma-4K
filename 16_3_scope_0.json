@@ -1,0 +1,434 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=CC=CC=N1"
+            },
+            {
+                "Idt": "2l",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "82/83%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.8:1",
+                "other_info": "The d.r. values were determined by ¹H NMR spectroscopy, and ee values were determined by UPC² analysis.",
+                "SMILES": "C3=CC=CC=C3[C@@H]1[C@@H](C3=CC=CC=C3)C[C@H]1C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-RaPr₂",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "23 W CFL",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "16_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=CC=CC=N1"
+            },
+            {
+                "Idt": "2m",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCCCOC([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "31%",
+                "enantiomeric_excess": "82%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "The d.r. values were determined by ᣳH NMNR spectroscopy, and the ee values were determined by UPC² analysis.\nThe absolute configuration of 3q-major was determined to be 1R,2R,2as,7aR by X-ray crystallography, and 3q-minor was determined to be 1R,2R,2aR,7aS. ",
+                "SMILES": "C3=CC=CC=C3[C@@H]1[C@@H](OCCCC)C[C@H]1C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-RaPr₂",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "23 W CFL",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "16_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=CC=CC=N1"
+            },
+            {
+                "Idt": "2n",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)C(C)=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "78/77%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.3:1",
+                "other_info": "The d.r. values were determined by ᣳH NMNR\nspectroscopy, and the ee values were determined by UPC² analysis.",
+                "SMILES": "C3=CC=CC=C3[C@H]1[C@H](C(=O)C2=CC=CC=N2)C[C@@]1(C(C)C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃ ",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-RaPr₂",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "23 W CFL",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "16_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=CC=CC=N1"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(CC1=CC=CC=C1)=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "55%",
+                "enantiomeric_excess": "76/86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "The d.r. values were determined by ᣳH NMNR spectroscopy, and the ee values were determined by UPC² analysis.",
+                "SMILES": "C3=CC=CC=C3C[C@@]1(C)C[C@@H](C(=O)C2=CC=CC=N2)[C@@H]1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "L₄-RaPr₂",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "23 W CFL",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "16_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=CC=CC=N1"
+            },
+            {
+                "Idt": "2p",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C([H])=C([H])CC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "25%",
+                "enantiomeric_excess": "72/81% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 ",
+                "other_info": "The d.r. values were determined by ᣳH NMNR spectroscopy, and the ee values were determined by UPC² analysis.",
+                "SMILES": "C3=CC=CC=C3[C@@H]1[C@@H](CC)C[C@H]1C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-RaPr₂",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "72 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "23 W CFL",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "16_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=CC=CC=N1"
+            },
+            {
+                "Idt": "2q",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C([H])C2=C(C=CC=C2)C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "84/75%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.2:1",
+                "other_info": "The d.r. values were determined by ᣳH NMNR spectroscopy, and the ee values were determined by UPC² analysis.\nThe absolute configuration of 3q-major was determined to be 1R,2R,2as,7aR by X-ray crystallography, and 3q-minor was determined to be 1R,2R,2aR,7aS. ",
+                "SMILES": "C5=CC=CC=C5[C@H]1[C@H](C(=O)C2=CC=CC=N2)[C@@H]2CC3=C(C=CC=C3)[C@H]12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-RaPr₂\n",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "23 W CFL",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "16_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

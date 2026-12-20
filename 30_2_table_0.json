@@ -1,0 +1,826 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl (1)\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "NR",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl (1)\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂)",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl (1)\n",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Rose Bengal  ",
+                        "amount": "1 mol%",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁-S₀) = 40.9 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹\n",
+                        "SMILES": "O([Na])C1=C(I)C2=C(C=C1I)C(C1=C(Cl)C(Cl)=C(Cl)C(Cl)=C1C(=O)(O[Na]))=C1C=C(I)C(=O)C(I)=C1O2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "15 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = phenyl (2)",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "Ar = phenyl (2)\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(C=CC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "other_info": "Ar = phenyl (2)",
+                "yield_ratio": "99%",
+                "SMILES": "C6=CC=CC=C6C1C2C=CC3(C=C2)C(=O)NCC5=CC=CC=C5C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Rose Bengal",
+                        "amount": "1 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 40.9 kcal mol⁻¹;ΔG(T₁-S₀) = 48.7 kcal mol⁻¹\n",
+                        "Idt": "Ⅰ",
+                        "SMILES": "O([Na])C1=C(I)C2=C(C=C1I)C(C1=C(Cl)C(Cl)=C(Cl)C(Cl)=C1C(=O)(O[Na]))=C1C=C(I)C(=O)C(I)=C1O2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "15 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂)",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienylT\n",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₂(dtbbpy)PF₆ ",
+                        "amount": "1 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 49.2 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹\n",
+                        "Idt": "Ⅱ",
+                        "SMILES": "CC(C)(C)C1=CC2=N(->[Ir+]34(<-N5=CC=CC=C5C5=C3C=CC=C5)(<-N3=C(C=CC=C3)C3=C4C=CC=C3)<-N3=C2C=C(C(C)(C)C)C=C3)C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "15 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "other_info": "Ar = 2-thienyl",
+                "yield_ratio": "ND",
+                "Idt": "",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "1 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 57.8 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹",
+                        "Idt": "Ⅲ",
+                        "SMILES": "C1=CC=C2[Ir]34(C5=C(C6=CC=CC=N->36)C=CC=C5)(<-N3=C(C2=C1)C=CC=C3)<-N1=C(C2=CC=CC=N->42)C=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "15 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "99%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 59.8 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹\n",
+                        "Idt": "Ⅳ",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "15 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂)",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbbpy)PF₆",
+                        "amount": "1 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 60.8 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹\n",
+                        "Idt": "Ⅴ",
+                        "SMILES": "CC(C)(C)C1=CC2=N(->[Ir+]34(<-N5=C(C=CC(C(F)(F)F)=C5)C5=C3C=C(F)C=C5F)(<-N3=CC(C(F)(F)F)=CC=C3C3=C4C=C(F)C=C3F)<-N3=C2C=C(C(C)(C)C)C=C3)C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.\n",
+                "light_condition": "15 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone",
+                        "amount": "1 mol%",
+                        "Idt": "Ⅵ",
+                        "other_info": "ΔG(T₁-S₀) = 65.4 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.\n",
+                "light_condition": "15 W blue LEDs\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "other_info": "Ar = 2-thienyl",
+                "yield_ratio": "ND",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone",
+                        "amount": "5 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 65.4 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹",
+                        "Idt": "Ⅵ",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Me₂CO\n",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t",
+                "light_condition": "15 W 405 nm purple LEDs\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%",
+                        "Idt": "Ⅳ",
+                        "other_info": "ΔG(T₁-S₀) = 59.8 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.\n",
+                "light_condition": "15 W blue LEDs\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%",
+                        "Idt": "Ⅳ",
+                        "other_info": "ΔG(T₁-S₀) = 59.8 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "15 W blue LEDs\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": "MeCN"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl\n",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N(CC3=CC=CC=C3)C(=O)C1=CC=CS1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Ar = 2-thienyl\nThe yield was determined by ¹H NMR spectroscopy against an internal standard (CH₂Br₂).",
+                "SMILES": "C4=CC=CC=C4CN1C(=O)C2C3(SC=CC3[C@]2(C5=CC=CC=C5)[H])C1=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "ND",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ar = 2-thienyl",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(S2)C(=O)NCC4=CC=CC=C4C(=O)C13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%",
+                        "other_info": "ΔG(T₁-S₀) = 59.8 kcal mol⁻¹;ΔG(T₁-S₀) = 48.3 kcal mol⁻¹\n",
+                        "Idt": "Ⅳ",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.\n",
+                "light_condition": "15 W blue LEDs\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "30_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "1",
+            "ref_info": "MeOH"
+        }
+    }
+]

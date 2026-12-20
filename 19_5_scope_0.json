@@ -1,0 +1,541 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OCC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine "
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5b",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12N(C(=O)OC(C)(C)C)C3=CC=CC=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C((=O)OC3=CC=CC=C3))=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine "
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5c",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)OC6=CC=CC=C6)C12N(C(=O)OC(C)(C)C)C3=CC=CC=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OCC3=CC=CC=C3)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5d",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C6=CC=CC=C6COC(=O)C12N(C(=O)OC(C)(C)C)C3=CC=CC=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)C)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5e",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)C12N(C(=O)OC(C)(C)C)C3=CC=CC=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C#N)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5f",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC12N(C(=O)OC(C)(C)C)C3=CC=CC=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC(Cl)=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": " imine"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5g",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12N(C(=O)OC(C)(C)C)C3=CC=C(Cl)C=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "C3=CC=CC=C3COC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5h",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12N(C(=O)OCC6=CC=CC=C6)C3=CC=CC=C3C1(~[HH])N1C2(C(=O)OC)C2=C(C=CC(C)=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "imine"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5i",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C12N(C(=O)OC(C)(C)C)C3=CC=CC=C3C1(~[HH])N1C2(C6=CC=CC=C6)C2=C(C=CC=C2)S1(=O)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "purple LEDs (λₘₐₓ= 405 nm)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "19_5_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

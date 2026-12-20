@@ -1,0 +1,1384 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "5i",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole    ",
+                "SMILES": "C2=CC=CC=C2C1=NC=C(C(=O)OC)O1"
+            },
+            {
+                "Idt": "4i",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": " alkene",
+                "SMILES": "C=CCCC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "79:21",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(CCC)CC2(C(=O)OC)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5j",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole    ",
+                "SMILES": "C2=CC=CC=C2C1=NC=C(C(=O)OC)O1"
+            },
+            {
+                "Idt": "4j",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C=CN1C=CN=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "83:17",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C4=CC=CC=C4C1=NC2([H])C(N3C=CN=C3)CC2(C(=O)OC)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5k",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "FC1=CC=CC=C1C1=NC=CO1"
+            },
+            {
+                "Idt": "4k",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "N#CC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "70:30",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "N#CC1CC2([H])OC(C3=CC=CC=C3F)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5l",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "ClC1=CC=CC=C1C1=NC=CO1"
+            },
+            {
+                "Idt": "4l",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "35%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "＞95:5",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])OC(C3=CC=CC=C3Cl)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5m",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole ",
+                "SMILES": "FC(F)(F)C1=CC(C2=NC=CO2)=CC=C1"
+            },
+            {
+                "Idt": "4m",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "87:13",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])OC(C3=CC=CC(C(F)(F)F)=C3)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5n",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole ",
+                "SMILES": "COC1=CC=C(C2=NC=CO2)C=C1"
+            },
+            {
+                "Idt": "4n",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "89:11",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])OC(C3=CC=C(OC)C=C3)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5o",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole  ",
+                "SMILES": "OCC1=CC=C(C2=NC=CO2)C=C1"
+            },
+            {
+                "Idt": "4o",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "86:14",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])OC(C3=CC=C(CO)C=C3)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5p",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole  ",
+                "SMILES": "CC(C)(C)C1=CC=C(C2=NC=CO2)C=C1"
+            },
+            {
+                "Idt": "4p",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "85:15",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])OC(C3=CC=C(C(C)(C)C)C=C3)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5q",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "C1=CN=CC(C2=NC=CO2)=C1"
+            },
+            {
+                "Idt": "4q",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "89:11",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "COC(=O)C1CC2([H])OC(C3=CC=CN=C3)=NC12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5r",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole  ",
+                "SMILES": "C2=CC=CC=C2C1=CN=C(C2=CC=CC=C2)O1"
+            },
+            {
+                "Idt": "4r",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "89:11",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])CC(C(=O)OC)C2(C3=CC=CC=C3)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5s",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole  ",
+                "SMILES": "C2=CC=CC=C2C1=COC(C2=CC=CC=C2)=N1"
+            },
+            {
+                "Idt": "4s",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "86:14",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2(C3=CC=CC=C3)C(C(=O)OC)CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5t",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "C2=CC=CC=C2C1=NC(C(=O)OCC)=CO1"
+            },
+            {
+                "Idt": "4t",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "46%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "84:16",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2(C(=O)OCC)C(C(=O)OC)CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole ",
+                "SMILES": "C2=CC=CC=C2C1=NC=CO1"
+            },
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "N#CC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "67:33",
+                "other_info": "[X-ray]\nd.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(C#N)CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5b",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole  ",
+                "SMILES": "C2=CC=CC=C2C1=NC=CO1"
+            },
+            {
+                "Idt": "4b",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "87:13",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(C(=O)OC)CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5c",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "C2=CC=CC=C2C1=NC=CO1"
+            },
+            {
+                "Idt": "4c",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C((=O)C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "89:11",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(C((=O)C))CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5d",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole   ",
+                "SMILES": "C2=CC=CC=C2C1=NC=CO1"
+            },
+            {
+                "Idt": "4d",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C(=O)(N(C)(C))C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "50%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "89:11",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(C(=O)(N(C)(C)))CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5e",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "C2=CC=CC=C2C1=NC=CO1"
+            },
+            {
+                "Idt": "4e",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\n",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(C3=CC=CC=C3)CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": "6e, R = Ph, n.d."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5f",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole",
+                "SMILES": "C2=CC=CC=C2C1=NC=CO1"
+            },
+            {
+                "Idt": "4f",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": " alkene",
+                "SMILES": "CCCCCCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": " n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = nHex\n",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])C(CCCCCC)CC2([H])O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "1",
+            "ref_info": "6f, R = nHex, n.d."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5g",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole ",
+                "SMILES": "C2=CC=CC=C2C1=CN=C(C2=CC=CC=C2)O1"
+            },
+            {
+                "Idt": "4g",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": " alkene",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "65:35",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C3=CC=CC=C3C1=NC2([H])CC(C3=CC=CC=C3)C2(C3=CC=CC=C3)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5h",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "oxazole ",
+                "SMILES": "C2=CC=CC=C2C1=CN=C(C2=CC=CC=C2)O1"
+            },
+            {
+                "Idt": "4h",
+                "content": "",
+                "amount": "10.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": " alkene",
+                "SMILES": "FC(F)(F)C1=CC=C(C=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "69:31",
+                "other_info": "d.r. and r.r. values were determined through crude ¹H NMR analysis by using CH₂Br₂ as an internal standard.",
+                "SMILES": "C4=CC=CC=C4C1=NC2([H])CC(C3=CC=C(C(F)(F)F)C=C3)C2(C4=CC=CC=C4)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

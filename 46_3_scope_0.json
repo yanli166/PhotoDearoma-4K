@@ -1,0 +1,2958 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N1(C(=O)C2=CC=CC=C2C1=O)C1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "21",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(N1(C(=O)C2=CC=CC=C2C1=O))C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "FC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "22",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(F)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "ClC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "23",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": ">20:1 dr after purification.\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(Cl)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)C1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "24",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1([Si](C)(C)C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "25",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "19%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "n=3\n<2% intramolecular\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(CC=C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": "n=3(25)"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "26",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1 ",
+                "other_info": "n=4\n<2% intramolecular\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1(CC=C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "1",
+            "ref_info": "n=4(26)"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "27",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])CCC=C)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "content": "\n",
+                        "amount": "10 eq.",
+                        "SMILES": "[H]/C=C/CCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "28",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])CCCCCl)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "[H]/C=C/CCCCCl"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "29",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "92%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCOC(=O)CCC1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCOC(=O)CC/C=C/[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "30",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "O(COC)CCC1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "O(COC)CC/C=C/[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "31",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "C5CCCCC5C1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1CCCCC1/C=C/[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "32",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "38%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC(C)(C)C1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC(C)(C)/C=C/[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "33",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])C13CC4CC(CC(C4)C1)C3)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "[H]/C=C/C12CC3CC(CC(C3)C1)C2"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "34",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])C1=CC=CC=C1)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "[H]/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "35",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])C1=CC3=C(C=CC=C3)C=C1)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "[H]/C=C/C1=CC=C2C=CC=CC2=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "36",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC1=C(C2([H])CC3C=CC2(C)C2=C3N=CC=C2)C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC1=C(/C=C/[H])C=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "37",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])C1=CC(Br)=CC=C1)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "[H]/C=C/C1=CC(Br)=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "38",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(CC1([H])C1=CC=C(OC(=O)C)C=C1)C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC(=O)OC1=CC=C(/C=C/[H])C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "39",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC(=O)OC1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC(=O)O/C=C/[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "40",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "5:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of all for diastereo- and regioisomers.\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "N(C=O)C1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "N(C=O)/C=C/[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "41",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "28%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "28% yield from 3-cis-hexene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCC1([H])C2C=CC(C3=C2C=CC=N3)C1([H])CC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC/C=C/CC"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "0",
+            "ref_info": "28% yield from 3-cis-hexene"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "41",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "38%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "15:1",
+                "other_info": "38% yield from 3-trans-hexene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCC1([H])C2C=CC(C3=C2C=CC=N3)C1([H])CC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC/C=C/CC"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "1",
+            "ref_info": "38% yield from 3-trans-hexene"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "91% yield (10:1 dr)"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "in flow (1.2mmol/h)\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    },
+                    {
+                        "content": "BF₃·OEt₂",
+                        "Idt": "1.25  eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "81% yield in flow (1.2mmol/h)"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "42",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "37%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3.5:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from 2-cis-hexene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCC1([H])C2(C)C=CC(C3=C2C=CC=N3)C1(C)[H]"
+            },
+            {
+                "Idt": "43",
+                "isolated_yield": "11%",
+                "diastereomeric_ratio": "10:1",
+                "SMILES": "CCCC1([H])C2C=CC(C)(C3=C2N=CC=C3)C1(C)[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C/C=C/CCC"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "30",
+            "rxn_id": "0",
+            "ref_info": "from 2-cis-hexene"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "42",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3.5:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from 2-trans-hexene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCC1([H])C2(C)C=CC(C3=C2C=CC=N3)C1(C)[H]"
+            },
+            {
+                "Idt": "43",
+                "yield_ratio": "18%",
+                "diastereomeric_ratio": "10:1",
+                "SMILES": "CCCC1([H])C2C=CC(C)(C3=C2N=CC=C3)C1(C)[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C/C=C/CCC"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "30",
+            "rxn_id": "1",
+            "ref_info": "from 2-trans-hexene"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "44",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "from cis-cyclohexene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "[H]C12CCCCC1([H])C1C=CC2C2=CC=CN=C21"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=CCCCC1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "32",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "45",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "15:1",
+                "other_info": "from cis-cycloheptene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(C3=NC=CC=C31)C1([H])CCCCCC21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=CCCCCC1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "33",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "46",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "94%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "from cis-cyclooctene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(C3=NC=CC=C31)C1([H])CCCCCCC21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=C\\CCCCCC/1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "34",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "47",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.5:1",
+                "other_info": "from cis-cycloocadiene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(C3=NC=CC=C31)C1([H])CC/C=C\\CCC21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=C\\CC/C=C\\CC/1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "35",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "48",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from cis-Me-styrene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.\n",
+                "SMILES": "C5=CC=CC=C5C1([H])C2(C)C=CC(C3=C2C=CC=N3)C1(C)[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=CC=CC=C1/C=C/C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "36",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "49",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "36%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from indene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.\n",
+                "SMILES": "CC12C=CC(C3=NC=CC=C31)C1([H])CC3=C(C=CC=C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=CC2=C(C=CC=C2)C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "37",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "50",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "from dihydro-naphthalene\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(C3=NC=CC=C31)C1([H])CCC3=C(C=CC=C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "C1=CC2=C(C=CC=C2)CC1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "38",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "51",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<2%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCC1(CC)CC2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.\n",
+                        "SMILES": "CCC(=C[H])CC"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "39",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(CC)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ \n",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "52",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<2%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CC12C=CC(C3=C1C=CC=N3)C(C)([H])C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CC=C(C)C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "40",
+            "rxn_id": "0",
+            "ref_info": "R = H"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "52",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<2%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereom\nR=Me",
+                "SMILES": "CC12C=CC(C3=C1C=CC=N3)C(C)(C)C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ ",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "other_info": "R=Me",
+                        "SMILES": "CC(C)=C(C)C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "40",
+            "rxn_id": "1",
+            "ref_info": "R = Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3CCCCC3C1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1 ",
+                "other_info": " >20:1 dr after purification.\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(C5CCCCC5)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ \n",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": ">20:1 dr after purification.\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(C5=CC=CC=C5)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂​ \n",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(C(=O)OC)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[O[Si](C)(C)C(C)(C)C]CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "yields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(CO[Si](C)(C)C(C)(C)C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)OC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "20",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": ">20:1 dr after purification.\nyields of isolated prroducts were reported as combined yields of both diastereomers.\ndr and rr were determined by NMR analysis of the unpurified mixture; average of two runs.",
+                "SMILES": "CCCCC1([H])CC2C=CC1(OC(=O)C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "amount": "10 eq.",
+                        "SMILES": "CCCCC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆\n",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

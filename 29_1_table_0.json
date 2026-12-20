@@ -1,0 +1,699 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.2:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio. \nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield. ",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": "0.04 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "regioisomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.2:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio. \nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield. ",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "1.8:1",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.\nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhMe",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "16:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.\nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "94%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "16:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.\nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "14 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.\nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "0.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "14 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1:1.6",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.\nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "0.2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "14 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1:20",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.\nEntries with a ratio showed no other proton signals and full conversion with isolation of a mixture of 2a and 3a in near quantitative yield.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "0.1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "2CzPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "Naphthol",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)C)C1=C(OCCC=C)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "rac-2a",
+                "regioisomeric_ratio": "N/A",
+                "other_info": "rr: Determined by ¹H-crude NMR ratio.",
+                "SMILES": "[H][C@]12CCO[C@@]13C1=CC=CC=C1[C@@]3([H])C=C(C(C)=O)C2"
+            },
+            {
+                "Idt": "rac-3a",
+                "SMILES": "CC(=O)[C@@]12C=CC3=C(C=CC=C3)[C@@]13OCC[C@H]3C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "rt",
+                "light_condition": "455 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "29_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

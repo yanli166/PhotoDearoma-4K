@@ -1,0 +1,814 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "C1",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "N[C@@H]1CCCC[C@H]1N"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.\n ",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C8",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C2",
+                        "SMILES": "CC(C)(C)[C@@H](N)[C@@H](C(C)(C)C)N"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "C3",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "NC1=CC=C2C=CC=CC2=C1C1=C(N)C=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "72:27",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4",
+                        "SMILES": "N[C@@H](C1=CC=CC=C1)[C@@H](N)C1=CC=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "75:25",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C5",
+                        "SMILES": "CC1=CC=CC=C1[C@H](N)[C@@H](N)C1=C(C)C=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "71:29",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "C6",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "CC1=CC(C)=CC([C@H](N)[C@@H](N)C2=CC(C)=CC(C)=C2)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "79:21",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C7",
+                        "SMILES": "CC(C)(C)C1=CC=C([C@H](N)[C@@H](N)C2=CC=C(C(C)(C)C)C=C2)C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "83:17",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C8",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Diethyl ether",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The conversion was determined by ¹H NMR analysis of the crude mixture after 15 h.",
+                "SMILES": "C2=CC=CC=C2C(=C)COC1=CC=CC=C1/C=C/C(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "83:17",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The er was determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C4=CC=CC=C4[C@]12COC3=CC=CC=C3[C@H]1[C@H](C(C)=O)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C8",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "15 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (λ = 456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "7_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

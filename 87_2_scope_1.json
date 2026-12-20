@@ -1,0 +1,431 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=C)C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)OC3=CC=CC=C3)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "trace",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 19:1",
+                "other_info": "",
+                "SMILES": "C6=CC=CC=C6OC(=O)[C@@]12C[C@](C(=O)C3=CC=CC=C3)(C3=CC=CC=C3)[C@@]([H])(CC3=C1C=CC=C3)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "other_info": "H1=terminal reductant 1",
+                        "Idt": "H1",
+                        "SMILES": "C2=CC=CC=C2CN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis (5-methoxythophen-2-yl) pyrazine-2,3-dicarbonitrile.",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "other_info": "C1=chiral phosphoric acid catalyst \nR=Ar¹",
+                        "Idt": "C1",
+                        "SMILES": "COC1=C(C2=CC=C3CCC45CCC6=CC=C(C7=C(OC)C(OC)=C(OC)C=C7)C(=C64)OP(=O)(O)OC2=C35)C=CC(OC)=C1OC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CPME",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": "CPME=Cyclopentyl methyl ether"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_2_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=C)C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)C1=NC=CC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "59%",
+                "enantiomeric_excess": "63%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 19:1",
+                "other_info": "Ees were determined by HPLC analysis on a chiral stationary phase.",
+                "SMILES": "CC(C)(C)OC(=O)[C@@]12C[C@](C(=O)C3=CC=CC=C3)(C3=CC=CC=C3)[C@@]([H])(CC3=C1C=CC=C3)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "other_info": "H1=terminal reductant 1",
+                        "Idt": "H1",
+                        "SMILES": "C2=CC=CC=C2CN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis (5-methoxythophen-2-yl) pyrazine-2,3-dicarbonitrile.",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "other_info": "C1=chiral phosphoric acid catalyst 1\nR=Ar¹",
+                        "Idt": "C1",
+                        "SMILES": "COC1=C(C2=CC=C3CCC45CCC6=CC=C(C7=C(OC)C(OC)=C(OC)C=C7)C(=C64)OP(=O)(O)OC2=C35)C=CC(OC)=C1OC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CPME",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": "CPME = Cyclopentyl methyl ether"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_2_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=C)C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "4",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "55%",
+                "enantiomeric_excess": "68%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 19:1",
+                "other_info": "Ees were determined by HPLC analysis on a chiral stationary phase.",
+                "SMILES": "CC(C)OC(=O)[C@@]12C[C@](C(=O)C3=CC=CC=C3)(C3=CC=CC=C3)[C@@]([H])(CC3=C1C=CC=C3)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "other_info": "H1=terminal reductant 1",
+                        "Idt": "H1",
+                        "SMILES": "C2=CC=CC=C2CN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "Idt": "",
+                        "other_info": "DPZ = 5,6-bis (5-methoxythophen-2-yl) pyrazine-2,3-dicarbonitrile.",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "other_info": "C1=chiral phosphoric acid catalyst 1\nR=Ar¹",
+                        "Idt": "C1",
+                        "SMILES": "COC1=C(C2=CC=C3CCC45CCC6=CC=C(C7=C(OC)C(OC)=C(OC)C=C7)C(=C64)OP(=O)(O)OC2=C35)C=CC(OC)=C1OC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CPME",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": "CPME=Cyclopentyl methyl ether"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_2_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=C)C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "5",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "61%",
+                "enantiomeric_excess": "73% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 19:1",
+                "other_info": "Ees were determined by HPLC analysis on a chiral stationary phase.",
+                "SMILES": "COC(=O)[C@@]12C[C@](C(=O)C3=CC=CC=C3)(C3=CC=CC=C3)[C@@]([H])(CC3=C1C=CC=C3)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "other_info": "H1=terminal reductant 1",
+                        "Idt": "H1",
+                        "SMILES": "C2=CC=CC=C2CN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis (5-methoxythophen-2-yl) pyrazine-2,3-dicarbonitrile.",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C1",
+                        "other_info": "C1=chiral phosphoric acid catalyst 1\nR=Ar¹",
+                        "SMILES": "COC1=C(C2=CC=C3CCC45CCC6=CC=C(C7=C(OC)C(OC)=C(OC)C=C7)C(=C64)OP(=O)(O)OC2=C35)C=CC(OC)=C1OC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CPME",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": "CPME = Cyclopentyl methyl ether"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_2_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=C)C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "6",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "76%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 19:1",
+                "other_info": "Ees were determined by HPLC analysis on a chiral stationary phase.",
+                "SMILES": "CCOC(=O)[C@@]12C[C@](C(=O)C3=CC=CC=C3)(C3=CC=CC=C3)[C@@]([H])(CC3=C1C=CC=C3)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "other_info": "H1=terminal reductant 1",
+                        "Idt": "H1",
+                        "SMILES": "C2=CC=CC=C2CN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C1",
+                        "other_info": "C1=chiral phosphoric acid catalyst 1\nR=Ar¹",
+                        "SMILES": "COC1=C(C2=CC=C3CCC45CCC6=CC=C(C7=C(OC)C(OC)=C(OC)C=C7)C(=C64)OP(=O)(O)OC2=C35)C=CC(OC)=C1OC"
+                    },
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis (5-methoxythophen-2-yl) pyrazine-2,3-dicarbonitrile.",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CPME",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": "CPME = Cyclopentyl methyl ether"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "25 °C",
+                "light_condition": "3 W Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_2_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

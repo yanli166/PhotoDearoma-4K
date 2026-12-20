@@ -1,0 +1,708 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<5%",
+                "enantiomeric_excess": "n.d.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "n.d., not determined \nReaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internal standard.",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "Idt": "2a",
+                        "other_info": "Ar: 3,5-CF₃C₆H₃",
+                        "SMILES": "C[Si](C)(C)OC(C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)(C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)[C@@H]1CCCN1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-Dichloroethane",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "63%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Reaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internal standard.\nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene) triphenylphosphorane.",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2b",
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "SMILES": "CC(C)(C)[C@H](N)CN(CC)CC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-Dichloroethane",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Reaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internal standard.\nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene) triphenylphosphorane.",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "Idt": "2c",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-Dichloroethane",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Reaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internaal standard.\nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene triphenylphosphorane.",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-Dichloroethane",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Reaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internaal standard. \nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene) triphenylphosphorane.",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "n.d.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Reaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internal standard.\nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene) triphenylphosphorane.\nn.d.,not determined",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "n.d.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "n.d.,not determined\nReaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internal standard.\nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene) triphenylphosphorane.",
+                "SMILES": "CCOC(=O)/C=C/C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "0.1mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C(=O)C1=CN(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "n.d.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "n.d.,not determined\nReaction yields were measured by ᣳH NMR analysis of the crude reaction mixture using dibromomethane as the internal standard.\nThe e.e. values were determined by chiral stationary phase ultra-performance convergence chromatography (UPC²) after derivatization of the [2+2] cycloadduct with (carbethoxymethylene triphenylphosphorane.",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%;0.02 mmol",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M;0.4 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

@@ -1,0 +1,744 @@
+[
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "A1",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = I",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "C1",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "37%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "PMP = 4-MeOC₆H₄",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": "Gd³⁺"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "A1",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = I",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "C1",
+                "yield_ratio": "30%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "40%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "PMP = 4-MeOC₆H₄",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Dy(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "1",
+            "ref_info": "Dy³⁺"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "A1",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = I",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "C1",
+                "yield_ratio": "no reaction",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "PMP = 4-MeOC₆H₄",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "amount": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "2",
+            "ref_info": "Sc³⁺"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "A1",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = I\n",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(I)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "C1",
+                "yield_ratio": "no reaction",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "PMP = 4-MeOC₆H₄",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Y(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "L₄-TQCPh₃",
+                        "amount": "10 mol%",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "3",
+            "ref_info": "Y³⁺"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = Br",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(Br)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A3",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = Cl",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(Cl)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "83%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A4",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = F",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)N1)N1C=C(F)C=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "79%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A5",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = H",
+                "SMILES": "[H]C1=CN(C(=O)C2=CC3=C(C=CC=C3)N2)N=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A6",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = Me",
+                "SMILES": "CC1=CN(C(=O)C2=CC3=C(C=CC=C3)N2)N=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "65%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "A7",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = OMe",
+                "SMILES": "COC1=CN(C(=O)C2=CC3=C(C=CC=C3)N2)N=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "C1",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "74%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C([C@@H]2CC3=C(NC4=C3C=CC=C4)C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "B1",
+                        "other_info": "PMP = 4-MeOC₆H₄",
+                        "SMILES": "COC1=CC=C(C=C)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "L₄-TQCPh₃",
+                        "SMILES": "C(C7C=CC=CC=7)(C7C=CC=CC=7)(C7C=CC=CC=7)N1[H][O-][N@@+]2(CCCC[N@+]34CC5=C(C=CC=C5)C[C@H]3C(=O)N(C(C8C=CC=CC=8)(C8C=CC=CC=8)(C8C=CC=CC=8))[H][O-]4)CC3=C(C=CC=C3)C[C@H]2C1=O"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "blue LED (400 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "93_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

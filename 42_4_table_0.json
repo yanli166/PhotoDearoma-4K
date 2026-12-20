@@ -1,0 +1,153 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "IM1-[A]-S₀",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[A] = none",
+                "SMILES": "COC1=CC2=[NH+]C=CC=C2C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "IM1-[A]-T₁",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[A] = none\nEᴛ = 62.6 kcal/mol",
+                "SMILES": "COC1=C[CH]C2=CC=C[NH+]=C2[CH]1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "hν",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_4_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "IM1-[A]-S₀",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[A] = H⁺",
+                "SMILES": "COC1=CC2=[N+]([HH+])C=CC=C2C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "IM1-[A]-T₁",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[A] = H⁺\nEᴛ = 59.4 kcal/mol",
+                "SMILES": "COC1=C[CH]C2=CC=C[N+]([HH+])=C2[CH]1"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "hν",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_4_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "IM1-[A]-S₀",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[A] = Sc(OTf)₃",
+                "SMILES": "COC1=CC2=[N+]([Sc](OS(C(F)(F)F)(=O)=O)(OS(C(F)(F)F)(=O)=O)(OS(C(F)(F)F)(=O)=O))C=CC=C2C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "IM1-[A]-T₁",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[A] = Sc(OTf)₃\nEᴛ = 52.1 (kcal/mol)",
+                "SMILES": "COC1=C[CH]C2=CC=C[N+]([Sc](OS(C(F)(F)F)(=O)=O)(OS(C(F)(F)F)(=O)=O)(OS(C(F)(F)F)(=O)=O))=C2[CH]1"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "hν",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_4_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

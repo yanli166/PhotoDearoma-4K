@@ -1,0 +1,1410 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": " 1.0 equiv.;0.2 mmol  ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4h",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "2.8:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "8.1:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1(C)CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1I",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4I",
+                "content": "",
+                "yield_ratio": "10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CC=N4)C1(C)CC23C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": "4I,10%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1I",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC2=C(C=CC=N2)C(C)=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3I",
+                "content": "",
+                "yield_ratio": "34%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "ortho-Cycloadduct\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CC=N4)C1(C)CC23C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "1",
+            "ref_info": "34% 3I\nb ortho-Cycloadduct. "
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1J",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4J",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "7.3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.4:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1=CC=NC2=C1C1([H])CC3C2C2CC3(C2)C(=O)NCC7=CC=CC=C7C1C8=CC=CC=C8"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1K",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "BrC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4K",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "2.2:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2.1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C(Br)=CC=N4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4l",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.1:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23F"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": " 1.0 equiv.;0.2 mmol  ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4m",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.9:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23C(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": " N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4n",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.0:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4o",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23C(F)(F)F"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": " N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4p",
+                "content": "",
+                "yield_ratio": "23%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.3:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (450-460 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCOC(=O)C1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4q",
+                "content": "",
+                "yield_ratio": "25%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23C(=O)OCC=C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (450-460 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1R",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=NC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4R",
+                "content": "",
+                "yield_ratio": "52%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">19:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.1:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CN=C4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (450-460 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1S",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)N=CN=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4S",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "7.8:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=NC=N4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂ ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=N2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4T",
+                "content": "",
+                "yield_ratio": "68%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.1 ",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe dr values (cis: trans ratio) refer to the major regioisomers.",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=N4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂ ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4A",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3.5:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.4:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CC=N4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1B",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=NC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4B",
+                "content": "",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "2.7:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CC(C)=N4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC2=C(C=CC=C2)N=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4C",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3.8:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "CC1=CC2=C(N=C1)C1C3CC4(C3)C(=O)NCC7=CC=CC=C7C(C8=CC=CC=C8)C2([H])CC14"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1D",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4D",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3.9:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.4:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C(C)=CC=N4)C1([H])CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1E",
+                "content": "",
+                "amount": " 1.0 equiv.;0.2 mmol  ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4E",
+                "content": "",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "13.0:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5.3:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CC=N4)C1(C)CC23"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1F",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC2=C(C=C1)N=CC=C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4f",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "2.3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(N=CC=C4)C1([H])CC23C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1G",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(C(=O)C12CC1C2)C(C4=CC=CC=C4)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4G",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "10.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "Owing to some minor isomers not being isolated, the yields are ¹H NMR yields of all isomers, and only the structures of the major regioisomers are shown, using capital letters for products from 8-to-7 adducts such as 4A and lowercase letters for 5-to-6 adducts such as 4a; and isolated yields are provided in the ESI.\nThe values of rr and dr were obtained from ¹H NMR analysis of the crude product mixture.\nThe dr values (cis: trans ratio) refer to the major regioisomers.\n",
+                "SMILES": "C8=CC=CC=C8C1NCC7=CC=CC=C7C(=O)C23CC(C2)C2C4=C(C=CC=N4)C1([H])CC23C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TX",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2-26 h",
+                "reaction_temperature": "",
+                "light_condition": " blue LEDs (λₘₐₓ = 400 nm) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "54_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

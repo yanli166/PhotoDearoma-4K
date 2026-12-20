@@ -1,0 +1,1132 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.\nR = H",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "97%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": "97%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol %",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "1",
+            "ref_info": "93%\n5 mol % catalyst loading used"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "15%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Af",
+                "content": "",
+                "yield_ratio": "23%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(C1(=CC=C2C=CC=CC2=C1))=O)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol %",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "2.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Af",
+                "content": "",
+                "yield_ratio": "24%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(C1(=CC=C2C=CC=CC2=C1))=O)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol %",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.5 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "1.0 equiv;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\nBCB",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Af",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(C1(=CC=C2C=CC=CC2=C1))=O)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol %",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "3.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\nBCB",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Af",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(C1(=CC=C2C=CC=CC2=C1))=O)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol %",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.\nn.d. = not detected",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "toluene",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.d.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nn.d. = not detected\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nn.d. = not detected\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nn.d. = not detected\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.\n",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "37%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nn.d. = not detected\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Cu(OTf)₂",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": null,
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": null,
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "R = H\nn.d. = not detected\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.\n",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ag(OTf)₂",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": null,
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "6%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Zn(OTf)₂",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "1.0 equiv.;0.05mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphthyl silyl ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.5 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC=C3C=CC=CC3=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H\nYields were determined by ¹H NMR analysis of unpurified reaction mixtures with trimethylsilyl benzene as an internal standard.",
+                "SMILES": "C1(=CC=C2C=CC=CC2=C1)C(=O)[C@]12C[C@]([H])(C1)C1=C3C=CC=CC3=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "10 mol%",
+                        "other_info": "Lewis acid"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.05 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

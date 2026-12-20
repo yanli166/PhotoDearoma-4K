@@ -1,0 +1,2268 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CN(C(=O)OC(C)(C)C)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2j",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "61%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C(C#N)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n",
+                        "Idt": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C=C(S(=O)(=O)C3=CC=CC=C3)C2=CC=CC=C21"
+            },
+            {
+                "Idt": "2k",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "C4=CC=CC=C4S(=O)(=O)C1C2=CC=CC=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n",
+                        "Idt": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C=C(C(=O)OCC=C(C)C)C2=CC=CC=C21"
+            },
+            {
+                "Idt": "2l",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C(C(=O)OCC=C(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=NC=CC=C12"
+            },
+            {
+                "Idt": "2m",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC=CN=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OCC3=CC=CC=C3)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2n",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC=CC=C2N(C(=O)OCC4=CC=CC=C4)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)C)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC=CC=C2N(C(=O)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2p",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(OC)OC[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "43%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomer",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1COC(OC)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2q",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OC2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1C1OC2=C(C=CC=C2)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "Idt": "3",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)=CN2C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "2r",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OC2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)C(C1OC3=C(C=CC=C3)O1)N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "Idt": "3",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)C)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2s",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OC2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC=CC=C2N(C(=O)C)C1C1OC2=C(C=CC=C2)O1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "amount": "3 eq;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "Idt": "3",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4b",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "amount": "3 eq;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1COC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone\n",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2u",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N(C)C[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4u",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4:1",
+                "other_info": "Mixture of diastereomers: 4:1 dr determined by crude ¹H NMR analysis.\n2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1CN(C(=O)C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2v",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4v",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1C1CCCCC1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT\n",
+                        "amount": "2 mol%\n",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "amount": "1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)=CN2C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "2w",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4w",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "51%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)C(C1CCCCC1)N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "amount": "1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2x",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC(C[H])=CC(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4x",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1CC1=CC(C)=CC(C)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "Idt": "3",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)=CN2C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "2y",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC(C[H])=CC(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4y",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)C(CC1=CC(C)=CC(C)=C1)N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs\t",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT\n",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone\n",
+                        "amount": "1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)C)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2z",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1P(C1=CC=CC=C1)([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4z",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC=CC=C2N(C(=O)C)C1P(C3=CC=CC=C3)(C3=CC=CC=C3)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT ",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT\n",
+                        "Idt": "3",
+                        "amount": "2 mol%\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "amount": "1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1P(C1=CC=CC=C1)([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Cl)=CC=C2N(C(=O)OC(C)(C)C)C1P(C3=CC=CC=C3)(C3=CC=CC=C3)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "catalysts": [
+                    {
+                        "content": "TBADT\n",
+                        "Idt": "3",
+                        "amount": "2 mol%\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "atmosphere": "argon\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "Idt": "",
+                        "amount": "3 eq;0.3 mmol",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(F)C=C12"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(F)=CC=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "4c,95% yield;In acetone."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(F)C=C12"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(F)=CC=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1.0 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "4c,76% yield;In acetone;On 1.0 mmol scale."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)=CN2C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "61%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "N#CC1=CC=C2C(=C1)C(C(=O)OC)C(C1OCOCO1)N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=C(Br)C=C12"
+            },
+            {
+                "Idt": "2e",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC(Br)=CC=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC(Br)=CC=C12"
+            },
+            {
+                "Idt": "2f",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=CC=C(Br)C=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=C(Br)C=CC=C12"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "42%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines\n",
+                "SMILES": "COC(=O)C1C2=CC=CC(Br)=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄",
+                        "amount": "3 eq;0.3 mmol\n",
+                        "Idt": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CN(C(=O)OC(C)(C)C)C2=CC=CC(Br)=C12"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "COC(=O)C1C2=C(Br)C=CC=C2N(C(=O)OC(C)(C)C)C1C1OCOCO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n",
+                        "Idt": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=C2C(=C1)C(C(=O)OC)=CN2C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "2i",
+                "content": "\n",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1OCOCO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "51%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "single diastereomers",
+                "other_info": "2- alkylindolines",
+                "SMILES": "CC1=CC=C2C(=C1)C(C(=O)OC)C(C1OCOCO1)N2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₃PO₄\n",
+                        "amount": "3 eq;0.3 mmol\n",
+                        "Idt": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TBADT",
+                        "amount": "2 mol%",
+                        "Idt": "3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN\n",
+                        "ratio": "",
+                        "amount": "1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "78_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

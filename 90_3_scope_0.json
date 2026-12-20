@@ -1,0 +1,2402 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "COC1=CC=CC(C(=O)C[N+]2=CC3=C(C=CC=C3)C=C2)=C1.[Br-]"
+            },
+            {
+                "Idt": "2j",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3j",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C8=CC=CC=C8CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)C1=CC(OC)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "O=C(C[N+]1=CC2=C(C=CC=C2)C=C1)C1=CC=CC2=C1C=CC=C2.[Br-]"
+            },
+            {
+                "Idt": "2n",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3n",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C9=CC=CC=C9CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)C1=CC=CC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "O=C(C[N+]1=CC2=C(C=CC=C2)C=C1)C1=CC=CS1.[Br-]"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3o",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C8=CC=CC=C8CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)C1=CC=CS1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2p",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3p",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=C(Br)C=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope;Ester of Phenol Derivatives",
+                "SMILES": "[Br-].[H]C1=CC=C(OC(=O)C[N+]2=CC3=C(C=CC=C3)C=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": "78%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope;Ester of Phenol Derivatives",
+                "SMILES": "O=[N+]([O-])C1=CC=C(OC(=O)C[N+]2=CC3=C(C=CC=C3)C=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "1",
+            "ref_info": "82%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2q",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3q",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2r",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3r",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCCCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCCCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2s",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3s",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CC(C)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OC(C)C)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3t",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CC(C)(C)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "59%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OC(C)(C)C)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2u",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3u",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCC(C)(C)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4u",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OC(C)(C)CC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2v",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=C(Br)C=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3v",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4v",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "N#CC1=CN(CC2=C(Br)C=CC=C2)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC(C)=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4w",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "CC1=CC=CC(CN2C=C(C#N)C3C4C2C2C5=CC=CC=C5C4N(C2OCC)[C@@H]3C(=O)OCC)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": "4w;77%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC(OC)=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4x",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "N#CC1=CN(CC2=CC(OC)=CC=C2)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "1",
+            "ref_info": "4x;75%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC(Cl)=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4y",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=CN(CC2=CC(Cl)=CC=C2)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "2",
+            "ref_info": "4y;71%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2z",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=CC=C(C)C=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3z",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4z",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "CC1=CC=C(CN2C=C(C#N)C3C4C2C2C5=CC=CC=C5C4N(C2OCC)[C@@H]3C(=O)OCC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": "4z;74%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1aa",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2aa",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=CC=C(C(C)(C)C)C=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3aa",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "CC(C)(C)C1=CC=C(CN2C=C(C#N)C3C4C2C2C5=CC=CC=C5C4N(C2OCC)[C@@H]3C(=O)OCC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "1",
+            "ref_info": "4aa;72%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ab",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2ab",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=CC=C(Cl)C=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3ab",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4ab",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "N#CC1=CN(CC2=CC=C(Cl)C=C2)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "2",
+            "ref_info": "4ab;70%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ac",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2ac",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=CC=C(C[N+]2=CC=CC(C#N)=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "3ac",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4ac",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "N#CC1=CN(CC2=CC=C(C#N)C=C2)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "3",
+            "ref_info": "4ac;77%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ad",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=CC=CC=C2C=C1"
+            },
+            {
+                "Idt": "2ad",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=CC=C([N+](=O)[O-])C=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3ad",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4ad",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "O=[N+]([O-])C1=CC=C(CN2C=C(C#N)C3C4C2C2C5=CC=CC=C5C4N(C2OCC)[C@@H]3C(=O)OCC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "4",
+            "ref_info": "4ad;71%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ae",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2ae",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC2=CC=C3C=CC=CC3=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3ae",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4ae",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "N#CC1=CN(CC2=CC3=C(C=CC=C3)C=C2)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](C)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4af",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": "4af;78%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4ag",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "CCN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "1",
+            "ref_info": "4ag;79%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "",
+                "SMILES": "N#CC1=C[N+](CCCC)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4ah",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "CCCCN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "2",
+            "ref_info": "4ah;75%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "N#CC1=C[N+](CC=C)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4ai",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C=CCN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "3",
+            "ref_info": "4ai;81%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1aj",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2aj",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "O=[N+]([O-])C1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3aj",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4aj",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "O=[N+]([O-])C1=CN(CC7=CC=CC=C7)C2C3C4=CC=CC=C4C4C2C1[C@@H](C(=O)OCC)N4C3OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ak",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2ak",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Pyridinium salt scope",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC=CC([H])=C1.[Br-]"
+            },
+            {
+                "Idt": "3ak",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4ak",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "00%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "CCOC(=O)[C@@H]1C2C=CN(CC7=CC=CC=C7)C3C4C5=CC=CC=C5C(C23)N1C4OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "COC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC=CC(C#N)=C1.[Br-]"
+            },
+            {
+                "Idt": "3b",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=C(C=CC=C4)C3N(C1OCC)[C@@H]2C(OC)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "C3=CC=CC=C3COC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "other_info": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "other_info": "alcohol solvent ",
+                "amount": "1.5 mL",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4c",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(OCC8=CC=CC=C8)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃ ",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "4c;83%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "CCCCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4d",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(OCCCC)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C\n\n",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "4d;79%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "CC(C)OC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2",
+                "amount": "0.2 mmol",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4e",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "other_info": "",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(OC(C)C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h\n\n",
+                "reaction_temperature": "60 °C\n",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "2",
+            "ref_info": "4e;78%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "O=C(C[N+]1=CC2=C(C=CC=C2)C=C1)OC1CCCCC1.[Br-]"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC=CC(C#N)=C1.[Br-]"
+            },
+            {
+                "Idt": "3f",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C8=CC=CC=C8CN1C=C(C#N)C2C3C1C1C4=C(C=CC=C4)C3N(C1OCC)[C@@H]2C(=O)OC1CCCCC1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "CC(C)(C)OC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC=CC(C#N)=C1.[Br-]"
+            },
+            {
+                "Idt": "3g",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.24 mmol",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "C=CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "0.2 mmol",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "3h",
+                "content": "",
+                "amount": "1.5 mL",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4h",
+                "content": "",
+                "isolated_yield": "74%",
+                "diastereomeric_ratio": "Single diastereomer",
+                "regioisomeric_ratio": ">10:1",
+                "SMILES": "C7=CC=CC=C7CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)OCC=C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12-18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Isoquinolinium salt scope",
+                "SMILES": "O=C(C[N+]1=CC2=C(C=CC=C2)C=C1)C1=CC=CC=C1.[Br-]"
+            },
+            {
+                "Idt": "2i",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC=CC(C#N)=C1.[Br-]"
+            },
+            {
+                "Idt": "3i",
+                "content": "",
+                "amount": "1.5 mL",
+                "diastereomeric_ratio": "",
+                "other_info": "alcohol solvent",
+                "SMILES": "CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Single diastereomer",
+                "SMILES": "C8=CC=CC=C8CN1C=C(C#N)C2C3C1C1C4=CC=CC=C4C3N(C1OCC)[C@@H]2C(=O)C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq;0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

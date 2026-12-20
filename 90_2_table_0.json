@@ -1,0 +1,1081 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "36%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "30 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "80 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "25%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "Ethanol",
+                        "Idt": "3a",
+                        "amount": "0.24 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "1.5 mL",
+                        "other_info": "DCE: 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "DCE"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "32%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Ethanol",
+                        "amount": "0.24 mmol",
+                        "Idt": "3a"
+                    },
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "THF"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Ethanol",
+                        "amount": "0.24 mmol",
+                        "Idt": "3a"
+                    },
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "0.4 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₃CN ",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "2",
+            "ref_info": "CH₃CN"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "K₂CO₃"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Li₂CO₃",
+                        "amount": "0.4 mmol",
+                        "Idt": ""
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "Li₂CO₃"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Ag₂CO₃",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "2",
+            "ref_info": "Ag₂CO₃"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "0.4 mmol"
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": "DIPEA"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "GC",
+                        "amount": "0.4 mmol",
+                        "other_info": "GC: guanidine carbonate."
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "1",
+            "ref_info": "GC"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "＞10 : 1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DBU",
+                        "amount": "0.4 mmol",
+                        "Idt": ""
+                    },
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "2",
+            "ref_info": "DBU"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.24 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=C(C=CC=C2)C=C1.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=C[N+](CC2=CC=CC=C2)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)[C@@H]1C2C(C#N)=CN(CC7=CC=CC=C7)C3C4C5=C(C=CC=C5)C(C23)N1C4OCC"
+            },
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC1C2C3=C(C=CC=C3)C3C4C2C(C#N)=CN(CC7=CC=CC=C7)C4[C@@H](C(=O)OCC)N13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "EtOH",
+                        "Idt": "3a",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

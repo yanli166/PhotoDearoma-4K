@@ -1,0 +1,1618 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "0.2 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CNC(=O)OC(C)(C)CCC=C)C2=CC=CC=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2u",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CNC(=O)OC(C)(C)CCC31C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "0.2 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CNC(=O)OC(C)(C)CCC=C)C2=CC=C(F)C=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2v",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CNC(=O)OC(C)(C)CCC31C1=C(C=C(F)C=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "0.2 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=CC=CC=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2w",
+                "content": "",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C(=O)OC)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=CC=CC=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2x",
+                "content": "",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C12CC3CC(C(=O)OC)(C(=O)OC)CC31C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=CNC(=O)CC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2y",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3NC(=O)CC4=C(C=CC=C4)C32C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C(=O)N1C([H])=C(CNC(=O)OC(C)(C)CCC=C)C2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2z",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C(=O)N1C2=C(C=CC=C2)C23CNC(=O)OC(C)(C)CCC2CC13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1a",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2a",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": "R = H"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1b",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=C(OC)C=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2b",
+                "yield_ratio": "20%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = p-OMe",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=C(OC)C=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "Ⅴ",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "1",
+            "ref_info": "2b (R = p-OMe), 20% yield"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1c",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=C(C)C=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2c",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = p-Me",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=C(C)C=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "2",
+            "ref_info": "R = p-Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1d",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=C(F)C=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2d",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = p-F",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=C(F)C=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "3",
+            "ref_info": "R = p-F"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1e",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=C(Cl)C=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2e",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = p-Cl",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=C(Cl)C=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "4",
+            "ref_info": "R = p-Cl"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1f",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=C(C#N)C=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2f",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = p-CN",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=C(C#N)C=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "5",
+            "ref_info": "R = p-CN"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1g",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C1=CC=C(C2=C(CC(C(=O)OC)(C(=O)OC)CC=C)C3=CC=CC=C3N2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2g",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = p-CO₂Me",
+                "SMILES": "COC(=O)C1=CC=C(C23CC4CC(C(=O)OC)(C(=O)OC)CC42C2=C(C=CC=C2)N3)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "6",
+            "ref_info": "R = p-CO₂Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1h",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC(OC)=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2h",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = m-OMe",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC(OC)=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "Ⅳ",
+                        "amount": "4 mol %",
+                        "other_info": "",
+                        "content": "Ir(ppy)₃"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "7",
+            "ref_info": "R = m-OMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1i",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC(C)=C2)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2i",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = m-Me",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC(C)=C4)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "8",
+            "ref_info": "R = m-Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1j",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC=C2OC)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2j",
+                "yield_ratio": "27%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = o-OMe",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC=C4OC)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "9",
+            "ref_info": "R = o-OMe"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1k",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC=C2C(F)(F)F)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2k",
+                "yield_ratio": "69%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = o-CF₃",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC=C4C(F)(F)F)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "10",
+            "ref_info": "R = o-CF₃"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1l",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC=C2C)NC2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2l",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = o-Me",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC=C4C)NC4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "11",
+            "ref_info": "R = o-Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1m",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R³ = Ac",
+                "SMILES": "COC(=O)C(C(=O)OC)(CC=C)CC1=C(C2=CC=CC=C2C)N(C(=O)C)C2=CC=CC=C12"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2m",
+                "yield_ratio": "96%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = o-Me, R³ = Ac",
+                "SMILES": "COC(=O)C1(C(=O)OC)CC2CC3(C4=CC=CC=C4C)N(C(=O)C)C4=C(C=CC=C4)C23C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "V",
+                        "amount": "4 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "12",
+            "ref_info": "R = o-Me, R³ = Ac"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=C2NC(C3=CC=CC=C3)=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2n",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OC)(C(=O)OC)CC31C1=C(C=CC(C)=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=CC=CC(C)=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2o",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OC)(C(=O)OC)CC31C1=C(N2)C(C)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=CC(Br)=CC=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2p",
+                "content": "",
+                "yield_ratio": "91%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OC)(C(=O)OC)CC31C1=C(C=CC(Br)=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=CC=C(Cl)C=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2q",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OC)(C(=O)OC)CC31C1=C(C=C(Cl)C=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "",
+                        "other_info": "0.01 M\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CC(C(=O)OC)(C(=O)OC)CC=C)C2=CC=CC=C2N1C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2r",
+                "content": "",
+                "yield_ratio": "29%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OC)(C(=O)OC)CC31C1=C(C=CC=C1)N2C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN",
+                        "ratio": "3:1",
+                        "amount": "0.01 M\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CC(C(=O)OCC)(C(=O)OCC)CC=C)C2=CC=CC=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2s",
+                "content": "",
+                "yield_ratio": "94%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OCC)(C(=O)OCC)CC31C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "0.2 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C1=C(CC(C(=O)OC(C)(C)C)(C(=O)OC(C)(C)C)CC=C)C2=CC=CC=C2N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2t",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C12CC3CC(C(=O)OC(C)(C)C)(C(=O)OC(C)(C)C)CC31C1=C(C=CC=C1)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "V"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM/CH₃CN\n",
+                        "ratio": "3:1",
+                        "amount": "0.01 M\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "24 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "57_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

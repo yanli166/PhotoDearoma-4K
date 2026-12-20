@@ -1,0 +1,188 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "amount": "1 equiv.;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "C=CCNS(=O)(=O)C2=CC=C(C)C=C2C/C=C/C1=CC=CC(F)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99 : 1",
+                "SMILES": "FC1=CC([C@@H]2C[C@@H]3CNS(=O)(=O)C4=CC=C(C)C=C4C[C@@H]32)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%;0.01 mmol",
+                        "Idt": "ACR-IMAC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "violet LED (400 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "20_2_scope_2",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "8b",
+                "content": "",
+                "amount": "1 equiv.;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "C=CCNC(=O)OC(C)(C)CC/C=C/C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "92%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99 : 1",
+                "SMILES": "CC(C)(C)OC(=O)N1C[C@H]2C[C@@H](C3=CC=CC=C3)[C@H]2C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%;0.01 mmol",
+                        "Idt": "ACR-IMAC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "violet LED (400 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "20_2_scope_2",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "8c",
+                "content": "",
+                "amount": "1 equiv.;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole",
+                "SMILES": "C=CCNS(=O)(=O)C2=CC=C(C)C=C2C(=O)/C=C/C1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "25%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99 : 1",
+                "SMILES": "O=C1NS(=O)(=O)C4=CC=C(C)C=C4C[C@H]2C[C@@H](C3=CC=C(F)C=C3)[C@@H]12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%;0.01 mmol",
+                        "Idt": "ACR-IMAC"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "violet LED (400 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "20_2_scope_2",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

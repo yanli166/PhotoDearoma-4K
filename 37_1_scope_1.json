@@ -1,0 +1,1519 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "O=C(C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1)C1CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2m",
+                "content": "",
+                "yield_ratio": "69%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.1:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)C2C=C(C(=O)C3CCCCC3)C3(OCCC31[H])C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "O=C(C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1)C1CCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2n",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.4:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)C2C=C(C(=O)C3CCC3)C3(OCCC31[H])C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C4=CC=CC=C4C(=O)C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2o",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.4:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C7=CC=CC=C7C(=O)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "CCOC(=O)C1=C(OCC/C=C\\C2=CC=CC=C2)C2=CC=CC=C2C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2p",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "CCOC(=O)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "N#CC1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2q",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.8:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "N#CC1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(COC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2r",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13COCC3([H])C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "[H]C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2s",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)C2C=CC3(OCCC31[H])C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C4=CC=CC=C4C1=CC=C(/C=C\\CCOC2=C([H])C=CC3=C2C=CC=C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2t",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 10:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C7=CC=CC=C7C1=CC=C(C2([H])C3C=CC4(OCCC42[H])C2=CC=CC=C23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "[H]C1=C(OCC/C=C\\C2=CC(C)=CC(C)=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2u",
+                "content": "",
+                "yield_ratio": "31%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.4:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC(C)=CC(C)=C2)C2C=CC3(OCCC31[H])C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = N",
+                "SMILES": "[H]C1=C(OCC/C=C\\C2=CC=CC=C2)C2=NC=CC=C2C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2v",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)C2C=CC3(OCCC31[H])C1=NC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = N",
+                "SMILES": "CC1=NC2=C(C=CC=C2OCC/C=C\\C2=CC=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2w",
+                "content": "",
+                "yield_ratio": "47%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)C2C=CC3(OCCC31[H])C1=NC(C)=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = N",
+                "SMILES": "[H]C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=N2)C(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2x",
+                "content": "",
+                "yield_ratio": "32%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.9:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C12CCOC13C=CC(C)(C1=CC=CN=C13)C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1a",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=C([H])C=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2a",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "dr = 2.9:1",
+                "other_info": "R = H\nthe endo : exo ratios have been determined from crude NMR analysis. ",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C([H])C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN ",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "R = H, 2a, 89%, dr = 2.9:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1b",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=C(C(F)(F)F)C=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2b",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.8:1",
+                "other_info": "R = CF₃\nthe endo : exo ratios have been determined from crude NMR analysis. ",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C(C(F)(F)F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": " 7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "amount": " 2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "R = CF₃, 2b, 63%, dr = 1.8:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1c",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=CC=C(/C=C\\CCOC2=C(C((=O)C))C=CC3=C2C=CC=C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2c",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.6:1",
+                "other_info": "R = COMe\nthe endo : exo ratios have been determined from crude NMR analysis. ",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C(C((=O)C))C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": " 7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "amount": " 2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "2",
+            "ref_info": "R = COMe, 2c, 79%, dr = 1.6:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1d",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=C(C(=O)OC)C=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2d",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.9:1",
+                "other_info": "R = CO₂Me\nthe endo : exo ratios have been determined from crude NMR analysis. ",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C(C(=O)OC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": " 7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "3",
+            "ref_info": "R = CO₂Me, 2d, 80%, dr = 1.9:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1e",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=C(C4=CC=CC=C4)C=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2e",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.7:1",
+                "other_info": "R = Ph \nthe endo : exo ratios have been determined from crude NMR analysis. ",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C(C7=CC=CC=C7)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": " 7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "amount": " 2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "4",
+            "ref_info": "R = Ph, 2e, 63%, dr = 1.7:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC(C)=CC(C)=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2f",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.3:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis. ",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC(C)=CC(C)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CN=CC=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2g",
+                "content": "",
+                "yield_ratio": "43%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.6:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CN=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=C(C(=O)O[C@H]3C[C@@H](C)CC[C@@H]3C(C)C)C=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2h",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C(C(=O)O[C@H]2C[C@@H](C)CC[C@@H]2C(C)C)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=C(C(=O)OC3CC4CCC3(C)C4(C)C)C=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2i",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C((=O)C)C1=CC2C3=CC=CC=C3C13OCCC3([H])C2([H])C1=CC=C(C(=O)OC2CC3CCC2(C)C3(C)C)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=C1)C=C(C)C(C)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2j",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3:1",
+                "other_info": "R = Me\nthe endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C((=O)C)C1=CC2C3=CC(C)=C(C)C=C3C13OCCC3([H])C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": "R = Me, 2j, 57%, dr=3:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "C((=O)C)C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=C1)C=C(OC)C(OC)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2k",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1",
+                "other_info": "R = OMe\nthe endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "C((=O)C)C1=CC2C3=CC(OC)=C(OC)C=C3C13OCCC3([H])C2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "1",
+            "ref_info": "R = OMe, 2k, 76%, dr = 1:1"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = CH",
+                "SMILES": "CCCCCC(=O)C1=C(OCC/C=C\\C2=CC=CC=C2)C2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2l",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.6:1",
+                "other_info": "the endo : exo ratios have been determined from crude NMR analysis.",
+                "SMILES": "[H]C1(C2=CC=CC=C2)C2C=C(C(=O)CCCCC)C3(OCCC31[H])C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "7.5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "427 nm Blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "37_1_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

@@ -1,0 +1,617 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1G",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=C(C(=O)OC)C=C2"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)C=C1)C12CCC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Gw",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC2=C(C=C1)C1=C(C=C2)[C@@]2(C(=O)C3=CC=C4C=CC=CC4=C3)CC[C@@H]1C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1M",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)C=C1)C12CCC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Mw",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC=C2C=CC=CC2=C1)[C@]12CC[C@H](C1)C1=C2C2=C(C=CC=C2)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2y",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "FC(F)(F)C1=CC=C(C(=O)C23CCC2C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ay",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "30%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC=C(C(=O)[C@]23CC[C@H](C2)C2=C3C=CC3=C2C=CC=C3)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2z",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "CCCCC(=O)C12CCC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Az",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCCCC(=O)[C@]12CC[C@H](C1)C1=C2C=CC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)C=C1)C12CCC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aw",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "46%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC=C2C=CC=CC2=C1)[C@]12CC[C@H](C1)C1=C2C=CC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "COC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)C=C1)C12CCC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aw",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(C1=CC=C2C=CC=CC2=C1)[C@]12CC[C@H](C1)C1=C2C=CC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2x",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "COC1=CC=C(C(=O)C23CCC2C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ax",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C(=O)[C@]23CC[C@H](C2)C2=C3C=CC3=C2C=CC=C3)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1J-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=CC(Br)=C2"
+            },
+            {
+                "Idt": "2x",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "COC1=CC=C(C(=O)C23CCC2C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Jx",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "31%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(C(=O)[C@]23CC[C@H](C2)C2=C3C=CC3=C2C=C(Br)C=C3)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1C-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aryl ethers",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=C(OC)C=C2"
+            },
+            {
+                "Idt": "2w",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCP",
+                "SMILES": "O=C(C1=CC2=C(C=CC=C2)C=C1)C12CCC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Cw",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)C1=C(C=C2)[C@@]2(C(=O)C3=CC=C4C=CC=CC4=C3)CC[C@@H]1C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

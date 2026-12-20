@@ -1,0 +1,760 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF3) = 58.9 kcal/mol",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<2 %",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "2-iPr-thioxanthone",
+                        "amount": "5 mol %",
+                        "other_info": "Eᴛ = 65.4 kcal/mol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "rt",
+                "light_condition": "395 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<2%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol %",
+                        "other_info": "Eᴛ = 60.1 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "~10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HNTf₂",
+                        "amount": "25 mol %"
+                    },
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol %",
+                        "other_info": " Eᴛ = 60.1 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "26%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1 ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1 ",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "25 mol %"
+                    },
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol %",
+                        "other_info": "Eᴛ = 60.1 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "24%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "25 mol %"
+                    },
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol %",
+                        "other_info": " Eᴛ = 60.1 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": ">95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "125 mol %"
+                    },
+                    {
+                        "amount": " 5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol %",
+                        "other_info": " Eᴛ = 60.1 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": ">95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "125 mol %"
+                    },
+                    {
+                        "amount": " 5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "2-i-Pr-thioxanthone",
+                        "amount": "5 mol %",
+                        "other_info": "Eᴛ = 65.4 kcal/mol "
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "rt",
+                "light_condition": "395 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "33%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "125 mol %"
+                    },
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol %",
+                        "other_info": " Eᴛ = 57.1 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Eᴛ (SM) = 61.7 kcal/mol\nEᴛ (SM·BF₃) = 58.9 kcal/mol\n",
+                "SMILES": "C1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<2 %",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "1.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Combined yields (rr and dr) were determined by crude NMR for using CH₂Br₂ as the internal standard.\npara only\n",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2N=CC=C1"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12:1",
+                "other_info": "",
+                "SMILES": "CCCCC1([H])CC2C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "125 mol %"
+                    },
+                    {
+                        "amount": "5 eq.",
+                        "SMILES": "CCCCC=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(ppy)₃",
+                        "amount": "1 mol %",
+                        "other_info": "Eᴛ = 55.2 kcal/mol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

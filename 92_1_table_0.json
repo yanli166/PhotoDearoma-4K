@@ -1,0 +1,1047 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "3%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "1%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "1,5-Diamino-AQ",
+                        "amount": "10 mol%",
+                        "other_info": "AQ = anthraquinone."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "14%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "10 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dF(CF₃)ppy]₂(dtbpy))⁺",
+                        "amount": "3 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": "No P.S."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone ",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene ",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "P.S.",
+                        "amount": "3 mol%",
+                        "Idt": "",
+                        "other_info": "P.S. = photosensitizer."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "30 °C",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "1",
+            "ref_info": "no light"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "42%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "8%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "\nDetermined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "17%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "other_info": "",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Eosin Y",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "530 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "Eosin Y"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Rose bengal",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "530 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "Rose bengal"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "13%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₂(dtbpy)]⁺",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "43%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "12%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dF(CF₃)ppy]₂(dtbpy))⁺",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "58%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "11%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": " styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dF(CF₃)ppy]₂(dtbpy))⁺",
+                        "amount": "3 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1",
+                "content": "2-cyanochromone",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC1=CC(=O)C2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR analysis against CH₂Br₂ standard.",
+                "SMILES": "N#CC12OC3=C(C=CC=C3)C(=O)C1([H])CC2(C4=CC=CC=C4)[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "13%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "N#CC12CC(C4=CC=CC=C4)([H])C1([H])C(=O)C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "2a",
+                        "amount": "20 equiv.",
+                        "content": "styrene",
+                        "SMILES": "C1=CC=CC=C1C([H])=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dF(CF₃)ppy]₂(dtbpy))⁺",
+                        "amount": "3 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "450 nm LED (30 W)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "92_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

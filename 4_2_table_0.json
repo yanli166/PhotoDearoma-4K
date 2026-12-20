@@ -1,0 +1,692 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "37%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2",
+                "other_info": "R¹=NMI\ntrans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. \nEnantiomeric excess of the major diastereomer determined by chiral HPLC. \nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C3=CC=CC=C3CCC3=CC=CC=C3.CN1C=CN=C1C(=O)C1CCC1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2",
+                "other_info": "R¹=NMI\ntrans-trans\n",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(Fppy)₂(dtbbpy)]PF₆",
+                        "amount": "1 mol%"
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-1",
+                        "other_info": "Ar = Ph;R² = OH",
+                        "SMILES": "C6=CC=CC=C6C1=CC2=C(C=CC=C2)C2=C1OP(=O)(O)OC1=C2C2=C(C=CC=C2)C=C1C6=CC=CC=C6"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "81%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4:1",
+                "other_info": "R¹=NMI\ntrans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscop.\nEnantiomeric excess of the major diastereomer determined by chiral HPLC.\nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI\ntrans-trans\n",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(Fppy)₂(dtbbpy)]PF₆",
+                        "amount": "1 mol%"
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-1",
+                        "other_info": "Ar = Ph;R² = OH",
+                        "SMILES": "C6=CC=CC=C6C1=CC2=C(C=CC=C2)C2=C1OP(=O)(O)OC1=C2C2=C(C=CC=C2)C=C1C6=CC=CC=C6"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "88%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4:1",
+                "other_info": "R¹=NMI\ntrans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. \nEnantiomeric excess of the major diastereomerdetermined by chiral HPLC. \nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI\ntrans-trans",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(Fppy)₂(dibbpy)]PF₆",
+                        "amount": "1 mol%"
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-2",
+                        "other_info": "Ar = Ph;R² = NHTr",
+                        "SMILES": "C6=CC=CC=C6C1=CC2=C(C=CC=C2)C2=C1OP(NS(=O)(=O)C(F)(F)F)(=O)OC1=C2C2=C(C=CC=C2)C=C1C6=CC=CC=C6"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "74%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "95%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7:1",
+                "other_info": "trans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. \nEnantiomeric excess of the major diastereomer determined by chiral HPLC. \nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "trans-trans",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(Fppy)₂(dtbbpy)]PF₆",
+                        "amount": "1 mol%"
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-3",
+                        "other_info": "Ar =4-(CF₃)C₆H₄;R²= NHTf",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=C(O1)C(C1=CC=C(C(F)(F)F)C=C1)=CC1=C3C=CC=C1)C1=C(C=CC=C1)C=C2C1=CC=C(C(F)(F)F)C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "trans-cis\nR¹=NMI\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. \nEnantiomeric excess of the major diastereomer determined by chiral HPLC. \nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "trans-trans\nR¹=NMI",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-3",
+                        "other_info": "Ar =4-(CF₃)C₆H₄;R² = NHTf",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=C(O1)C(C1=CC=C(C(F)(F)F)C=C1)=CC1=C3C=CC=C1)C1=C(C=CC=C1)C=C2C1=CC=C(C(F)(F)F)C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "27%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2",
+                "other_info": "R¹ = NMI\ntrans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. \nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "trans-trans\nR¹ = NMI",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = NMI",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "trans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. ",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "trans-trans",
+                "SMILES": "C3=CC=CC=C3C1CC(C(=O)C2=NC=CN2C)C1C3=CC=CC=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-3",
+                        "other_info": "Ar = 4-(CF₃)C₆H₄;R² = NHTf",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=C(O1)C(C1=CC=C(C(F)(F)F)C=C1)=CC1=C3C=CC=C1)C1=C(C=CC=C1)C=C2C1=CC=C(C(F)(F)F)C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "in the dark",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Ph",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C1=CC=CC=C1)=O"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "17%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "0%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2",
+                "other_info": "R¹ = Ph\ntrans-cis\nYields and diastereomer ratios determined by ¹H NMR spectroscopy. \nEnantiomeric excess of the major diastereomer determined by chiral HPLC. \nRatio of trans-cis isomer to trans-trans isomer.",
+                "SMILES": "C2=CC=CC=C2C(=O)C1CC(C2=CC=CC=C2)C1C2=CC=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Ph\ntrans-trans\n",
+                "SMILES": "C2=CC=CC=C2C(=O)C1CC(C2=CC=CC=C2)C1C2=CC=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "AC-3",
+                        "other_info": "Ar = 4-(CF₃)C₆H₄;R² = NHTf",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=C(O1)C(C1=CC=C(C(F)(F)F)C=C1)=CC1=C3C=CC=C1)C1=C(C=CC=C1)C=C2C1=CC=C(C(F)(F)F)C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCH₃",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "Kessil H150 Blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "4_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

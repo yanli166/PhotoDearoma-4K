@@ -1,0 +1,1117 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC(F)=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "31%",
+                "enantiomeric_excess": "51%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC(F)=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(NC1=O)C(F)=CC=C2"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "12",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "54%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "13:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(NC2=O)C(F)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)OC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "13",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC=C1)OC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O(C1(C2CC3CC(CC1C3)C2))C(=O)C(=O)C1=CC(C)=CC(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "8:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@](C((=O)O(C1(C2CC3CC(CC1C3)C2))))(C3=CC(C)=CC(C)=C3)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C((=O)O(C1(C2CC3CC(CC1C3)C2)))C(=O)C(=O)C1=CC=C(C(C)(C)C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "53%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@](C((=O)O(C1(C2CC3CC(CC1C3)C2))))(C3=CC=C(C(C)(C)C)C=C3)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O(C1(C2CC3CC(CC1C3)C2))C(=O)C(=O)C1=CC=C(C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "76%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@](C((=O)O(C1(C2CC3CC(CC1C3)C2))))(C3=CC=C(C)C=C3)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O(C1(C2CC3CC(CC1C3)C2))C(=O)C(=O)C1=CC(F)=CC(F)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "39%",
+                "isolated_yield": "37%",
+                "enantiomeric_excess": "85%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@](C((=O)O(C1(C2CC3CC(CC1C3)C2))))(C3=CC(F)=CC(F)=C3)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O(C1(C2CC3CC(CC1C3)C2))C(=O)C(=O)C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "83%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@](C((=O)O(C1(C2CC3CC(CC1C3)C2))))(C3=CC=C(Cl)C=C3)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O(C1(C2CC3CC(CC1C3)C2))C(=O)C(=O)C1=CC=C(OC2=CC=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "58%",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "76%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "16:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@](C((=O)O(C1(C2CC3CC(CC1C3)C2))))(C3=CC=C(OC5=CC=CC=C5)C=C3)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4e",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2Cl)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "44%",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC=C1Cl)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC(C)=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC(C)=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC(OC)=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7",
+                "content": "",
+                "yield_ratio": "48%",
+                "isolated_yield": "42%",
+                "enantiomeric_excess": "88%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "13:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC(OC)=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=C(Br)C=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=C(Br)C=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(NC1=O)C(C)=CC=C2"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9",
+                "content": "",
+                "yield_ratio": "33%",
+                "isolated_yield": "22%",
+                "enantiomeric_excess": "82%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(NC2=O)C(C)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "slow addition",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC(C(F)(F)F)=C2)NC1=O"
+            },
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(O(C1(C2CC3CC(CC1C3)C2)))=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "51%",
+                "enantiomeric_excess": "71%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9:1",
+                "other_info": "Yields in parentheses determined by ¹H NMR analysis.",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(O(C1(C2CC3CC(CC1C3)C2)))=O)[C@]1([H])C1=C(C=CC(C(F)(F)F)=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "solvent",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_4_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

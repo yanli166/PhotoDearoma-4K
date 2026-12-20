@@ -1,0 +1,1131 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products.",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "BuPPTNO ",
+                        "Idt": "PS-1",
+                        "amount": "5 mol%",
+                        "other_info": "Photosensitizer",
+                        "SMILES": "CCCCN1C(=O)C2C(N=C3C(=[N+]2[O-])C(=O)N(CCCC)C(=O)N3CCCC)N(CCCC)C1=O"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. ",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.04",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. \n",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products.",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone\n",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "other_info": "Photosensitizer",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "—",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products.",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "other_info": "Photosensitizer",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n.r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products.",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ru(bpy)₃Cl₂",
+                        "amount": "1 mol%",
+                        "Idt": "PS-2",
+                        "other_info": "Photosensitizer",
+                        "SMILES": "C1=CC=N2->[Ru+]34(<-N5=C(C=CC=C5)C2=C1)(<-N1=C(C=CC=C1)C1=N->3C=CC=C1)<-N1=CC=CC=C1C1=N->4C=CC=C1.[Cl-].[Cl-]"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": null,
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": null,
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": "22%",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "5.5:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. ",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "lr(dFCF₃ppy)₂(dtbbpy)PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "PS-3",
+                        "SMILES": "FC(F)(F)C1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=N->4C=CC(C(C)(C)C)=C3)C3=CC(F)=CC(F)=C3C=2C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "40%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.4:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. \n",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "44%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. \n",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "10%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. \n",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "Trace",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products.",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "20%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. ",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2N1C(=O)C=CC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.5:1",
+                "other_info": "d.r. values (major/minor) were determined by the mass ratio of the isolated products. ",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthone ",
+                        "amount": "30 mol%",
+                        "Idt": "PS-4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "rt",
+                "light_condition": "390 nm LEDs ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

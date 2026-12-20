@@ -1,0 +1,554 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "9%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R=CO₂Et\nNMR yield using CH₂Br₂ as the internal standard.",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "12%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et\n",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et\n",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "quant.",
+                "isolated_yield": "98%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.01 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "24 W blue LEDs (450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = CO₂Et\nE/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CC/C=N/OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " NMR yield using CH₂Br₂ as the internal standard.\nR = CO₂Et",
+                "SMILES": "CCOC(=O)C12N3C(=O)CCC1([H])N(OC)C2([H])C1=CC=CC=C13"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₃\n",
+                        "amount": "1 mol %",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "In dark",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "65_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

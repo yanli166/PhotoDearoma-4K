@@ -1,0 +1,1342 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "-85%/-86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.3:1",
+                "other_info": "yield, dr: Determined by ¹H NMR analysis of the crude reaction mixture using CH₂Br₂ as an internal standard. ;ee: Determined by HPLC analysis.;A negative ee value indicates the absolute configuration of major enantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "(S,S)-L1",
+                        "content": "",
+                        "amount": "25 mol%",
+                        "other_info": "R = H",
+                        "SMILES": "[H]C1=CC=C([C@H]2COC(C3=NC(C4=N[C@@H](C5=CC=C([H])C=C5)CO4)=CC=C3)=N2)C=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=CC=CC=N2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "48%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "17.3:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Y(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "content": "",
+                        "amount": "12.5 mol%",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=CC=CC=N2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12.7:1",
+                "other_info": "yield,dr:Determined by ¹H NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \n",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "EtOAc = ethylacetate."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "12.5 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=CC=CC=N2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12.2:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \n",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "DCM = dichloromethane"
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "12.5 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "19.5:1",
+                "other_info": "\nyield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.4 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "6.25 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "14.1:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.4 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "6.25 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "24%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. ",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.4 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=CC=CC=N2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "56%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.4 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.4 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "Idt": "(3as,8aR,3as,8aR)-L5",
+                        "amount": "6.25 mol%",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "In dark",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=CC=CC=N2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "54%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "76%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "16.4:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. ",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.4 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "6.25 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "-91%/-89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.4:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃ ",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol%",
+                        "Idt": "(S,S)-L2",
+                        "other_info": "R = F ",
+                        "SMILES": "FC1=CC=C([C@H]2COC(C3=NC(C4=N[C@@H](C5=CC=C(F)C=C5)CO4)=CC=C3)=N2)C=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "-91%/-92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.7:1",
+                "other_info": "yield,dr:Determined by ¹H NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol%",
+                        "Idt": "(S,S)-L3",
+                        "other_info": "R = Cl",
+                        "SMILES": "ClC1=CC=C([C@H]2COC(C3=NC(C4=N[C@@H](C5=CC=C(Cl)C=C5)CO4)=CC=C3)=N2)C=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": null,
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": null,
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "-90%/-88%",
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "2.0:1",
+                "other_info": "yield，dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": null,
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol%",
+                        "Idt": "(S,S)-L4",
+                        "other_info": "R = Br",
+                        "SMILES": "BrC1=CC=C([C@H]2COC(C3=NC(C4=N[C@@H](C5=CC=C(Br)C=C5)CO4)=CC=C3)=N2)C=C1"
+                    }
+                ],
+                "pressure": null,
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": null,
+                "stir_speed": null,
+                "vacuum_condition": null,
+                "current_conditions": null
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "11.5:1",
+                "other_info": "dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. ",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "96%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7.1:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol%",
+                        "Idt": "(3aS,8aR)-L6",
+                        "SMILES": "C1=CN=C(C2=NC(C3=N[C@H]4C5=C(C=CC=C5)C[C@H]4O3)=CC=C2)C=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "94%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "-69%/-90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4.0:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "25 mol%",
+                        "Idt": "(S,S)-L7",
+                        "SMILES": "C5=CC=CC=C5[C@H]1COC(C2=NC(C3=NC(C4=N[C@@H](C5=CC=CC=C5)CO4)=CC=C3)=CC=C2)=N1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=NC=CC=C2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "96%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12.6:1",
+                "other_info": "yield,dr:Determined by ᣳH NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Gd(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "12.5 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C4=CC=CC=C4C(=O)N1C(C(=O)C2=CC=CC=N2)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "10 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "39%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "65%/-29%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.8:1",
+                "other_info": "yield,dr:Determined by ¹H NMR analysis of the crude reaction mixtursing CH₂Br₂ as an internal standard. \nee:Determined by HPLC analysis. \nA negative ee value indicates the absolute configuration of menantiomer is reversed.",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2([H])C3=C(C=CC=C3)N(C(=O)C6=CC=CC=C6)[C@@]12C(=O)C1=NC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Tb(OTf)₃",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1.0 mL",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "",
+                        "amount": "12.5 mol%",
+                        "Idt": "(3aS,8aR,3aS,8aR)-L5",
+                        "SMILES": "C1=CC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=NC(C2=N[C@H]3C4=C(C=CC=C4)C[C@H]3O2)=C1"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "-65 °C",
+                "light_condition": "448 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "10_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

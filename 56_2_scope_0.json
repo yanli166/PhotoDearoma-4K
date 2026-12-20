@@ -1,0 +1,1797 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])CCC(C)=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2CCC(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])OCCCC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.9:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2OCCCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])CCCC#N"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "51%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])CC2CCCC#N"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])COCC1CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "44%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2COCC1CO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]/C(CC)=C(\\[H])CC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "28%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9:7:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C(CC)C2CC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C1=C([H])[C@H]2CC[C@@H]1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H]C12[C@H]3CC[C@H](C3)C1([H])[C@@]1([H])C3=C(C=CC=C3)N(C(C)=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C1=C([H])CCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "61%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.2:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H]C12CCCC1([H])[C@@]1([H])C3=C(C=CC=C3)N(C(C)=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C1=C([H])CCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.5:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12CCCC[C@@]1([H])[C@@]1([H])C3=C(C=CC=C3)N(C(C)=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]/C1=C(\\[H])CCCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "51%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9.5:2.5:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H]C12CCCCCCC1([H])[C@@]1([H])C3=C(C=CC=C3)N(C(C)=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "CC(C)=C(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "44%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H][C@@]12N(C(C)=O)C3=C(C=CC=C3)[C@]1([H])C(C)(C)C2(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C1[C@@H]2CC[C@@H](C2)C1(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12CC3([C@@H]4CC[C@@H](C4)C3(C)C)[C@@]1([H])C1=CC=CC=C1N2C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C1=C([H])C(=O)N(C)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "59%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H]C12C(=O)N(C)C(=O)C1([H])[C@@]1([H])C3=C(C=CC=C3)N(C(C)=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])CC1=CC=C(O)C(OC)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "34%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2CC1=CC(OC)=C(O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1aa",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)C1=CN(C(C)=O)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5.5:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=CC=C3)[C@]12C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)Cbz]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ba",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1N=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ba",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=CC=N3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ca",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ca",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "39%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=C(OC)C=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1da",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC(Br)=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2da",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=C(Br)C=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "8 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": "2daᵈ 64%, 8 mol%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1da",
+                "content": "",
+                "amount": "1 equiv;1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC(Br)=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "6 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2da",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=C(Br)C=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "8 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "96 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "1",
+            "ref_info": "2daᵈ 49%**, 8 mol%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ea",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=C(F)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ea",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=CC(F)=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)NC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])CCC=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2u",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H][C@]12CC3CCC(=O)N(C4=C1C=CC=C4)[C@@]32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps(365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "C[Si](C)(C)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "53%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "C[Si](C)(C)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=CC=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": " relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "COC(=O)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.9:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "COC(=O)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=CC=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": " relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "CC(C)(C)OC(=O)C([H])=C([H])[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.4:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "CC(C)(C)OC(=O)[C@H]1C[C@]2([H])N(C(C)=O)C3=C(C=CC=C3)[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": " relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])CCCC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.3:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2CCCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.6 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])CCCCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2e",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "43%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2CCCCC=C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "1 equiv;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "alkene",
+                "SMILES": "[H]C([H])=C([H])C(C)(C)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "43%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9:1",
+                "other_info": "Yields are reported as the combined yields of the isolated diastereomers and are the average of two runs\ndiasteromeric ratio (dr) values were calculated from the isolated diastereomers or determined by ¹H NMR of the crude mixtures if the isolation was not possible.",
+                "SMILES": "[H][C@]12C3=C(C=CC=C3)N(C(C)=O)[C@@]1([H])C[C@@H]2C(C)(C)O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Au(SIPr)(Cbz)]",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.2 M",
+                        "other_info": "relative to 1"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "RT",
+                "light_condition": "48 W LED lamps (365 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "56_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

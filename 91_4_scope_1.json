@@ -1,0 +1,204 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "library of 2D structures",
+                "SMILES": "O=C1NCCC2=CNC(=O)CC3=C2C1=CC(F)=C3"
+            },
+            {
+                "Idt": "",
+                "content": "CsCHO₂",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O([Cs])C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "31",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "UPLC-MS analysis of each reaction well was used to ascertain whether the desired product was formed and to estimate yield using the ratio of product over starting material absorbances (AY).\nYields provided for 31-33 were determined by 'HMR.",
+                "SMILES": "CC(=O)N1C2=C3C(=CC(F)=C2)C(=O)NCCC3C1C(=O)O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "S•",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "PC",
+                        "amount": ""
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1 µmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "91_4_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "library of 2D structures",
+                "SMILES": "COC1=CN=C(N2C=NC(C)=N2)C2=C1C=CNC(=O)C2"
+            },
+            {
+                "Idt": "",
+                "content": "CsCHO₂",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O([Cs])C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "32",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "UPLC-MS analysis of each reaction well was used to ascertain whether the desired product was formed and to estimate yield using the ratio of product over starting material absorbances (AY).\nYields provided for 31-33 were determined by 'HMR.",
+                "SMILES": "CC(=O)N1C2=C(CC1C(=O)O)C(OC)=CN=C2N1C=NC(C)=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "S•"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "PC",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1 µmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "91_4_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "library of 2D structures",
+                "SMILES": "N#CC[C@H](C1CCCC1)N1C=C(C2=NC=NC3=C2C=CNC(=O)C3)C=N1"
+            },
+            {
+                "Idt": "",
+                "content": "CsCHO₂",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O([Cs])C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "33",
+                "content": "",
+                "yield_ratio": "32%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1",
+                "other_info": "UPLC-MS analysis of each reaction well was used to ascertain whether the desired product was formed and to estimate yield using the ratio of product over starting material absorbances (AY).\nYields provided for 31-33 were determined by 'HMR.\n",
+                "SMILES": "CC(=O)N1C2=C(CC1C(=O)O)C(C1=CN([C@H](CC#N)C3CCCC3)N=C1)=CN=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "S•",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "PC",
+                        "amount": ""
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1 µmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "91_4_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

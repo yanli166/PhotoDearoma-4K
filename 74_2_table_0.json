@@ -1,0 +1,1606 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "25%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi",
+                        "amount": "1 equiv;0.25 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "5 equiv;1.25 mmol",
+                        "Idt": "2a",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "3%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "80 °C",
+                "light_condition": "Dark",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "32%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "37%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "messy",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts ",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(cat)",
+                        "amount": "2 equiv;0.50 mmol\n",
+                        "other_info": "cat = catecholate"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "messy",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "B(OⁱPr)₃",
+                        "amount": "2 equiv;0.50 mmol"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "messy",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "B(OMe)₃",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "ⁱPrOB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(pin)",
+                        "amount": "2 equiv;0.50 mmol"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "dioxane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "MeB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "29%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "23%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "toluene",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.25 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)N=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "49%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "(rac) (R = Ac)\nAc = acetyl\nDetermined by ¹H NMR analysis using dimethyl terephthalate as an internal standard.\n",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(=O)C)C(CCCC)C1([H])C(C4=CC=CC=C4)C(C4=CC=CC=C4)C21[H]"
+            },
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N=C(CCCC)C=C2"
+            },
+            {
+                "Idt": "6a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "byproducts",
+                "SMILES": "COC1=CC2=C(C=C1)N(C(C)=O)C(CCCC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "ⁿBuLi\n",
+                        "amount": "1 equiv;0.25 mmol\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "hexane",
+                        "ratio": "",
+                        "amount": "0.5 M;0.50 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HB(pin)",
+                        "amount": "2 equiv;0.50 mmol\n"
+                    },
+                    {
+                        "Idt": "2a",
+                        "amount": "5 equiv;1.25 mmol\n",
+                        "SMILES": "C1=CC=CC=C1/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "rt",
+                "light_condition": "Purple LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "AcCl",
+                        "amount": "",
+                        "other_info": "Ac = acetyl\n"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "74_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

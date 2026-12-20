@@ -1,0 +1,581 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard. ",
+                "SMILES": "C=CCCCN1C=CC2=C(C=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard. ",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "MesAcrClO₄",
+                        "amount": "3 mol%",
+                        "Idt": "PC2",
+                        "other_info": "Eᴛ = 44.7 kcal/mol",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC=CC3=[N+](C)C3=CC=CC=C23)C(C)=C1.O=Cl(=O)([O-])=O"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ru(bpy)₃](PF₆)₂",
+                        "amount": "3 mol%",
+                        "Idt": "PC3",
+                        "other_info": "Eᴛ = 46.5 kcal/mol",
+                        "SMILES": "C1=CC2=N(->[Ru+2]34(<-N5=CC=CC=C25)(<-N2=C(C=CC=C2)C2=N->3C=CC=C2)<-N2=CC=CC=C2C2=CC=CC=N->42)C=C1.F[P-](F)(F)(F)(F)F.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₃",
+                        "amount": "3 mol%",
+                        "Idt": "PC4",
+                        "other_info": "ET = 57.8 kcal/mol",
+                        "SMILES": "C1=CC2C3=N(->[Ir]45(C=2C=C1)(C1=C(C2=CC=CC=N->42)C=CC=C1)C1=CC=CC=C1C1=CC=CC=N->51)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "3 mol%",
+                        "Idt": "PC5",
+                        "other_info": "Eᴛ = 58.3 kcal/mol",
+                        "SMILES": "N#CC1=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(C#N)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(bpy)]PF₆",
+                        "amount": "3 mol%",
+                        "Idt": "PC6",
+                        "other_info": "R = H;\nEᴛ = 60.4 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CN2->[Ir+]34(<-N5=C(C=CC(C(F)(F)F)=C5)C5=C3C=C(F)C=C5F)(<-N3=CC=C([H])C=C3C3=CC([H])=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.\n",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbbpy)]PF₆",
+                        "amount": "3 mol%",
+                        "Idt": "PC1",
+                        "other_info": "R=t-Bu;\nEᴛ = 60.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CN2->[Ir+]34(<-N5=C(C=CC(C(F)(F)F)=C5)C5=C3C=C(F)C=C5F)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "[H]C12CCCN3C(=O)C4=C(C=CC=C4)C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbbpy)]PF₆",
+                        "amount": "3 mol%",
+                        "Idt": "PC1",
+                        "other_info": "R=t-Bu;\nEᴛ = 60.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CN2->[Ir+]34(<-N5=C(C=CC(C(F)(F)F)=C5)C5=C3C=C(F)C=C5F)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "in the dark",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.\n",
+                "SMILES": "C1=CC=CC=C1.[H]C12CCCN3C(=O)C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbbpy)]PF₆",
+                        "amount": "3 mol%",
+                        "Idt": "PC1",
+                        "other_info": "R=t-Bu;\nEᴛ = 60.8 kcal/mol",
+                        "SMILES": "FC(F)(F)C1=CN2->[Ir+]34(<-N5=C(C=CC(C(F)(F)F)=C5)C5=C3C=C(F)C=C5F)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "1,3-cyclohexadiene",
+                        "Idt": "",
+                        "amount": "10 equiv",
+                        "other_info": ""
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "10 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C=CCCCN1C=CC2=CC=CC=C2C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield:Determined by the ¹H NMR integral ratio using 1,3,5-trimethoxybenzene as an internal standard.",
+                "SMILES": "C1=CC=CC=C1.[H]C12CCCN3C(=O)C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "82_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

@@ -1,0 +1,646 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "11%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "23%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A1)₂(B1)]BArF ",
+                        "amount": "3.5 mol%",
+                        "Idt": "1a",
+                        "other_info": "X = OMe"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "427 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "27%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "50%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A1)₂(B1)]BArF \n",
+                        "amount": "3.5 mol%",
+                        "Idt": "1a",
+                        "other_info": "X = OMe"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1\n",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": " 440 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "33%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "59%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A1)₂(B1)]BArF \n",
+                        "Idt": "1a",
+                        "amount": "3.5 mol%",
+                        "other_info": "X = OMe\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "31%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "50%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A1)₂(B2)]BArF \n",
+                        "amount": "3.5 mol%",
+                        "other_info": "X = H\n",
+                        "Idt": "1b"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "23%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "64%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A2)₂(B2)]BArF ",
+                        "Idt": "1c",
+                        "amount": "3.5 mol%",
+                        "other_info": "X = H\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1\n",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "30%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "63%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A3)₂(B2)]BArF \n",
+                        "Idt": "1d",
+                        "amount": "3.5 mol%",
+                        "other_info": "X = H\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1\n",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "55%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "78%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A4)₂(B2)]BArF \n",
+                        "amount": "3.5 mol%",
+                        "other_info": "X = H",
+                        "Idt": "1e"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(OC)=O"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "74%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Λ-[Ir(A4)₂(B3)]BArF \n",
+                        "amount": "3.5 mol%",
+                        "Idt": "1f"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂\n",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "456 nm",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

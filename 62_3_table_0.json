@@ -1,0 +1,759 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ(kcal/mol)=53",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.3:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<5%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzlPN",
+                        "amount": "10 mol%",
+                        "Idt": "PS1",
+                        "other_info": "E₁/₂(PS)*/(PS˙⁻) in V vs SCE=+1.49\nE₁/₂(PS˙⁺)/(PS)* in V vs SCE=-1.24",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "427 nm LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of  2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of  2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "2,5-dimethylhexa-2,4-diene",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ(kcal/mol)=58.1\n",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "48%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "24%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.5:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(ppy)₃",
+                        "Idt": "PS2",
+                        "amount": "1 mol%",
+                        "other_info": "E₁/₂(PS)*/(PS˙⁻) in V vs SCE=+0.31\nE₁/₂(PS˙⁺)/(PS)* in V vs SCE=-1.73",
+                        "SMILES": "C1=CC2C3=CC=CC=N3->[Ir]34(C=2C=C1)(C1=C(C2=CC=CC=N->32)C=CC=C1)C1=CC=CC=C1C1=CC=CC=N->41"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "427 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ(kcal/mol)=61.8",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.4:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr{dF(CF₃)ppy}₂(dtbbpy)]PF₆",
+                        "amount": "1 mol%",
+                        "other_info": "E₁/₂(PS)*/(PS˙⁻) in V vs SCE=+1.21\nE₁/₂(PS˙⁺)/(PS)* in V vs SCE=-0.89",
+                        "Idt": "PS3",
+                        "SMILES": "CC(C)(C)C1=CC2=N(->[Ir]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=C(C=CC(C(F)(F)F)=C3)C3=C(F)C=C(F)C=C34)<-N3=CC=C(C(C)(C)C)C=C23)C=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "427 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxybenzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "E₁/₂(PS)*/(PS˙⁻) in V vs SCE=+1.87\nE₁/₂(PS˙⁺)/(PS)* in V vs SCE=-1.65",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Eτ(kcal/mol)=74",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.4:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "xanthone",
+                        "amount": "10 mol%",
+                        "Idt": "PS5",
+                        "other_info": "E₁/₂(PS)*/(PS˙⁻) in V vs SCE=+1.80\nE₁/₂(PS˙⁺)/(PS)* in V vs SCE=-1.65",
+                        "SMILES": "O=C1C2=C(C=CC=C2)OC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "370 nm",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "No light",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(E)-1",
+                "content": "",
+                "amount": "0.1 mmol\n",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "O=C1C2=C(C=CC=C2)OC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.5:1",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "Idt": "PS4",
+                        "amount": "15 mool%",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "(Z)-1",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C\\CCOC1=C(C((=O)C))C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of 2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C13OCCC3([H])C2(C6=CC=CC=C6)[H]"
+            },
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield and endo:exo ratios of  2 and 3 (endo/exo) were determined by ¹H NMR analysis using trimethoxy benzene as an internal standard.",
+                "SMILES": "C((=O)C)[C@]12C3C4=CC=CC=C4C14OCCC4([H])C(C6=CC=CC=C6)([H])C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "1 atm",
+                "reaction_time": "24 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm LEDs",
+                "atmosphere": "O₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_3_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

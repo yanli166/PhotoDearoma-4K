@@ -1,0 +1,1411 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "CC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(C)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "ClC1=CC2=C(C=CNC(=O)OC(C)(C)C2)C=C1Cl"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=C(Cl)C(Cl)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "COC(=O)C1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "12",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(C(=O)OC)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "N#CC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "13",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(C#N)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "CC1=CC2=C(C=CNC(=O)OC(C)(C)C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=C(C)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "CC1=CC=CC2=C1NC(=O)OC(C)(C)CC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C(C)=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "COC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "54%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(OC)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": " 0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "COC1=CC2=C(C=CNC(=O)OC(C)(C)C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=C(OC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": " 0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "C3=CC=CC=C3COC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(OCC5=CC=CC=C5)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "CC(C)(C)OC(=O)OC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "69%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(OC(=O)OC(C)(C)C)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = O\n",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "20",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(C=CC=C2)OC1N(S(=O)(=O)c4ccc(C)cc4)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar ",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = O\n",
+                "SMILES": "BrC1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "21",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(C=CC(Br)=C2)OC1N(S(=O)(=O)c4ccc(C)cc4)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = S\n",
+                "SMILES": "C1=CC2=C(C=C1)SC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "22",
+                "content": "",
+                "yield_ratio": "31%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "81:19",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(C=CC=C2)SC1N(S(=O)(=O)c4ccc(C)cc4)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR",
+                "SMILES": "CC(C)(C)OC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "a1",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "SMILES": "C1=CC=CC=C1S(=O)(=O)N(C)/N=C(/C1=CC=CC=C1)C(=O)ON=C(C1=CC=CC=C1)C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2",
+                "yield_ratio": " 59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "other_info": "Ar = Ph",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)C4=CC=CC=C4)C)C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "2, Ar = Ph, 59%, >95:5 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR",
+                "SMILES": "CC(C)(C)OC(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "a1",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "SMILES": "C2=CC=CC=C2C(C2=CC=CC=C2)=NOC(=O)/C(C2=CC=CC=C2)=N\\N(C)S(=O)(=O)C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": " Ar = 4-Cl-C₆H₄",
+                "SMILES": "N(C(C4C=CC=CC=4)(C4C=CC=CC=4))C1C2=C(NC(=O)OC(C)(C)CC1N(C)S(=O)(=O)C1=CC=C(Cl)C=C1)C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "3, Ar = 4-Cl-C₆H₄, 72%, >95:5 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol ",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR",
+                "SMILES": "CC3=CC=C(C=C3)S(=O)(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": " 1.0 equiv.;0.2 mmol ",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "47%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C4C=CC=CC=4)(C4C=CC=CC=4))C1C2=C(NS(=O)(=O)C3=CC=C(C)C=C3C1N(S(=O)(=O)c5ccc(C)cc5)C)C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR",
+                "SMILES": "C3=CC=CC=C3C(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(C=CC=C2)N(C(C5=CC=CC=C5)=O)C1N(S(=O)(=O)c4ccc(C)cc4)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "CC(C)(C)C(=O)N1C=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(C=CC=C2)N(C(C(C)(C)C)=O)C1N(S(=O)(=O)c4ccc(C)cc4)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "FC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7",
+                "content": "",
+                "yield_ratio": "41%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(F)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "ClC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(Cl)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": "0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "2.0 equiv.;0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "(Hetero)arenes\nX = NR\n",
+                "SMILES": "BrC1=CC2=C(NC(=O)OC(C)(C)CC=C2)C=C1"
+            },
+            {
+                "Idt": "a1",
+                "content": "",
+                "amount": "1.0 equiv.;0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(C1=CC=CC=C1)=NOC(=O)/C(C1=CC=CC=C1)=N\\N(S(=O)(=O)c2ccc(C)cc2)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 ",
+                "SMILES": "N(C(C3C=CC=CC=3)(C3C=CC=CC=3))C1C2=C(NC(=O)OC(C)(C)CC1N(S(=O)(=O)c4ccc(C)cc4)C)C=CC(Br)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "2-iPrTX",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOAc",
+                        "ratio": "",
+                        "amount": " 0.1 M;2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "50 W 395 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "85_1_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

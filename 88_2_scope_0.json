@@ -1,0 +1,1157 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=C(Cl)C=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3h",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "71% ",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC(Cl)=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=C(F)C=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3i",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "dr > 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC(F)=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "C4=CC=CC=C4COC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=C(OC)C=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3j",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "C6=CC=CC=C6COC(=O)C1([H])C2=C(C=CC(OC)=C2)N2C(=O)C3CC(N(CC7=CC=CC=C7)CC7=CC=CC=C7)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC(Cl)=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3k",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "70% ",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=C(Cl)C=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "COC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC(C)=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3l",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "COC(=O)C1([H])C2=C(C=C(C)C=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CC(C)(C)OC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C(C)C=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3m",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "31%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "dr > 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "CC(C)(C)OC(=O)C1([H])C2=C(C(C)=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CCC(=O)C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3n",
+                "content": "",
+                "yield_ratio": "31%",
+                "isolated_yield": "21%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "dr > 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "CCOC(=O)C1([H])C2=CC=CC=C2N2C(=O)C3CCC(N(CC5=CC=CC=C5)CC5=CC=CC=C5)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "indole derivative",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)CCC(C3=CC=CC=C3)=O)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "full conversion",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)CCC(C4=CC=CC=C4)(O)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "COC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "COC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "C4=CC=CC=C4COC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "C6=CC=CC=C6COC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC7=CC=CC=C7)CC7=CC=CC=C7)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "CC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "46%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "C6=CC=CC=C6CN(CC6=CC=CC=C6)C12CC(C1)C(=O)N1C3=C(C=CC=C3)C([H])(C(C)=O)C12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "N#CC1=CN(C(=O)C2CC(=O)C2)C2=CC=C(Br)C=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "yield_ratio": "31%",
+                "isolated_yield": "20%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "dr > 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "N#CC1([H])C2=C(C=CC(Br)=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "COC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=C(Br)C=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "35%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "COC(=O)C1([H])C2=C(C=CC(Br)=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "indole derivative",
+                "SMILES": "C4=CC=CC=C4NC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=CC=CC=C12"
+            },
+            {
+                "Idt": "2a",
+                "content": "dibenzylamine",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3g",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "yield:brsm yield;calculated according to the recovery of starting material.",
+                "SMILES": "C6=CC=CC=C6CN(CC6=CC=CC=C6)C12CC(C1)C(=O)N1C3=C(C=CC=C3)C([H])(C(NC7=CC=CC=C7)=O)C12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.03 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

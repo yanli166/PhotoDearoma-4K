@@ -1,0 +1,911 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "exo-33",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "exo-32",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "< 1:20",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=C(F)C=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S38",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=CC(F)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-38",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=CC(F)=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S34",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-34",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "50%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=CC=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S39",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC(Cl)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-39",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=CC(Cl)=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "fan",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "exo-S34",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "exo-34",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "< 1:20",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=CC=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S40",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(Br)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-40",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=C(Br)C=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S35",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(OC(=O)C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-35",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "endo:exo > 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "CC(=O)OC1=CC=C(C2([H])CC3C4=C(C=CC=C4)C4C2[C@]34C(C)=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S41",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "[H]C1(C2=CC=CC=C2)CC2C(C(=O)CCCC)=CC1C1=C2C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-41",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "50%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=CC=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(=O)CCCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "fan",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "exo-S35",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(OC(=O)C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "exo-35",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "56%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "< 1:20",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "CC(=O)OC1=CC=C(C2([H])CC3C4=C(C=CC=C4)C4C2[C@]34C(C)=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S42",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "[H]C1(C2=CC=CC=C2)CC2C(C(=O)C3CCC3)=CC1C1=C2C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-42",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "67%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\n(CCDC = 2337729)\nmeta-adduct"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "33",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "endo:exo = 2:1",
+                "other_info": "para-adduct",
+                "SMILES": "CC(=O)C1=CC2C3=C(C=CC=C3)C1CC2C1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "32",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.3:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=C(F)C=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "thioxanthone",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S36",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC(C)=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-36",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "42%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "CC1=CC(C2([H])CC3C4=C(C=CC=C4)C4C2[C@]34C(C)=O)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-33",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-32",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=C(F)C=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "fan",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "endo-S37",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "para-adduct",
+                "SMILES": "C((=O)C)C1=CC2C3=C(C=CC=C3)C1CC2([H])C1=CC=C(C(C)(C)C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "endo-37",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 20:1",
+                "other_info": "The endo/exo ratio of products was determined by ¹H NMR analysis of the crude reaction mixture using 1,3,5-trimethoxy benzene as an internal standard.\nmeta-adduct",
+                "SMILES": "[H]C1(C2=CC=C(C(C)(C)C)C=C2)CC2C3=C(C=CC=C3)C3C1[C@]23C(C)=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "15 mol%",
+                        "Idt": "PS4",
+                        "other_info": "",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "405 nm Blue LED ",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "62_8_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

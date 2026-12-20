@@ -1,0 +1,1324 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "50%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9:1 ",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "O=S1(=O)CCC(C2=CC3C4=C(C=CC=C4)C2C(C2CC2)C3C2=CC=CC=C2)=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C(=C/C1CC1)\\C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<5%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "C7CCCCC7C1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C2CCCCC2/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=C1)C=C(C1=NS(=O)(=O)CC1)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "14:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC(OC)=C3)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC(C2=NS(=O)(=O)CC2)=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C)(C3=C2C=CC=C3)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "CC=CC1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C2=NS(=O)(=O)CC2)C=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "<2%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C(C2=CC=CC=C2)C2C=C(C3=NS(=O)(=O)CC3)C1(C)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "20",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "O=S1(=O)CCC(C2=CC3C4=C(C=CC=C4)C2CC3C2=CC=CN=C2)=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "[H]C=CC1=CC=CN=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "21",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "O=S1(=O)CCC(C2=CC3C4=C(C=CC=C4)C2CC3C2=CC=C(CCl)C=C2)=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "[H]C=CC1=CC=C(CCl)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "22",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "66%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "C6=CC=CC=C6C#CC1CC2C(C3=NS(=O)(=O)CC3)=CC1C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C1=CC=CC=C1C#CC=C[H]"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv",
+                        "other_info": "E-alkene",
+                        "SMILES": "C/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "from E-alkene\n"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "other_info": "Z-alkene",
+                        "SMILES": "C/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "from Z-alkene\n"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=C(OC)C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=C(OC)C=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "5"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=C(OC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC=C(OC)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "6"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC(Cl)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC(Cl)=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "2",
+            "ref_info": "7"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=C(Cl)C=C(Cl)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=C(Cl)C=C(Cl)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "3",
+            "ref_info": "8"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "11:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=C(C(=O)OC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC=C(C(=O)OC)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "4",
+            "ref_info": "9"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "15:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC(OC)=CC(OC)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC(OC)=CC(OC)=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "5",
+            "ref_info": "10"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "16:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=NC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC=NC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "12",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "58%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=CN=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "C/C=C/C1=CC=CN=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "13",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "36%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CCCCC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=CO1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "CCCC/C=C/C1=CC=CO1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=S1(=O)CCC(C2=CC3=C(C=CC=C3)C=C2)=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "18:1",
+                "other_info": "Yield of isolated and purified product is the average of two separate runs.",
+                "SMILES": "CC(=O)OCC1C2C(C3=NS(=O)(=O)CC3)=CC(C3=C2C=CC=C3)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "amount": "5 equiv\n",
+                        "SMILES": "CC(=O)OC/C=C/C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir(dtbbpy)(ppy)₂)PF₆",
+                        "amount": "1 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "50_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

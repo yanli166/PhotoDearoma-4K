@@ -1,0 +1,784 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:n.d.\nremaining analyzed  by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol%",
+                        "Idt": "PC1",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC(C(C)(C)C)=CC3=[N+](C3=C(C)C=C(C)C=C3C)C3=C2C=CC(C(C)(C)C)=C3)C(C)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:>99% \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:65% \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol%",
+                        "Idt": "PC1",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC(C(C)(C)C)=CC3=[N+](C3=C(C)C=C(C)C=C3C)C3=CC(C(C)(C)C)=CC=C23)C(C)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "70 °C",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:n.d. \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]ClO₄",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "other_info": "remaining:70% \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "[Acr-2]BF₄",
+                        "SMILES": "COC1=CC([N+]2=C3C=C(OC)C=C(OC)C3=C(C3=C(C)C=C(C)C=C3C)C3=C2C=C(OC)C=C3OC)=CC(OC)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:69% \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "m-3CzClIPN",
+                        "amount": "5 mol%",
+                        "SMILES": "N#CC1=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(C#N)=C(N2C3=CC=CC=C3C3=C2C=CC=C3)C(Cl)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:82% \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy)](PF₆)",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:40% \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "27%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "2 mol%",
+                        "Idt": "PC-1",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC(C(C)(C)C)=CC3=[N+](C3=C(C)C=C(C)C=C3C)C3=CC(C(C)(C)C)=CC=C23)C(C)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:n.d. \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "58%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol%",
+                        "Idt": "PC1",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC(C(C)(C)C)=CC3=[N+](C3=C(C)C=C(C)C=C3C)C3=CC(C(C)(C)C)=CC=C23)C(C)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 380 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:n.d. \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "8%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol%",
+                        "Idt": "PC1",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC(C(C)(C)C)=CC3=[N+](C3=C(C)C=C(C)C=C3C)C3=CC(C(C)(C)C)=CC=C23)C(C)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "5.0 equiv.",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=CC=C1O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv.",
+                "diastereomeric_ratio": "",
+                "other_info": "remaining:n.d. \nremaining analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC1(C1=CC(C)=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yield analyzed by ¹H NMR using CH₂Br₂ as the internal standard",
+                "SMILES": "CON(C)C(=O)C12CC(C3=CC=CC(C)=C3)(C1)C1CC(=O)C(C(C)(C)C)=CC12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "NaHCO₃",
+                        "amount": "5.0 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Mes-Acr-Mes]BF₄",
+                        "amount": "10 mol%",
+                        "Idt": "PC1",
+                        "SMILES": "CC1=CC(C)=C(C2=C3C=CC(C(C)(C)C)=CC3=[N+](C3=C(C)C=C(C)C=C3C)C3=CC(C(C)(C)C)=CC=C23)C(C)=C1.F[B-](F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "0.1 M",
+                        "other_info": "DCE, 1,2-dichloroethane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.1 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "89_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

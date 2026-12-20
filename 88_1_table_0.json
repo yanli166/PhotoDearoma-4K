@@ -1,0 +1,1197 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography. ",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": "3a:76%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "brsm yield\nYield of isolated product after column chromatography. ",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "NaBF₄",
+                        "amount": "30 mol%;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "1",
+            "ref_info": "3a:89%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "59%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TsOH",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n. r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n. r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n. r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n. r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "in dark",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "15%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂dtbpyPF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "11%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFppy)₂bpyPF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": "19%",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂bpyPF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "trace",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir(p-Me-ppy)₃",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "12%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ru(bpy)₃Cl₂",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "0%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of isolated product after column chromatography.",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4DPAIPN",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n. r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Thioxanthen-9-one",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Conversion was calculated on the basis of recovered starting material after column chromatography.",
+                "SMILES": "CCOC(=O)C1=CN(C(=O)C2CC(=O)C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.2 equiv;0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CN(CC1=CC=CC=C1)[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "n. r.",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1([H])C2=C(C=CC=C2)N2C(=O)C3CC(N(CC6=CC=CC=C6)CC6=CC=CC=C6)(C3)C21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": "1.5 equiv;0.15 mmol"
+                    },
+                    {
+                        "content": "TFA",
+                        "amount": "20 mol %;0.02 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "PTH",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "1,2-DCE",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "88_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

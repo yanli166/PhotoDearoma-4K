@@ -1,0 +1,1249 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "14%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "Traces",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "yield_ratio": "46%",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy))PF₆]\n",
+                        "amount": "1 mol %",
+                        "other_info": "",
+                        "Idt": "PC2"
+                    },
+                    {
+                        "Idt": "Bi-Napht 8",
+                        "amount": "30 mol %",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "65%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "9%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "yield_ratio": "9%",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(bpy))PF₆]",
+                        "amount": "1 mol %",
+                        "other_info": "",
+                        "Idt": "PC3"
+                    },
+                    {
+                        "content": "",
+                        "Idt": "BiNapht 8",
+                        "amount": "30 mol %",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "77%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "Z-1a"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "1 mol %",
+                        "Idt": "",
+                        "other_info": "TXT=thioxantone"
+                    },
+                    {
+                        "content": "\n",
+                        "Idt": "Bi-Napht 8",
+                        "amount": "30 mol %\n",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy))PF₆]",
+                        "amount": "1 mol %",
+                        "other_info": "",
+                        "Idt": "PC2"
+                    },
+                    {
+                        "Idt": "BiNapht 8",
+                        "amount": "10 mol %",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "74%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy))PF₆]",
+                        "amount": "1 mol %",
+                        "other_info": "",
+                        "Idt": "PC2"
+                    },
+                    {
+                        "Idt": "Bi-Napht 8",
+                        "amount": "50 mol %",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "12%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dF(CF₃)ppy)₂(dtbbpy))PF₆]",
+                        "amount": "1 mol %",
+                        "other_info": "",
+                        "Idt": "PC2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "content": "",
+                "Idt": "2a'",
+                "yield_ratio": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "yield_ratio": ""
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "Napht",
+                        "amount": "20 equiv"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "38%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "9%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "yield_ratio": "17%",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "",
+                        "Idt": "Bi-Napht 1",
+                        "amount": "30 mol %",
+                        "other_info": "X = TsN",
+                        "SMILES": "CC5=CC=C(C=C5)S(=O)(=O)N(CC1=CC=CC2=CC=CC=C12)CC1=C2C=CC=CC2=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "43%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "content": "",
+                "Idt": "Z-1a",
+                "yield_ratio": "10%",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "",
+                        "amount": "30 mol %",
+                        "other_info": "X = O",
+                        "Idt": "Bi-Napht 2",
+                        "SMILES": "C1=CC=C2C(COCC3=C4C=CC=CC4=CC=C3)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "41%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "yield_ratio": "7%",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "Idt": "Bi-Napht 3",
+                        "amount": "30 mol %",
+                        "other_info": "X =  C(CO₂Me)₂",
+                        "SMILES": "COC(=O)C(C(=O)OC)(CC1=CC=CC2=CC=CC=C12)CC1=C2C=CC=CC2=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "14%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "4%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "content": "",
+                "yield_ratio": "49%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "Idt": "BiNapht 4",
+                        "amount": "30 mmol %",
+                        "other_info": "X = CHCOOH",
+                        "SMILES": "OC(=O)C(CC1=CC=CC2=CC=CC=C12)CC1=C2C=CC=CC2=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "49%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "11%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "content": "",
+                "yield_ratio": "13%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "2-Napthalene\n",
+                        "Idt": "Bi-Napht 6",
+                        "amount": "30 mol %",
+                        "other_info": "",
+                        "SMILES": "C1=CC2=CC=C(COC3=C(C4=C5C=CC=CC5=CC=C4OCC4=CC=C5C=CC=CC5=C4)C4=CC=CC=C4C=C3)C=C2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "45%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard.",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "14%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "content": "",
+                "yield_ratio": "12%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "Idt": "Bi-Napht 8",
+                        "amount": "30 mol %",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "blue LEDs (λ = 456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1 equiv;0.15 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C(=C/C1=CC=CC=C1)\\COCC1=CC=CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "40%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "yields were determined using 1,3,5-trimethoxybenzene as standard",
+                "SMILES": "C1=CC2C(C3=CC=CC=C3)C3COCC23O1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC23COCC2C(C2=CC=CC=C2)C1O3"
+            },
+            {
+                "Idt": "Z-1a",
+                "content": "Z-1a",
+                "yield_ratio": "23%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(ppy)₃]",
+                        "amount": "1 mol %",
+                        "Idt": "PC1",
+                        "other_info": ""
+                    },
+                    {
+                        "Idt": "BiNapht 8",
+                        "amount": "30 mmol %",
+                        "SMILES": "C1=CC=C2C(CCC3=CC=CC4=C3C=CC=C4)=CC=CC2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "40 °C",
+                "light_condition": "purple LEDs (λ = 390 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "41_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

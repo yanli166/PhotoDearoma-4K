@@ -1,0 +1,300 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "36",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "83 new 3D analogs",
+                "SMILES": "CC(=O)N1C=CC2=C1N=CN=C2C1=CN([C@H](CC#N)C2CCCC2)N=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O([K])C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "39",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Validation yields provided for 39 were determined by isolation following an amide coupling repeated on 0.05-0.1 mmol scale.",
+                "SMILES": "FC(F)(F)C1=NC=C(CNC(=O)C2CC3=C(N=CN=C3C3=CN([C@H](CC#N)C4CCCC4)N=C3)N2C(=O)C)C=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "PC",
+                        "amount": ""
+                    },
+                    {
+                        "content": "S·",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HATU",
+                        "amount": "1.1 equiv"
+                    },
+                    {
+                        "content": "triethylamine",
+                        "amount": "3 equiv"
+                    },
+                    {
+                        "amount": "2 equiv.",
+                        "content": "amine coupling partner",
+                        "SMILES": "FC(F)(F)C1=NC=C(CN([H])[H])C=N1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "45 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1 μmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "91_4_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "34",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "82 new 3D analogs",
+                "SMILES": "CC(=O)N1C2=C(CCC2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O([K])C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "37",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Validation yields provided for 37 were determined by isolation following an amide coupling repeated on 0.05-0.1 mmol scale.",
+                "SMILES": "CN1C=C(NC(=O)C23CCCC2C2=C(C=CC=C2)N3C(=O)C)C(C2=CC=C(F)C=C2)=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "PC",
+                        "amount": ""
+                    },
+                    {
+                        "content": "S·",
+                        "amount": "",
+                        "other_info": ""
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HATU",
+                        "amount": "1.1 equiv"
+                    },
+                    {
+                        "content": "triethylamine",
+                        "amount": "3 equiv"
+                    },
+                    {
+                        "amount": "2 equiv",
+                        "content": "amine coupling partner",
+                        "SMILES": "CN1C=C(N([H])[H])C(C2=CC=C(F)C=C2)=N1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "45 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1 μmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "91_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "35",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "81 new 3D analogs",
+                "SMILES": "CC(=O)N1C=CC2=C(OC)C=NC(N3C=NC(C)=N3)=C21"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O([K])C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "38",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Validation yields provided for 38 were determined by isolation following an amide coupling repeated on 0.05-0.1 mmol scale.",
+                "SMILES": "CC(=O)N1C2=C(N3C=NC(C)=N3)N=CC(OC)=C2CC1C(=O)N1CCCC(=O)CC1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "PC",
+                        "amount": ""
+                    },
+                    {
+                        "content": "S·",
+                        "amount": ""
+                    }
+                ],
+                "catalysts": [],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "HATU",
+                        "amount": "1.1 equiv"
+                    },
+                    {
+                        "content": "triethylamine",
+                        "amount": "3 equiv"
+                    },
+                    {
+                        "amount": "2 equiv.",
+                        "content": "amine coupling partner",
+                        "SMILES": "[H]N1CCCC(=O)CC1"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "45 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "1 μmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "91_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

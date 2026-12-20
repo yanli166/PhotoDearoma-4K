@@ -1,0 +1,690 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Me",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=CC(C)=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "66:34",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Me",
+                "SMILES": "N#C[C@]12C=C[C@@]3(C[C@@H]1C)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "Idt": "5b'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Me",
+                "SMILES": "N#C[C@@]12CC[C@]3(C=C1C)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "other_info": "R¹ = Me",
+                "SMILES": "N#CC1=CC2=C(C=C1C)C1=C(C=CC=C1)C(=O)N1C2COC1(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = OMe",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=CC(OC)=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "36%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "26:74",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = OMe",
+                "SMILES": "N#C[C@]12C=C[C@@]3(C[C@@H]1OC)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "Idt": "5c'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = OMe",
+                "SMILES": "N#C[C@@]12CC[C@]3(C=C1OC)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "other_info": "R¹ = OMe",
+                "SMILES": "COC1=CC2=C(C=C1C#N)C1COC(C)(C)N1C(=O)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = F",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=CC(F)=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "other_info": "R¹ = F",
+                "SMILES": "N#C[C@]12C=C[C@@]3(C[C@@H]1F)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "other_info": "R¹ = F",
+                "SMILES": "N#C[C@@]12CC[C@]3(C=C1F)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "other_info": "R¹ = F",
+                "SMILES": "N#CC1=CC2=C(C=C1F)C1=C(C=CC=C1)C(=O)N1C2COC1(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Cl\n",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=CC(Cl)=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "33%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "dechlorinated compound",
+                "SMILES": "N#C[C@]12C=C[C@@]3(CC1)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Ph",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=CC(C4=CC=CC=C4)=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5f'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "31%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Ph",
+                "SMILES": "N#C[C@@]12CC[C@]3(C=C1C7=CC=CC=C7)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "Idt": "6f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "38%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = Ph",
+                "SMILES": "C5=CC=CC=C5C1=CC2=C(C=C1C#N)C1COC(C)(C)N1C(=O)C1=C2C=CC=C1"
+            },
+            {
+                "other_info": "R¹ = Ph",
+                "SMILES": "N#C[C@]12C=C[C@@]3(C[C@@H]1C7=CC=CC=C7)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=CC(C)=C(C#N)C(C)=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5g",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#C[C@]12C(C)=C[C@@]3(C[C@@H]1C)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "SMILES": "CC1=CC2=C(C(C)=C1C#N)C1COC(C)(C)N1C(=O)C1=C2C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Me\n",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=C(C)C=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "42%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "3:97",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Me",
+                "SMILES": "N#C[C@@]12C=C[C@]3(C4=C(C=CC=C4)C(=O)N4C(C)(C)O[C@@]1([H])[C@@]43[H])[C@H](C)C2"
+            },
+            {
+                "Idt": "5h'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Me",
+                "SMILES": "N#C[C@]12C=C(C)[C@@]3(CC1)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "Idt": "6h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "32%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Me",
+                "SMILES": "N#CC1=CC2=C(C(C)=C1)C1=C(C=CC=C1)C(=O)N1C2COC1(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3i",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = OMe\n",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=C(OC)C=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5i'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = OMe",
+                "SMILES": "N#C[C@]12C=C(OC)[C@@]3(CC1)C1=C(C=CC=C1)C(=O)N1C(C)(C)O[C@@]2([H])[C@@]13[H]"
+            },
+            {
+                "other_info": "R² = OMe",
+                "SMILES": "N#C[C@@]12C=C[C@]3(C4=C(C=CC=C4)C(=O)N4C(C)(C)O[C@@]1([H])[C@@]43[H])[C@H](OC)C2"
+            },
+            {
+                "other_info": "R² = OMe",
+                "SMILES": "N#CC1=CC2=C(C(OC)=C1)C1=C(C=CC=C1)C(=O)N1C2COC1(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "OC(=O)[C@@H]1COC(C)(C)N1C(=O)C1=CC=CC=C1C1=C2C=CC=CC2=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#C[C@]12CC[C@@]3(C4=C(C=CC=C4)C(=O)N4C(C)(C)O[C@@]1([H])[C@@]43[H])C1=CC=CC=C12"
+            },
+            {
+                "SMILES": "N#CC1=CC2=C(C3=C(C=CC=C3)C(=O)N3C2COC3(C)C)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "potassium propionate",
+                        "amount": "1.5 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir{dF(CF₃)ppy}₂(dtbpy)]PF₆\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "72_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

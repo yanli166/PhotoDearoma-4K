@@ -1,0 +1,830 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "1 equiv.",
+                        "other_info": "(e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "pyridine",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "1",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.\n",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "",
+                        "other_info": "(e⁻ + H⁺) Donor + HAT Reagent"
+                    },
+                    {
+                        "content": "Hantzsch ester",
+                        "amount": " ",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "1",
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.\n",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "",
+                        "other_info": "(e⁻ + H⁺) Donor + HAT Reagent"
+                    },
+                    {
+                        "content": "MeNH₃Cl",
+                        "amount": "",
+                        "other_info": "(e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "1",
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.\n",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "0.5 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "1",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE⁰red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "47%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "fac-[Ir(ppy)₃] ",
+                        "amount": "1 mol%",
+                        "Idt": "2",
+                        "other_info": "Eᴛ = 58.1 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -1.73 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.",
+                        "SMILES": "C1=CC2C3=CC=CC=N3->[Ir]34(C=2C=C1)(C1=CC=CC=C1C1=N->3C=CC=C1)C1=CC=CC=C1C1=CC=CC=N->41"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Riboflavin tetraacetate",
+                        "amount": "1 mol%",
+                        "other_info": "The triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "6%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ru(bpy)₃Cl₂",
+                        "amount": "1 mol%",
+                        "Idt": "3",
+                        "other_info": "Eᴛ = 49.0 kcal/mol\nE°red (*Ruᴵᴵ/Ruᴵᴵᴵ) = -0.81 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.\n",
+                        "SMILES": "C1=CC2C3=CC=CC=N3->[Ru+2]34(<-N=2C=C1)(<-N1=CC=CC=C1C1=N->3C=CC=C1)<-N1=CC=CC=C1C1=N->4C=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DIPEA",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Rhodamine 6G",
+                        "amount": "1 mol%",
+                        "other_info": "The triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "NEt₃",
+                        "amount": "1 equiv.",
+                        "other_info": "(e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "1",
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by GC analysis with naphthalene as an internal standard.",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "tributylamine",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "1",
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC2=C(C=C1)CC1=C(C=CC=C1)C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "NPh₃",
+                        "amount": "1 equiv.",
+                        "other_info": " (e⁻ + H⁺) Donor + HAT Reagent"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "Ir[dF(CF₃)ppy]₂(dtbpy)PF₆",
+                        "amount": "1 mol%",
+                        "Idt": "1",
+                        "other_info": "Eᴛ = 61.8 kcal/mol\nE°red (*Irᴵᴵᴵ/Irᴵⱽ) = -0.89 V\nThe triplet state energy decreases in the order 1 > 2 > Riboflavin tetraacetate > 3 > Rhodamine 6G.\n",
+                        "SMILES": "CC(C)(C)C1=CC=N2->[Ir+]34(C5=CC(F)=CC(F)=C5C5=N->3C=C(C(F)(F)F)C=C5)(C3=CC(F)=CC(F)=C3C3=N->4C=C(C(F)(F)F)C=C3)<-N3=C(C2=C1)C=C(C(C)(C)C)C=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "2 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "hν",
+                "atmosphere": "aerobic condition",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "22_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

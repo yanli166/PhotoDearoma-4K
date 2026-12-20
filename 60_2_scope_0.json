@@ -1,0 +1,1985 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1aa",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C(C)=C(C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=CC=C4)C32C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ab",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC2=C(C=C1)N(C(=O)CCC=C)C([H])=C2C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ab",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR = H",
+                "SMILES": "[H]C1=CC2=C(C=C1)N1C(=O)CCC3CC2(C)C31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": "R = H  85%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ac",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "[H]C1=C(C)C2=C(C=CC(F)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ac",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR = F ",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=C(F)C=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "1",
+            "ref_info": "R = F  60%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ad",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(C)C2=C(C=CC(Cl)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ad",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR = Cl",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=C(Cl)C=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "2",
+            "ref_info": "R = Cl  70 %"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ae",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(C)C2=C(C=CC(Br)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ae",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR = Br ",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=C(Br)C=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "3",
+            "ref_info": "R = Br  75 %"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1af",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)NCCC1=C([H])N(C(=O)CCC=C)C2=C1C=C(OC)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2af",
+                "content": "Melatonin",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\n",
+                "SMILES": "CC(=O)NCCC12CC3CCC(=O)N(C4=C1C=C(OC)C=C4)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ag",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N[C@@H](CC1=C([H])N(C(=O)CCC=C)C2=C1C=CC=C2)C(=O)OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2ag",
+                "content": "Tryptophan",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) >99:1 were detected by NMR",
+                "SMILES": "CC(C)(C)OC(=O)N[C@@H](CC12CC3CCC(=O)N(C4=C1C=CC=C4)C32)C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1a",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3C1=C([H])C2=C(C=CC([H])=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2a",
+                "yield_ratio": "",
+                "isolated_yield": "98%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = H ",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C([H])C=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": "2a R¹ = H 98%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1a",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3C1=C([H])C2=C(C=CC([H])=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2a",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = H",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=CC=C([H])C=C1C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": "2 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "1",
+            "ref_info": "2a R¹ = H 2 mmol scale"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1b",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3C1=C([H])C2=C(C=CC(F)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2b",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = F",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(F)C=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "2",
+            "ref_info": "2b R¹ = F 57%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1c",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3C1=C([H])C2=C(C=CC(Cl)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2c",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = Cl",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(Cl)C=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "3",
+            "ref_info": "2c R¹ = Cl  60%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1d",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3C1=C([H])C2=C(C=CC(Br)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2d",
+                "yield_ratio": "",
+                "isolated_yield": "67%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = Br",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(Br)C=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "4",
+            "ref_info": "2d R¹ = Br  60%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1e",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3C1=C([H])C2=C(C=CC(C)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "2e",
+                "yield_ratio": "",
+                "isolated_yield": "59%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = Me",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(C)C=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "5",
+            "ref_info": "2e R¹ = Me  59%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(C2=CC=C(F)C=C2)N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2i",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "R² = (4-F)Ph\ndiastereomer ratio(dr) were detected by NMR.",
+                "SMILES": "O=C1CCC2CC3C4=C(C=CC=C4)N1C23C1=CC=C(F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "R² = (4-F)Ph 75%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(C2=CC=C(Cl)C=C2)N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2j",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio(dr) were detected by NMR.\nR²=(4-Cl)Ph",
+                "SMILES": "O=C1CCC2CC3C4=C(C=CC=C4)N1C23C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "R² = (4-Cl)Ph 63%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=C(C2=CC=C(Br)C=C2)N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2k",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-Br)Ph",
+                "SMILES": "O=C1CCC2CC3C4=C(C=CC=C4)N1C23C1=CC=C(Br)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "2",
+            "ref_info": "R² = (4-Br)Ph 64%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=C(C2=C([H])C3=C(C=CC=C3)N2C(=O)CCC=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2l",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio(dr) were detected by NMR.\nR² = (4-Me)Ph",
+                "SMILES": "CC1=CC=C(C23C4CCC(=O)N2C2=C(C=CC=C2)C3C4)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "3",
+            "ref_info": "R² = (4-Me)Ph 70%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCC1=CC=C(C2=C([H])C3=C(C=CC=C3)N2C(=O)CCC=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2m",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-Et)Ph",
+                "SMILES": "CCC1=CC=C(C23C4CCC(=O)N2C2=C(C=CC=C2)C3C4)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "4",
+            "ref_info": "R² = (4-Et)Ph 72%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)C1=CC=C(C2=C([H])C3=C(C=CC=C3)N2C(=O)CCC=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2n",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-i-Pr)Ph",
+                "SMILES": "CC(C)C1=CC=C(C23C4CCC(=O)N2C2=C(C=CC=C2)C3C4)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "5",
+            "ref_info": "R² = (4-i-Pr)Ph 80%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)C1=CC=C(C2=C([H])C3=C(C=CC=C3)N2C(=O)CCC=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2o",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-t-Bu)Ph",
+                "SMILES": "CC(C)(C)C1=CC=C(C23C4CCC(=O)N2C2=C(C=CC=C2)C3C4)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "6",
+            "ref_info": "R² = (4-t-Bu)Ph  75%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C3=CC=CC=C3)N(C(=O)CCC=C)C2=C1C=C([H])C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2p",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = H ",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C([H])C=C1)C2(C)C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "R¹ = H  81%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1q",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C3=CC=CC=C3)N(C(=O)CCC=C)C2=C1C=C(F)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2q",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "60%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = F ",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(F)C=C1)C2(C)C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "R¹ = F  60%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1r",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C3=CC=CC=C3)N(C(=O)CCC=C)C2=C1C=C(Cl)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2r",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "55%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = Cl ",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(Cl)C=C1)C2(C)C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "2",
+            "ref_info": "R¹ = Cl  55%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1s",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C3=CC=CC=C3)N(C(=O)CCC=C)C2=C1C=C(Br)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2s",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR¹ = Br",
+                "SMILES": "C5=CC=CC=C5C12C3CCC(=O)N1C1=C(C=C(Br)C=C1)C2(C)C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "3",
+            "ref_info": "R¹ = Br  52%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C2=CC=C(F)C=C2)N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2t",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-F)Ph",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=CC=C4)C32C1=CC=C(F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": "R² = (4-F)Ph  80%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1u",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C2=CC=C(Cl)C=C2)N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2u",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-Cl)Ph ",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=CC=C4)C32C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "1",
+            "ref_info": "R² = (4-Cl)Ph  85%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1v",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C(C2=CC=C(Br)C=C2)N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2v",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR²=(4-Br)Ph",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=CC=C4)C32C1=CC=C(Br)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "2",
+            "ref_info": "R² = (4-Br)Ph  75%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1w",
+                "content": "",
+                "amount": "0,20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=C(C2=C(C)C3=C(C=CC=C3)N2C(=O)CCC=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2w",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.\nR² = (4-Me)Ph",
+                "SMILES": "CC1=CC=C(C23C4CCC(=O)N2C2=C(C=CC=C2)C3(C)C4)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "3",
+            "ref_info": "R² = (4-Me)Ph  71%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1x",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C(C2=CC=C(F)C=C2)=C(C)C2=C1C=CC(F)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2x",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=C(F)C=C4)C32C1=CC=C(F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1y",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C(C2=CC=C(Cl)C=C2)=C(C)C2=C1C=CC(Cl)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2y",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.",
+                "SMILES": "CC12CC3CCC(=O)N(C4=C1C=C(Cl)C=C4)C32C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    },
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1=C([H])C2=C(C=CC=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2z",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.",
+                "SMILES": "CCOC(=O)C12C3CCC(=O)N1C1=C(C=CC=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "TFE",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": "80%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1z",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1=C([H])C2=C(C=CC=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2z",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 99:1",
+                "other_info": "diastereomer ratio (dr) were detected by NMR.",
+                "SMILES": "CCOC(=O)C12C3CCC(=O)N1C1=C(C=CC=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": "0.05 M;4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "400-410 nm,10 W LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "60_2_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "1",
+            "ref_info": "90%"
+        }
+    }
+]

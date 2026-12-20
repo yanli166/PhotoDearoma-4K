@@ -1,0 +1,850 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 eq.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "82%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 eq.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol %",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "20%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃・OEt₂",
+                        "amount": "1.25 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.25 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.0 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "0.75 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "0.50 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "22%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "0.25 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "trace",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "40 W blue LED",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 eq.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "30 °C",
+                "light_condition": "",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "lepidine",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=NC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "cyclohexene",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CCCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@@]12CCCC[C@@]1([H])C1C=CC2C2=C1C(C)=CC=N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 eq.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "(Ir[dFCF₃ppy]₂[dtbbpy])PF₆",
+                        "amount": "1.0 mol%",
+                        "Idt": "1a"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCE",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "70 °C",
+                "light_condition": "in the dark",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "23_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

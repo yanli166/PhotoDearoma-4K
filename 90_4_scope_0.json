@@ -1,0 +1,204 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Et",
+                "SMILES": "CCOC(=O)C[N+]1=CC2=CC=CC=C2C=C1C.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC(C#N)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CN(CC7=CC=CC=C7)C2C3C(=C)N4C(C5=C3C=CC=C5)C2C1[C@H]4C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "R = Et"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5b",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = ᵗBu",
+                "SMILES": "CC(C)(C)OC(=O)C[N+]1=CC2=CC=CC=C2C=C1C.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC(C#N)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CN(CC7=CC=CC=C7)C2C3C(=C)N4C(C5=C3C=CC=C5)C2C1[C@H]4C(=O)OC(C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "R = ᵗBu"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "5c",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Bn",
+                "SMILES": "C3=CC=CC=C3COC(=O)C[N+]1=CC2=CC=CC=C2C=C1C.[Br-]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2C[N+]1=CC(C#N)=CC=C1.[Br-]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CN(CC7=CC=CC=C7)C2C3C(=C)N4C(C5=C3C=CC=C5)C2C1[C@H]4C(=O)OCC8=CC=CC=C8"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Na₂CO₃",
+                        "amount": "2.0 eq"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "1.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "60 °C",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "90_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "2",
+            "ref_info": "R = Bn"
+        }
+    }
+]

@@ -1,0 +1,882 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ees were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "0.5 mol%;5.0×10⁻⁴ mmol",
+                        "Idt": "",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C1",
+                        "other_info": " Ar = 1-pyrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N.R.",
+                "enantiomeric_excess": "N.A.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "N.R.=no reaction.\nN.A.= not applicable.\nEes were detemined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "Idt": "C1",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "isolated_yield": "N.R.",
+                "enantiomeric_excess": "N.A.",
+                "other_info": "N.R. = no reaction.\nN.A. = not applicable. \nEes were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "0.5 mol%;5.0 x 10⁻⁴ mmol",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "Idt": "C1",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N.P.",
+                "enantiomeric_excess": "N.A.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "N.P.=no product.\nN.A.= not applicable.\nEes were detemined by HPLC analysis",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "0.5 mol%;5.0 x 10⁻⁴ mmol",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "Idt": "C1",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3W blue LEDs",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N.R.",
+                "enantiomeric_excess": "N.A.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "After 96 h, trace product 3a was observed.\nN.R.=no reaction.\nN.A.= not applicable.\nEes were detemined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C1",
+                        "other_info": " Ar = 1-pyrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    },
+                    {
+                        "content": "Eosin Y",
+                        "amount": "0.5 mol%;5.0x10⁻⁴ mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "N.R.",
+                "enantiomeric_excess": "N.A.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "After 96 h, trace product 3a was observed. \nN.R.=no reaction.\nN.A.= not applicable.\nEes were detemined by HPLC analysis.\n\n",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C1",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    },
+                    {
+                        "content": "Rose Bengal",
+                        "amount": "0.5 mol%;5.0x10⁻⁴ mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "82 %",
+                "enantiomeric_excess": "89 %",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ees were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "0.5 mol%;5.0x10⁻⁴ mmol",
+                        "other_info": "4CzIPN=2,4,5,6-tetrakis(carbazol-9-yl)-1,3-dicyanobenzene.",
+                        "SMILES": "N#CC1=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=CC=CC=C3C3=C2C=CC=C3)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(C#N)=C1N1C2=CC=CC=C2C2=C1C=CC=C2"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C1",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ees were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "Idt": "C1",
+                        "content": "",
+                        "amount": "10 mmol%;0.01 mmol",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    },
+                    {
+                        "amount": "0.5 mol%;5.0x10⁻⁴ mmol",
+                        "content": "Ir(ppy)₃",
+                        "other_info": "ppy = 2-(2-pyridyl)phenyl"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ees were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "irˡˡˡ complex",
+                        "amount": "0.5 mol%;5.0x10⁻⁴ mmol"
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C1",
+                        "other_info": "Ar = 1-pyrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC=C4C=CC5=C6C(=CC=C5)C=CC3=C46)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC=C5C=CC6=C7C(=CC=C6)C=CC4=C57)C(=C32)O1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "75%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ees were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C2",
+                        "other_info": "Ar = 3.5-(Ph)₂C₆H₃",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC(C8=CC=CC=C8)=CC(C8=CC=CC=C8)=C3)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC(C8=CC=CC=C8)=CC(C8=CC=CC=C8)=C4)C(=C32)O1"
+                    },
+                    {
+                        "Idt": "",
+                        "amount": "0.5 mol%;5.0 x 10⁻⁴ mmol",
+                        "content": "DPZ",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "31%",
+                "enantiomeric_excess": "58%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Ees were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "10 mol%;0.01 mmol",
+                        "Idt": "C3",
+                        "other_info": "Ar = 9-phenanthrenyl",
+                        "SMILES": "FC(F)(F)S(=O)(=O)NP1(=O)OC2=C(C3=CC4=C(C=CC=C4)C4=C3C=CC=C4)C=CC3=C2C2(CC3)CCC3=CC=C(C4=CC5=C(C=CC=C5)C5=C4C=CC=C5)C(=C32)O1"
+                    },
+                    {
+                        "amount": "0.5 mol%;5.0 x 10⁻⁴ mmol",
+                        "content": "DPZ",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)C=C1C=CC=CC1=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.12 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C1=CC=CC=C1)C1=NC2=C(C=CC=C2)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "12%",
+                "enantiomeric_excess": "N.A.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "N.A. = not applicable.\nEes were determined by HPLC analysis.",
+                "SMILES": "C1=CC=C(C2(C3=NC4=C(C=CC=C4)C=C3)CC3C4=C(C=CC=C4)C2C2=C3C=CC=C2)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "0.5 mol%;5.0×10⁻⁴ mmol",
+                        "Idt": "",
+                        "SMILES": "N#CC1=C(C#N)N=C(C2=CC=C(OC)S2)C(C2=CC=C(OC)S2)=N1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "5.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "-35 °C",
+                "light_condition": "3 x 3 W blue LEDs",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "24_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

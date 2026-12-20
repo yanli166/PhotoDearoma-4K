@@ -1,0 +1,1414 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "CC(C)CC1=NC2=C(C=C(Cl)C=C2)C=C1C(C)C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "33",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "CC(C)CC1=C(C(C)C)C=C2C(=N1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "COC1=CC=CC(OC(=O)C2=CC=NC3=C2C=C(Cl)C=C3)=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "34",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "COC1=CC=CC(OC(=O)C2=CC=NC3=C2C2([H])CC(Cl)(Cl)C24C([H])(Cl)C34[H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "CC(=O)OC1=CC=NC2=C1C=C(Cl)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "35",
+                "content": "",
+                "yield_ratio": "47%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Ac, acetyl",
+                "SMILES": "CC(=O)OC1=C2C(=NC=C1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "OC1=CC=NC2=C1C=C(Cl)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "36",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "[H]C12CC(Cl)(Cl)C13C([H])(Cl)C3([H])C1=NC=CC(O)=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nn = 1",
+                "SMILES": "C4=CC=CC=C4C1=C2CCCCC2=NC2=C1C=C(Cl)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "37",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "C6=CC=CC=C6C1=C2C(=NC3=C1CCCC3)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nn = 2",
+                "SMILES": "C4=CC=CC=C4C1=C2C=C(Cl)C=CC2=NC2CCCCC12"
+            },
+            {
+                "amount": "0.4 mmol or 1.0 mmol",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "38",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "C6=CC=CC=C6C1=C2C(=NC3=C1CCCCC3)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nn = 3",
+                "SMILES": "C4=CC=CC=C4C1=C2C=C(Cl)C=CC2=NC2CCCCC12"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "39",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "C6=CC=CC=C6C1=C2C(=NC3=C1CCCCCC3)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines;\nOrange and green circles denote specific substituted carbon atoms to help visualizing the skeletal modification events.",
+                "SMILES": "CC1=CC(Cl)=CC2=C1N=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "40",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Orange and green circles denote specific substituted carbon atoms to help visualizing the skeletal modification events.",
+                "SMILES": "[H]C12CC(Cl)(Cl)C13C([H])(Cl)C3(C)C1=NC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "speed": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines;\nOrange and green circles denote specific substituted carbon atoms to help visualizing the skeletal modification events.",
+                "SMILES": "FC1=CC2=C(C=CC=N2)C=C1Cl"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)CO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "41",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "91:9",
+                "other_info": "Orange and green circles denote specific substituted carbon atoms to help visualizing the skeletal modification events.",
+                "SMILES": "[H]C12CC(Cl)(CO)C13C(F)(Cl)C3([H])C1=NC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines;\nOrange and green circles denote specific substituted carbon atoms to help visualizing the skeletal modification events.",
+                "SMILES": "FC1=CC2=C(C=CC=N2)C(F)=C1Cl"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)CO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "42",
+                "content": "",
+                "yield_ratio": "57%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "95:5",
+                "other_info": "Orange and green circles denote specific substituted carbon atoms to help visualizing the skeletal modification events.",
+                "SMILES": "[H]C12C3=NC=CC=C3C3(F)CC(Cl)(CO)C31C2(F)Cl"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "CC1=NC2=C(C=C1)C=C(Cl)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "26",
+                "content": "",
+                "yield_ratio": "74%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "[H]C12CC(Cl)(Cl)C13C([H])(Cl)C3([H])C1=NC(C)=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nOrange andgreen circles denote specific substituted carbon atoms to help visualizing the skeletalmodification events.",
+                "SMILES": "ClC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "43",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "[H]C12CC(Cl)(Cl)C13C([H])(Cl)C3([H])C1=CC=CN=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "31",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "CCC1=NC2=C(C=C(Cl)C=C2)C=C1C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "27",
+                "content": "",
+                "yield_ratio": "77%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "CCC1=C(C)C=C2C(=N1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "CCC1=NC2=C(C=C(Cl)C=C2)C(C)=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "28",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "CCC1=CC(C)=C2C(=N1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "speed": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "CCCC1=NC2=C(C=C(Cl)C=C2)C=C1CC"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "29",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "CCCC1=C(CC)C=C2C(=N1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "ClC1=CC2=C(C=C1)N=C(Cl)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "30",
+                "content": "",
+                "yield_ratio": "77%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "[H]C12CC(Cl)(Cl)C13C([H])(Cl)C3([H])C1=NC(Cl)=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "C(CCCC)C1=NC2=C(C=C(Cl)C=C2)C=C1CCCC"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "31",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "C(CCCC)C1=C(CCCC)C=C2C(=N1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "C3=CC=CC=C3CCC1=NC2=C(C=C(Cl)C=C2)C=C1CC3=CC=CC=C3"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.4 mmol or 1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=C(Cl)Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "32",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "SMILES": "C5=CC=CC=C5CCC1=C(CC5=CC=CC=C5)C=C2C(=N1)C1([H])C([H])(Cl)C13C(Cl)(Cl)CC23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "4 M;2 equiv.;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

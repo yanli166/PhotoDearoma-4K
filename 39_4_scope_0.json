@@ -1,0 +1,1082 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC(Cl)=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2i",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "91:9",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=C(Cl)C=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-T233Y",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC(Br)=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2j",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "89:11",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=C(Br)C=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-T233Y",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC(OC)=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2k",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "88:12",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=C(OC)C=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-T233Y",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC(C#N)=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2l",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "95:5",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=C(C#N)C=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-T233Y",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": null,
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=C(F)C=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2m",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": "96:4",
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC(F)=CC=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "other_info": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": null,
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=C(Cl)C=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2n",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "94:6",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC(Cl)=CC=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-S234A",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=C(Br)C=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2o",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "90:10",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC(Br)=CC=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-S234A",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "98:2",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve. \ne.r values are determined by chiral HPLC\n",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=CC=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO   ",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500μL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture",
+                "SMILES": "COC(=O)C1=CC2=C(C=CC=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2b",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "97:3",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve. \ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=CC=C4C1([H])C32C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% ",
+                        "other_info": "infal volume 500μL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2C)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2c",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "95:5",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve. \ne.r values are determined by chiral HPLC.\n",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=CC(C)=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-N110V ",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2F)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2d",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "97:3",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=CC(F)=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-N110V",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2Cl)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2e",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "94:6",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.\n",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=CC(Cl)=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-N110V ",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC=C2Br)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2f",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "91:9",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=CC(Br)=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6-N110V",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC(C)=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2g",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "91:9",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=C(C)C=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.2 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "E/Z mixture\n",
+                "SMILES": "CCOC(=O)C1=CC2=C(C=CC(F)=C2)N1C(=O)CCC=NOC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2h",
+                "content": "",
+                "yield_ratio": ">99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "96:4",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The absolute stereochemistry of products 2b-2o was assigned by analogy to 2a, the configuration of which was verified by X-ray crystallography.\nThe yields were determined by HPLC according to the calibration curve.\ne.r values are determined by chiral HPLC.\n",
+                "SMILES": "CON1C2([H])CCC(=O)N3C4=CC=C(F)C=C4C1([H])C32C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "MOPS     ",
+                        "amount": "20 mM"
+                    },
+                    {
+                        "content": "NaCl    ",
+                        "amount": "150 mM   "
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "M6",
+                        "amount": "2.5 mol%",
+                        "other_info": "purified photoenzyme"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "5% v/v",
+                        "other_info": "final volume 500 μL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "1 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "blue LED (λ = 405 nm)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "6.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "39_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

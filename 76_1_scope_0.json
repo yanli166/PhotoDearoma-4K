@@ -1,0 +1,1373 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "CC1=COC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ga",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1(NC(=O)OC(C)(C)CNC(=O)OC(C)(C)C)COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "C3=CC=CC=C3C1=COC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ha",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1(C3=CC=CC=C3)COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "[H]C1=CSC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ia",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "[H]C1=CSC2=C1C(F)=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ja",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C(F)=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "CC1=CC2=C(C=C1)SC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ka",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C=C(C)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "CC(C)(C)C1=CC2=C(C=C1)SC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3la",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C=C(C(C)(C)C)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "COC1=CC2=C(C=C1)SC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ma",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C=C(OC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "CC1=CC2=C(C=C1)C([H])=CS2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3na",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C=CC(C)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "C3=CC(OC)=CC=C3C1=CC=CC2=C1SC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3oa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "PMP = p-methoxyphenyl",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1CSC2=C1C=CC=C2C3=CC=C(OC)C=C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1p",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = S",
+                "SMILES": "CC1=CSC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3pa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "77%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1(C)CSC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "[H]C1=COC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": "3aa,80%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "[H]C1=COC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "71%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "1",
+            "ref_info": "3aa,71%"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "[H]C1=COC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC(=O)NNC(=O)OC(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ab",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC(=O)NNC(=O)OC(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "[H]C1=COC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)NNC(=O)OCC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ac",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)NN(C(=O)OCC)C1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "[H]C1=COC2=C1C=C(F)C=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ba",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=C(F)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n",
+                        "amount": "10 mol%"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "C3=CC=CC=C3CC1=CC2=C(C=C1)OC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ca",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "91%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=C(CC3=CC=CC=C3)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "COC1=CC2=C(C=C1)OC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3da",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=C(OC)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "C3=CC=CC=C3OC1=CC2=C(C=C1)OC=C2[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3ea",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "76%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=C(OC3=CC=CC=C3)C=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "X = O",
+                "SMILES": "COC1=CC2=C(C=C1)C([H])=CO2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3fa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC(OC)=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu",
+                        "amount": "1.5 equiv."
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [
+                    {
+                        "amount": "10 mol%\n",
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL\n"
+                    }
+                ],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

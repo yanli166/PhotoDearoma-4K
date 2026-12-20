@@ -1,0 +1,936 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "18%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy. ",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dfCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol %",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "Idt": "Ⅰ",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Michler's Ketone",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅲ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1 kcal mol⁻¹",
+                        "SMILES": "CN(C)C1=CC=C(C(=O)C2=CC=C(N(C)C)C=C2)C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "ΔG(T₁−S₀) = 50.0 kcal mol⁻¹",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅳ",
+                        "other_info": "ΔG(T₁−S₀) = 50.0 kcal mol⁻¹",
+                        "SMILES": "CC1=C(C)C=C2C(=C1)N=C1C(=NC(=O)NC1=O)N2C[C@H](O)[C@H](O)[C@H](O)CO"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅰ",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "in the dark",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy. ",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol %",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "20%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹\n",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "14%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeOH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "EtOH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "96%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅰ",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "1 mol %",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": "Photocatalysts:1 mol %"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "0.5 mol %",
+                        "Idt": "Ⅰ",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "1",
+            "ref_info": "Photocatalysts:0.5 mol %"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(dFCF₃ppy)₂(dtbppy)PF₆",
+                        "amount": "0.25 mol %",
+                        "Idt": "Ⅰ",
+                        "other_info": "ΔG(T₁−S₀) = 60.1~61.8 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(F)(F)FC1=CN2->[Ir+]34(<-N5=CC(C(F)(F)F)=CC=C5C5=C(F)C=C(F)C=C53)(<-N3=CC=C(C(C)(C)C)C=C3C3=CC(C(C)(C)C)=CC=N->43)C3=CC(F)=CC(F)=C3C=2C=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "2",
+            "ref_info": "Photocatalysts-0.25 mol %"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCCC(=O)N1C=CC2=CC=CC=C21"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "The yield was determined by ¹H NMR spectroscopy.",
+                "SMILES": "[H]C12CCC(=O)N3C4=CC=CC=C4C([H])(C1)C32[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir(ppy)₂(dtbppy)PF₆",
+                        "amount": "2 mol%",
+                        "Idt": "Ⅱ",
+                        "other_info": "ΔG(T₁−S₀) = 49.2 kcal mol⁻¹",
+                        "SMILES": "F[P-](F)(F)(F)(F)F.C(C)(C)CC1=CC=N2->[Ir+]34(<-N5=C(C=CC=C5)C5=CC=CC=C53)(<-N3=CC=CC=C3C3=CC=CC=C34)<-N3=CC=C(C(C)(C)C)C=C3C2=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "0.1M;1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "<30 °C",
+                "light_condition": "30 W blue LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "45_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

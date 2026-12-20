@@ -1,0 +1,266 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1ae",
+                "content": "",
+                "amount": "0.40 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(COC(=O)C1=CC=CC2=C1N=CC=C2)COC(=O)C1=C2N=CC=CC2=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "P3",
+                "content": "",
+                "yield_ratio": "88%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Mₙ = 22413 g mol⁻¹;Mw/Mₙ = 1.55;Determined by GPC in THF using a linear polystyrene as calibration standard.",
+                "SMILES": "[*]C(=O)OCC(C)(C)COC(=O)C1=CC=CC2=C1NC1CC2C2=C1C=NC1=C2C=CC=C1[*]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "5CzBN",
+                        "amount": "1 mol%",
+                        "SMILES": "N#CC1=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24-36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_5_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ac",
+                "content": "",
+                "amount": "0.40 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O=C(OCCOCCOC(=O)C1=CC=CC2=CC=CN=C12)C1=CC=CC2=C1C=NC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "P1",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Mₙ = 24836 g mol⁻¹;Mw/Mₙ = 1.17;Determined by GPC in THF using a linear polystyrene as calibration standard.",
+                "SMILES": "[*]COCCOC(=O)C1=CC=CC2=C1NC1CC2C2=C1C=NC1=C2C=CC=C1C(=O)OCCOC[*]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "5CzBN",
+                        "amount": "1 mol%",
+                        "SMILES": "N#CC1=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24-36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_5_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ad",
+                "content": "",
+                "amount": "0.40 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C(OC(=O)C1=CC=CC2=CC=CN=C12)C(OC(=O)C1=C2N=CC=CC2=CC=C1)C(=O)OCC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "P2",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Mₙ = 48908 g mol⁻¹;Mw/Mₙ = 1.14;Determined by GPC in THF using a linear polystyrene as calibration standard.",
+                "SMILES": "[*]C(=O)OC(C(=O)OCC)C(OC(=O)C1=CC=CC2=C1NC1CC2C2=C1C=NC1=C2C=CC=C1[*])C(=O)OCC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "5CzBN",
+                        "amount": "1 mol%",
+                        "SMILES": "N#CC1=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)C(N2C3=C(C=CC=C3)C3=C2C=CC=C3)=C1N1C2=C(C=CC=C2)C2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24-36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_5_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1af",
+                "content": "",
+                "amount": "0.40 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CN=C2C(OCC3=CC=C(COC4=CC=CC5=C4N=CC=C5)C=C3)=CC=CC2=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "P4",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Mₙ = 9568 g mol⁻¹;Mw/Mₙ = 1.27;Determined by GPC in THF using a linear polystyrene as calibration standard.",
+                "SMILES": "[*]OCC1=CC=C(COC2=CC=CC3=C2NC2CC3C3=C2C=NC2=C3C=CC=C2[*])C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1.5 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "TXT",
+                        "amount": "5 mol%",
+                        "SMILES": "O=C1C2=C(C=CC=C2)SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMAc",
+                        "ratio": "",
+                        "amount": "2.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24-36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "48_5_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

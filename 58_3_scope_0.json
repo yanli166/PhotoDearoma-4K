@@ -1,0 +1,2083 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "9",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC=CC=C4O[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)S1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC=CC=C4S[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC(Br)=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11a",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=CC(Br)=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C(Br)=CC=C2)N1[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11b",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC=CC(Br)=C4N([H])[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=C(Br)C=C2)N1[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11c",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC=C(Br)C=C4N([H])[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC(C(F)(F)F)=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "12",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "FC(F)(F)C1=CC2=C(C=C1)N(CC5=CC=CC=C5)[C@]13C(=O)N(CC5=CC=CC=C5)C[C@H]1C[C@]23[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C(F)=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "13",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C(F)=CC=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC(Cl)=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=CC(Cl)=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC(F)=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=CC(F)=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=C(F)C=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=C(F)C=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=C(C#N)C=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=C(C#N)C=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C4=CC=CC=C4CN(CC=C)C(=O)C1=CC2=C(C=C(B3OC(C)(C)C(C)(C)O3)C=C2)N1CC4=CC=CC=C4"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C6=CC=CC=C6CN1C[C@H]2C[C@]3([H])C4=C(C=C(B5OC(C)(C)C(C)(C)O5)C=C4)N(CC6=CC=CC=C6)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=C(C)C=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=C(C)C=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=C(NC(=O)C)C=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "20",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=C(NC(=O)C)C=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=C([N+](=O)[O-])C=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "21",
+                "content": "",
+                "yield_ratio": "29%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=C([N+](=O)[O-])C=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C4=CC=CC=C4CN(CC=C)C(=O)C1=CC2=C(C=C(C3=CC=CN=C3)C=C2)N1CC4=CC=CC=C4"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "22",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C6=CC=CC=C6CN1C[C@H]2C[C@]3([H])C4=C(C=C(C5=CN=CC=C5)C=C4)N(CC6=CC=CC=C6)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C4=CC=CC=C4CN(CC=C)C(=O)C1=CC2=C(C=C(C3=COC=C3)C=C2)N1CC4=CC=CC=C4"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "23",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C6=CC=CC=C6CN1C[C@H]2C[C@]3([H])C4=C(C=C(C5=COC=C5)C=C4)N(CC6=CC=CC=C6)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C4=CC=CC=C4CN(CC=C)C(=O)C1=CC2=C(C=C(C3=CSC=C3)C=C2)N1CC4=CC=CC=C4"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "24",
+                "content": "",
+                "yield_ratio": "79%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C6=CC=CC=C6CN1C[C@H]2C[C@]3([H])C4=C(C=C(C5=CSC=C5)C=C4)N(CC6=CC=CC=C6)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C4=CC=CC=C4CN(CC=C)C(=O)C1=CC2=C(C=C(C3=CC(C(=O)OC)=CC=C3)C=C2)N1CC4=CC=CC=C4"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "25",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C6=CC=CC=C6CN1C[C@H]2C[C@]3([H])C4=CC=C(C5=CC=CC(C(=O)OCC)=C5)C=C4N(CC6=CC=CC=C6)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C4=CC=CC=C4CN(CC=C)C(=O)C1=CC2=C(C=C(C3=CC(NC(=O)OC(C)(C)C)=CC=C3)C=C2)N1CC4=CC=CC=C4"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "26",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C6=CC=CC=C6CN1C[C@H]2C[C@]3([H])C4=CC=C(C5=CC=CC(NC(=O)OC(C)(C)C)=C5)C=C4N(CC6=CC=CC=C6)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)N1[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7a",
+                "content": "",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=CC=C4)N([H])[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(C/C=C/C)C(=O)C1=CC2=C(C=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "27",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "75:25",
+                "other_info": "Tetracyclic scaffolds\nThe all cis-diastereom was obtained as the major diastereom.",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2[C@@H](C)[C@]3([H])C4=C(C=CC=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "30",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C(C)C)C(=O)C1=CC2=C(C=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "28",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C(C)(C)[C@]3([H])C4=C(C=CC=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "31",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=C(C)C2=C(C=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "29",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3(C)C4=C(C=CC=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "32",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "30",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CCC=C)C(=O)C1=CC2=C(C=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "31",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1CC[C@H]2C[C@]3([H])C4=C(C=CC=C4)N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "34",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "32",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)CC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "33",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=CC=C4)CC[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "36",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "32",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)OC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "34",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=C(C=CC=C4)OC[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "37",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7b",
+                "content": "",
+                "yield_ratio": "<10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C2=CC=CC=C2[C@@]2([H])C[C@@H]3CN([H])C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)N1CC3=CC=CC=C3"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7c",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC=CC=C4N(CC5=CC=CC=C5)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC(Br)=C2)N1C(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7d",
+                "content": "",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC(Br)=CC=C4N(C(=O)OC(C)(C)C)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "CC(C)(C)OC(=O)N(CC=C)C(=O)C1=CC2=C(C=CC(Br)=C2)N1C(=O)OC(C)(C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7e",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "CC(C)(C)OC(=O)N1C[C@H]2C[C@]3([H])C4=CC(Br)=CC=C4N(C(=O)OC(C)(C)C)[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN1C(C(=O)N(C)CC=C)=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "7f",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C2=CC=CC=C2[C@@]2([H])C[C@@H]3CN(C)C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.5 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "2-Carboxamide",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(C=CC=C2)C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">99:1",
+                "other_info": "Tetracyclic scaffolds",
+                "SMILES": "C5=CC=CC=C5CN1C[C@H]2C[C@]3([H])C4=CC=CC=C4C[C@]23C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFppy)₃]",
+                        "amount": "2 mol%",
+                        "other_info": "Eₜ = 60.1 Kcal/mol",
+                        "SMILES": "FC1=CC(F)=C2C3=N(->[Ir]45(C2=C1)(C1=CC(F)=CC(F)=C1C1=N->4C=CC=C1)C1=CC(F)=CC(F)=C1C1=N->5C=CC=C1)C=CC=C3"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "450 nm Blue-LEDs (34-50 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "58_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

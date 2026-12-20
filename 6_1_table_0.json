@@ -1,0 +1,876 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "other_info": "",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "26%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "73:27",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3a",
+                        "content": "",
+                        "amount": "40 mol%",
+                        "SMILES": "N[C@@H](C1=CC=CC=C1)[C@@H](N)C1=CC=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "82:18",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "3d",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Et₂O",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "50:50",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3g",
+                        "content": "",
+                        "amount": "20 mol %",
+                        "SMILES": "N[C@H]1CCCC[C@@H]1N"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Et₂O",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3h",
+                        "content": "",
+                        "amount": "20 mol %",
+                        "SMILES": "NCC1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Et₂O",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "17%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "63:37",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3b",
+                        "content": "",
+                        "amount": "40 mol %",
+                        "SMILES": "[Br]N[C@@H](C1=CC=CC=C1)[C@@H](N)C1=CC=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "6% ",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "51:49",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "40 mol %",
+                        "Idt": "3c\n",
+                        "SMILES": "C3=CC=CC=C3CN(CC3=CC=CC=C3)[C@@H](C1=CC=CC=C1)[C@@H](N)C1=CC=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "bule LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "50%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "80:20",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er: Determined by SFC analysis on a chiral stationary phase.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3d",
+                        "content": "",
+                        "amount": "40 mol%",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "18%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "72:28",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3e",
+                        "content": "",
+                        "amount": "40 mol%",
+                        "SMILES": "N[C@@H](C1=CC=C2C=CC3=CC=CC4=C3C2=C1C=C4)[C@@H](N)C1=CC=C2C=CC3=CC=CC4=C3C2=C1C=C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "conversion: Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "45%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "71:29",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "er:Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3f",
+                        "content": "",
+                        "amount": "40 mol%",
+                        "SMILES": "COC1=CC([C@H](N)[C@@H](N)C2=CC(OC)=CC(OC)=C2)=CC(OC)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": "99%",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": "90:10",
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "er: Determined by chiral SFC analysis of the isolated product.",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3d",
+                        "content": "",
+                        "amount": "20 mol %",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Et₂O",
+                        "ratio": null,
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "3d",
+                        "content": "",
+                        "amount": "20 mol %",
+                        "SMILES": "N[C@@H](C1=CC=CC2=C1C=CC=C2)[C@@H](N)C1=CC=CC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Et₂O",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "in the dark",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Determined by ¹H NMR of the crude mixture after 17 h.",
+                "SMILES": "C1=CC=CC=C1/C=C/C(C)=O"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "3 equiv",
+                "SMILES": "C=C(C)C(=C)C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C2=CC=CC=C2[C@H]1[C@H](C(C)=O)C[C@]1(C)C(=C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "1 equiv"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "Et₂O",
+                        "ratio": "",
+                        "amount": "0.5 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "17 h",
+                "reaction_temperature": "",
+                "light_condition": "blue LED (456 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "6_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

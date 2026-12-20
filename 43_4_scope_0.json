@@ -1,0 +1,1744 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCN"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "21",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "62%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6: 1",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CN)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(=O)OCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "22",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](COC(=O)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)CC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "23",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](C[Si](C)(C)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCC(C)(C)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "24",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CC(C)(C)O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "25",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": " 6: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CO)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1CC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "26",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "70%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CC4=CC=CC=C4)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": " Trimethyl(vinyloxy)silane",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CO"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "27",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1[Si](C)(C)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "28",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "14: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H]([Si](C4=CC=CC=C4)(C)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[dFppy]₃\n",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "Purple LED (400 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(OCC)=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "29",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "86%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C(OCC)(OCC)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CS(=O)(=O)F"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "30",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "78%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](S(=O)(=O)F)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "31",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CCC(OCC)=O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COP(OC)(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "32",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "10: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](P(OC)(OC)=O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "0.1 M",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1S(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "33",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](S(C4=CC=CC=C4)=O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "vinyl bromide",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CBr"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "34",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](Br)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "35",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "89%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](C4=CC=CC=C4)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "S(CCCC)(CCCC)(CCCC)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "36",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "61%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "12: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](S(CCCC)(CCCC)(CCCC))C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LEDs (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "Cl/C=C\\Cl"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "37",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "67%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.5: 1",
+                "other_info": "This compound was structurally elucidated by 2D NMR spectroscopy.\nthe minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@@H](Cl)[C@@H](Cl)[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C(=C)F"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "38",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "﹥20:1",
+                "other_info": "This compound was structurally elucidated by 2D NMR spectroscopy.\nthe minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@](F)(C(OC)=O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12a",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1",
+                "other_info": "R=H\nthe minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@]2([H])[C@@]1(C(=O)OC)[C@H]1CCC[C@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "a: R = H"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12b",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1",
+                "other_info": "R= Me\nthe minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@]2([H])[C@@]1(C(=O)OC)[C@H]1CCC[C@]12C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "b: R= Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C[Si](C)(C)OC1=CCCC1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "88%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "14: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@]2([H])[C@@]1(C(=O)OC)[C@H]1CCC[C@]12O[Si](C)(C)C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](C(OCC)=O)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](C#N)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆\n",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CC1CO1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "87%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "7:1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](C3CO3)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCB1OC(C)(C)C(C)(C)O1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "8: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CB3OC(C)(C)C(C)(C)O3)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[lr(dF(Me)ppy)₂dtbbpy]PF₆",
+                        "amount": "2 mol %;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 - 24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "blue LED (450 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7j",
+                "content": "",
+                "amount": "1 equiv;0.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)N1C(C(=O)OC)=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "12",
+                "content": "",
+                "amount": "3 equiv;1.5 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(C)OC(=O)NCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "20",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "79%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "8: 1",
+                "other_info": "the minor diastereoisomer was easily separated by silica gel column chromatography",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])[C@H](CNC(=O)OC(C)(C)C)C[C@@]12C(=O)OC"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir[dFppy]₃",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18-24 h",
+                "reaction_temperature": "28 °C",
+                "light_condition": "Purple LED (400 nm)",
+                "atmosphere": "N₂\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "43_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

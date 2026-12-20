@@ -1,0 +1,986 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=C(Cl)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2i",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "96:4",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC(Cl)=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "CMP4.0_A11N_A92l",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "Idt": "",
+                        "amount": "5%",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100 ",
+                        "amount": "1%"
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2j",
+                "content": "",
+                "yield_ratio": "96%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "90:10",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as mean of triplicate reaction.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C[C@@H]3CN(C)C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "amount": "5%"
+                    },
+                    {
+                        "content": "NaCl ",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C=CCN(CC1=CC=C(Cl)C=C1)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2k",
+                "content": "",
+                "yield_ratio": "91%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "94:6",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C[C@@H]3CN(CC4=CC=C(Cl)C=C4)C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate ",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "DMSO ",
+                        "Idt": "",
+                        "amount": "5%",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "NaCl ",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC=C(CN(CC=C)C(=O)C2=CC3=C(NC(=O)OC(C)(C)C2)C=CC=C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2l",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "93:7",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C[C@@H]3CN(CC4=CC=C(OC)C=C4)C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "amount": " 5%"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "Idt": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0₋lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS ",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "96:4",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "other_info": "",
+                        "amount": "20 mM"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "Idt": "",
+                        "amount": " 5%",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "NaCl ",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": "2a,95% yield\n96:4 e.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "95:5",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": " Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as mean of triplicate reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "other_info": "",
+                        "amount": "20 mM"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "Idt": "",
+                        "amount": "5%",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "2",
+            "rxn_id": "1",
+            "ref_info": "2a,9.5 mg, 95% yield, 95:5 e.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC(F)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2b",
+                "content": "",
+                "yield_ratio": "96%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "96:4",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=C(F)C=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "amount": "5%"
+                    },
+                    {
+                        "content": "NaCl",
+                        "Idt": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC(C)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2c",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "91:9",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=C(C)C=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "amount": "5%"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "Idt": "",
+                        "amount": " 1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC(Br)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2d",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "95:5",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as mean of triplicate reaction.\nThe absolute configurations of the aminated atropisomers were assigned by analogy to compound 2d, whose structure was unambiguously determined by X-ray crystallography.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=C(Br)C=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO ",
+                        "amount": "5%"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100 ",
+                        "amount": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC(Cl)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2e",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "94:6",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=C(Cl)C=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "amount": " 5%"
+                    },
+                    {
+                        "content": "NaCl ",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM ",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC(OC)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2f",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "92:8",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=C(OC)C=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM\n",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "",
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "Idt": "",
+                        "amount": " 5%",
+                        "other_info": ""
+                    },
+                    {
+                        "content": "NaCl ",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": "1%"
+                    }
+                ]
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=CC=C2OC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2g",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "94:6",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as mean of triplicate reaction.",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C(OC)=CC=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO ",
+                        "amount": "5%"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100 ",
+                        "amount": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0 lysate",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "stirred",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.5 mM",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3CN(CC=C)C(=O)C1=CC2=C(NC(=O)OC(C)(C)C1)C=C(Br)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2h",
+                "content": "",
+                "yield_ratio": "95%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "95:5",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and e.r. values of products 2 were measured using normal phase HPLC on a chiral stationary phase as the mean of triplicate runs of reaction. ",
+                "SMILES": "CC(C)(C)OC(=O)N1C2=C(C=CC(Br)=C2)[C@@]2([H])C[C@@H]3CNCC5=CC=CC=C5C(=O)[C@]312"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "DMSO",
+                        "amount": "5%"
+                    },
+                    {
+                        "content": "NaCl",
+                        "amount": "150 mM"
+                    },
+                    {
+                        "content": "Triton X-100",
+                        "amount": " 1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "CMP4.0_A11N_A92l",
+                        "amount": "2.5 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MOPS",
+                        "ratio": "",
+                        "amount": "20 mM",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "4 °C",
+                "light_condition": "405 nm UV light (9.9 mW/cm²)\n",
+                "atmosphere": "aerobic conditions",
+                "PH": "7.0",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "25_5_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

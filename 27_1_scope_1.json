@@ -1,0 +1,1114 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1n",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2n",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "COC1=CC(=O)N(C2=CC=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3n",
+                "content": "",
+                "yield_ratio": "68%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "SMILES": "CO[C@]12C(=O)N(C3=CC=CC=C3)C(=O)[C@@]1([H])[C@]1([H])OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1o",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "[H]C1=C(Br)C(=O)N(C2=CC=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3o",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1(Br)C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC(=O)N(C2=CC=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.04",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a'",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2a'",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]C1=CC(=O)N(C2=CC=CC=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H][C@]12OC3=C(C=CC=C3)[C@@]1([H])[C@@]1([H])C(=O)N(C3=CC=CC=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone\n",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2b",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "[H]C1=CC(=O)N(C2=CC=C(F)C=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3:1",
+                "other_info": "R= F",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=C(F)C=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": "R= F,3b, 73% 3:1 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2c",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "[H]C1=CC(=O)N(C2=CC=C(Br)C=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.2:1",
+                "other_info": "R = Br",
+                "SMILES": "[H][C@@]12OC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(C3=CC=C(Br)C=C3)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "1",
+            "ref_info": "R=Br, 3c,71% 1.2:1 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2d",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "FC(F)(F)OC1=CC=C(N2C(=O)C=C([H])C2=O)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "yield_ratio": "48%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.6:1",
+                "other_info": "R = OCF₃",
+                "SMILES": "FC(F)(F)OC1=CC=C(N2C(=O)[C@@]3([H])[C@]4([H])OC5=C(C=CC=C5)[C@]4([H])[C@@]3([H])C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "2",
+            "ref_info": "R = OCF₃, 3d,48%, 2.6:1 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2e",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "CC1=CC=C(N2C(=O)C=C([H])C2=O)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "yield_ratio": "58%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.3",
+                "other_info": "R = Me",
+                "SMILES": "CC1=CC=C(N2C(=O)[C@@]3([H])[C@]4([H])OC5=C(C=CC=C5)[C@]4([H])[C@@]3([H])C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "3",
+            "ref_info": "R = Me, 3e, 58% 1:1.3 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2OC=CC2=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "COC(=O)C1=CC=C(N2C(=O)C=C([H])C2=O)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "33%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2.5",
+                "other_info": "R = CO₂Me",
+                "SMILES": "COC(=O)C1=CC=C(N2C(=O)[C@@]3([H])[C@]4([H])OC5=C(C=CC=C5)[C@]4([H])[C@@]3([H])C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "4",
+            "ref_info": "R = CO₂Me, 3f, 33% 1:2.5 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "[H]C1=CC(=O)N(C2=CC=C([H])C=C2)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3g",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1",
+                "other_info": "R = H",
+                "SMILES": "[H]C1=CC=C(N2C(=O)[C@@]3([H])[C@]4([H])SC5=C(C=CC=C5)[C@]4([H])[C@@]3([H])C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone\n",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": "R = H, 3g, 86% 1.1:1 d.r.\n"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides",
+                "SMILES": "FC(F)(F)C1=CC=C(N2C(=O)C=C([H])C2=O)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3h",
+                "content": "",
+                "yield_ratio": "56%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.5:1",
+                "other_info": "R = CF₃",
+                "SMILES": "FC(F)(F)C1=CC=C(N2C(=O)[C@@]3([H])[C@]4([H])SC5=C(C=CC=C5)[C@]4([H])[C@@]3([H])C2=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone\n",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "1",
+            "ref_info": "R = CF₃, 3h, 56% 2.5:1 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1i",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2i",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "CN1C(=O)C=C([H])C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3i",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.6:1",
+                "other_info": "R = Me",
+                "SMILES": "CN1C(=O)[C@@]2([H])[C@]3([H])SC4=C(C=CC=C4)[C@]3([H])[C@@]2([H])C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": "R = Me, 3i, 53% 1.6:1 d.r.\n"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1j",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2j",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "C2=CC=CC=C2CN1C(=O)C=C([H])C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3j",
+                "content": "",
+                "yield_ratio": "56%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1 ",
+                "other_info": "R = Bn",
+                "SMILES": "C5=CC=CC=C5CN1C(=O)[C@@]2([H])[C@]3([H])SC4=C(C=CC=C4)[C@]3([H])[C@@]2([H])C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "1",
+            "ref_info": "R = Bn, 3j, 56% 6:1 d.r.\n"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1k",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "C2CCCCC2N1C(=O)C=C([H])C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3k",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6:1",
+                "other_info": "R = Cy",
+                "SMILES": "C5CCCCC5N1C(=O)[C@@]2([H])[C@]3([H])SC4=C(C=CC=C4)[C@]3([H])[C@@]2([H])C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "2",
+            "ref_info": "R = Cy, 3k, 61% 6:1 d.r.\n"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1l",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2l",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "[H]C1=CC(=O)N([H])C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3l",
+                "content": "",
+                "yield_ratio": "56%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "20:1",
+                "other_info": "R = H",
+                "SMILES": "[H]N1C(=O)[C@@]2([H])[C@]3([H])SC4=C(C=CC=C4)[C@]3([H])[C@@]2([H])C1=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "3",
+            "ref_info": "R = H,3l, 56% 20:1 d.r."
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1m",
+                "content": "",
+                "amount": "0.4 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "aromatic heterocycles\n",
+                "SMILES": "C1=CC=C2SC=CC2=C1"
+            },
+            {
+                "Idt": "2m",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-substituted maleimides\n",
+                "SMILES": "[H]C1=CC(=O)N(CCCC=C)C1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3m",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2:1",
+                "SMILES": "[H][C@@]12SC3=C(C=CC=C3)[C@]1([H])[C@@]1([H])C(=O)N(CCCC=C)C(=O)[C@@]21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "thioxanthone",
+                        "amount": "30 mol%",
+                        "SMILES": "O=C1C2=CC=CC=C2SC2=C1C=CC=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CF₃CH₂OH\n",
+                        "ratio": "",
+                        "amount": "4 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "room temperature",
+                "light_condition": "390 nm LEDs\n",
+                "atmosphere": "Ar\n",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "27_1_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

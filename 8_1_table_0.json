@@ -1,0 +1,1405 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Benzofuran\nR = Me\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "CN1C=CN=C1C(=O)C1=CC2=C(C=CC=C2)O1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Me",
+                "SMILES": "C5=CC=CC=C5[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "3a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Me",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)C1=NC=CN1C"
+            },
+            {
+                "Idt": "3a''",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Me",
+                "SMILES": "CN1C=CN=C1C(=O)[C@@]12C[C@@H](C5=CC=CC=C5)[C@]1([H])C1=C(C=CC=C1)O2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "R = Ph,R’ = H\nBenzofuran\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "95%",
+                "regioisomeric_ratio": "5.0:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "3.4:1",
+                "other_info": "R = Ph,R’ = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Ph, R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Ph, R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "R = Ph,R ’= H\nBenzofuran\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "3.4:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4.0:1",
+                "other_info": "R = Ph,R ’= H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Ph,R ’= H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Ph,R ’= H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R=Ph,R’=H\nConversion determined by ᣳH NMR analysis of the crude reaction product.\nBenzofuran",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "5.1:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6.1:1",
+                "other_info": "R=Ph,R’=H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R=Ph,R’=H\ndiastereomer",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R=Ph,R’=H\nregioisomer",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "1.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph;R’ = H\nBenzofuran\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph;R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Ph;R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Ph;R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "R = Ph, R' = H\nBenzofuran\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph, R' = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Ph, R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’’",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Ph, R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Benzofuran\nR = Ph;R’ = H\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "other_info": "R = Ph;R’ = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f'",
+                "other_info": "diastereomer\nR = Ph;R’ = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f''",
+                "other_info": "regioisomer\nR = Ph;R’ = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-IrS",
+                        "other_info": "M = lr",
+                        "SMILES": "CC#N->[Ir+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Benzofuran\nR=Ph\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C4=CC=CC=C4N1C=CN=C1C(=O)C1=CC2=C(C=CC=C2)O1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ph\n",
+                "SMILES": "C5=CC=CC=C5[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)C1=NC=CN1C5=CC=CC=C5"
+            },
+            {
+                "Idt": "3b'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Ph",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)C1=NC=CN1C5=CC=CC=C5"
+            },
+            {
+                "Idt": "3b''",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Ph",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2(C(=O)C3=NC=CN3C5=CC=CC=C5)OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Benzofuran\nR = H;R′ = H\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "[H]C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "7.3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5.4:1",
+                "other_info": "R = H;R′ = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.\n",
+                "SMILES": "C5=CC=CC=C5[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C([H])C=C1[H]"
+            },
+            {
+                "Idt": "3c'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H;R′ = H\ndiastereomer",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C([H])C=C1[H]"
+            },
+            {
+                "Idt": "3c''",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = H;R′ = H\nregioisomer",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2(C(=O)N3N=C([H])C=C3[H])OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "other_info": "M = Rh",
+                        "Idt": "Δ-RhS",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "R = Me;R' = H\nBenzofuran\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "CC1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "4.3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "4.7:1",
+                "other_info": "R = Me;R' = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C)C=C1[H]"
+            },
+            {
+                "Idt": "3d'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Me;R' = H\ndiastereomer\n",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C)C=C1[H]"
+            },
+            {
+                "Idt": "3d''",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Me;R' = H\nregioisomer\n",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2(C(=O)N3N=C(C)C=C3[H])OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Benzofuran\nR = Me;R' = Me\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "CC1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C(C)=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": null,
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "",
+                "other_info": "R = Me;R' = Me",
+                "SMILES": "C5=CC=CC=C5[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C)C=C1C"
+            },
+            {
+                "Idt": "3e'",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "diastereomer\nR = Me;R' = Me",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C)C=C1C"
+            },
+            {
+                "Idt": "3e''",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "regioisomer\nR = Me;R' = Me",
+                "SMILES": "C5=CC=CC=C5[C@@H]1C[C@@]2(C(=O)N3N=C(C)C=C3C)OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Benzofuran\nR = Ph;R' = H\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "5.3:1  ",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "6.2:1",
+                "other_info": "R = Ph;R' = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.\n78% is total yield of the isolated product 4a with its regioisomer 4a\" (6.7:1 rr) after the conversion into the corresponding methyl esters.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = Ph;R' = H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f''",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = Ph;R' = H\n",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1g",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "Benzofuran\nR = 4-FPh;R' = H\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "[H]C1=CC(C2=CC=C(F)C=C2)=NN1C(=O)C1=CC2=C(C=CC=C2)O1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3g",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": "98%",
+                "regioisomeric_ratio": "5.0:1",
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "6.1:1",
+                "other_info": "R = 4-FPh;R' = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C6=CC=CC=C6[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C2=CC=C(F)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "3g'",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = 4-FPh;R' = H",
+                "SMILES": "C6=CC=CC=C6[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C2=CC=C(F)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "3g\"",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "regioisomer\nR = 4-FPh;R' = H",
+                "SMILES": "C6=CC=CC=C6[C@@H]1C[C@@]2(C(=O)N3N=C(C4=CC=C(F)C=C4)C=C3[H])OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1h",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = 4-MeOC₆H₅;R' = H\nBenzofuran\nConversion determined by ᣳH NMR analysis of the crude reaction product.",
+                "SMILES": "COC1=CC=C(C2=NN(C(=O)C3=CC4=C(C=CC=C4)O3)C([H])=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3h",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "82%",
+                "regioisomeric_ratio": "4.3:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5.9:1",
+                "other_info": "R = 4-MeOC₆H₅;R' = H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C6=CC=CC=C6[C@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "3h'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "diastereomer\nR = 4-MeOC₆H₅;R' = H",
+                "SMILES": "C6=CC=CC=C6[C@@H]1C[C@]2([H])C3=C(C=CC=C3)O[C@]12C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "3h\"",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "regioisomer\nR = 4-MeOC₆H₅;R' = H",
+                "SMILES": "C6=CC=CC=C6[C@@H]1C[C@@]2(C(=O)N3N=C(C4=CC=C(OC)C=C4)C=C3[H])OC3=C(C=CC=C3)[C@@]12[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W) ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.1 mmol",
+                "other_info": "R = Ph, R'= H\nConversion determined by ᣳH NMR analysis of the crude reaction product.\nBenzofuran",
+                "SMILES": "C4=CC=CC=C4C1=NN(C(=O)C2=CC3=C(C=CC=C3)O2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "styrene",
+                "amount": "0.3 mmol",
+                "other_info": "",
+                "SMILES": "C1=CC=CC=C1C=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": null,
+                "isolated_yield": null,
+                "enantiomeric_excess": "97%",
+                "regioisomeric_ratio": "4.7:1",
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "5.7:1",
+                "other_info": "R = Ph, R'= H\nThe d.r. values were determined by ᣳH NMR analysis of the crude reaction product.  \nThe rr values were determined by ᣳH NMR analysis of the crude reaction product. \nThe ee values were determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’",
+                "content": "",
+                "other_info": "diastereomer\nR = Ph, R'= H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@]23OC4=C(C=CC=C4)[C@@]2([H])C[C@H]3C5=CC=CC=C5)C([H])=C1"
+            },
+            {
+                "Idt": "3f’’",
+                "content": "",
+                "other_info": "regioisomer\nR = Ph, R'= H",
+                "SMILES": "C5=CC=CC=C5C1=NN(C(=O)[C@@]23C[C@@H](C5=CC=CC=C5)[C@]2([H])C2=C(C=CC=C2)O3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "Δ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC#N->[Rh+]12(<-N#CC)(<-N3=C(SC4=C3C=C(C(C)(C)C)C=C4)C3=C1C=CC=C3)<-N1=C(SC3=CC=C(C(C)(C)C)C=C31)C1=C2C=CC=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": null,
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "8_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

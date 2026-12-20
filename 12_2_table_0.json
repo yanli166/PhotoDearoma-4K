@@ -1,0 +1,1070 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = R² = Me\nN-Acylpyrazole",
+                "SMILES": "CC1=NN(C(=O)/C=C/C2=CC=CC=C2)C(C)=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "54%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = R² = Me\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "CC1=NN(C(=O)[C@@H]2CC(C3=CC=CC=C3)=N[C@H]2C3=CC=CC=C3)C(C)=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.2 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = PMP;R² = H;PMP:4-methoxyphenyl\nN-Acylpyrazole",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Only one diastereoisomer observed",
+                "other_info": "R¹ = PMP;R² = H;PMP 4-methoxyphenyl;\nOnly one diastereoisomer observed judged by NMR and enanttomeric excess determined by HPLC analysis on chiral stationary phase",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(OC)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=PMP; R²= H;PMP 4-methoxyphenyl\nN-Acylpyrazole",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Only one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(OC)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": " blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=PMP; R²= H;PMP 4-methoxyphenyl\nN-Acylpyrazole",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Only one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(OC)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = PMP;R² = H;PMP 4-methoxyphenyl\nN-Acylpyrazole",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "0%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Only one diastereoisomer observed",
+                "other_info": "R¹ = PMP;R² = H;PMP 4-methoxyphenyl.\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(OC)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-IrS",
+                        "other_info": "M = Ir",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Ir+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.10 mmol",
+                "other_info": "N-Acylpyrazole\nR¹=PMP; R²= H;PMP 4-methoxyphenyl.",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "7%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "n.a.",
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": "Only one diastereoisomer observed",
+                "other_info": "R¹=PMP; R²= H;PMP 4-methoxyphenyl.\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phase",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(OC)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": null,
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "atmosphere": "air"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1f",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=PMP; R²= H;PMP 4-methoxyphenyl. \nN-Acylpyrazole",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(OC)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3f",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "n.a.",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "n.a. not applicable\n",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(OC)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "other_info": "M = Rh",
+                        "Idt": "Λ-RhS",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "dark",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1b",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = R²= H\nN-Acylpyrazole",
+                "SMILES": "C2=CC=CC=C2/C=C/C(=O)N1N=C([H])C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "72%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "Only one diastereoisomer observed",
+                "other_info": "R¹ =R² =H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C3=CC=CC=C3C1=N[C@@H](C3=CC=CC=C3)[C@H](C(=O)N2N=C([H])C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.2 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = C₆H₅;R² = H\nN-Acylpyrazole",
+                "SMILES": "C2(=CC=CC=C2)C1=NN(C(=O)/C=C/C3=CC=CC=C3)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "87%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Only one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phase",
+                "SMILES": "C3(=CC=CC=C3)C1=NN(C(=O)[C@@H]2CC(C4=CC=CC=C4)=N[C@H]2C4=CC=CC=C4)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.2 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "N-Acylpyrazole",
+                "SMILES": "C2(=CC=CC=C2)C1=NN(C(=O)/C=C/C3=CC=CC=C3)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=C₆H₅; R²= H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess.determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "C3(=CC=CC=C3)C1=NN(C(=O)[C@@H]2CC(C4=CC=CC=C4)=N[C@H]2C4=CC=CC=C4)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8.0 mol%",
+                        "other_info": "M=Rh",
+                        "Idt": "Λ-RhS",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.2 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=C₆H₅; R²= H\nN-Acylpyrazole",
+                "SMILES": "C2(=CC=CC=C2)C1=NN(C(=O)/C=C/C3=CC=CC=C3)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=C₆H₅; R²= H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "C3(=CC=CC=C3)C1=NN(C(=O)[C@@H]2CC(C4=CC=CC=C4)=N[C@H]2C4=CC=CC=C4)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.2 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = C₆H₅;R² = H;N-Acylpyrazole",
+                "SMILES": "C2(=CC=CC=C2)C1=NN(C(=O)/C=C/C3=CC=CC=C3)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "95%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = C₆H₅;R² = H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phase.",
+                "SMILES": "C3(=CC=CC=C3)C1=NN(C(=O)[C@@H]2CC(C4=CC=CC=C4)=N[C@H]2C4=CC=CC=C4)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "8.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC2=C(C=C1)SC1=N2[Rh+]2(N#CC)(N#CC)(C3=CC=CC=C31)C1=CC=CC=C1C1=N2C2=C(C=CC(C(C)(C)C)=C2)S1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1c",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=C₆H₅; R²= H\nN-Acylpyrazole",
+                "SMILES": "C2(=CC=CC=C2)C1=NN(C(=O)/C=C/C3=CC=CC=C3)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = C₆H₅;R² = H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "C3(=CC=CC=C3)C1=NN(C(=O)[C@@H]2CC(C4=CC=CC=C4)=N[C@H]2C4=CC=CC=C4)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1d",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=Me;R²=H\nN-Acylpyrazole",
+                "SMILES": "CC1=NN(C(=O)/C=C/C2=CC=CC=C2)C([H])=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=Me;R²=H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess determined by HPLC analysis on chiral stationary phase",
+                "SMILES": "CC1=NN(C(=O)[C@@H]2CC(C3=CC=CC=C3)=N[C@H]2C3=CC=CC=C3)C([H])=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1e",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=4-FC₆H₄;R²=H\nN-Acylpyrazole",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N1N=C(C2=CC=C(F)C=C2)C=C1[H]"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.125 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "vinyl azide",
+                "SMILES": "C1=CC=CC=C1C(N=[N+]=[N-])=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹=4-FC₆H₄;R²=H\nOnly one diastereoisomer observed judged by NMR and enantiomeric excess.determined by HPLC analysis on chiral stationary phasse.",
+                "SMILES": "C4=CC=CC=C4C1=N[C@@H](C4=CC=CC=C4)[C@H](C(=O)N2N=C(C3=CC=C(F)C=C3)C=C2[H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4.0 mol%",
+                        "Idt": "Λ-RhS",
+                        "other_info": "M = Rh",
+                        "SMILES": "CC(C)(C)C1=CC=C2SC3=N(->[Rh+]4(<-N#CC)(<-N#CC)(<-N5=C(SC6=CC=C(C(C)(C)C)C=C65)C5=CC=CC=C54)C4=CC=CC=C43)C2=C1.F[P-](F)(F)(F)(F)F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CDCl₃",
+                        "ratio": "",
+                        "amount": "0.1 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "r.t.",
+                "light_condition": "blue LEDs (24 W)",
+                "atmosphere": "nitrogen",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "12_2_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

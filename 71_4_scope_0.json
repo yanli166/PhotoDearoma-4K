@@ -1,0 +1,619 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1bg",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O1C(C)(C)C(C)(C)OB1C(B1OC(C(C)(C)O1)(C)C)(CC#C)CC(C2=CC=CC=C2)=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "61",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:7.7",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C1(B2OC(C(C)(C)O2)(C)C)CC(C3=CC=CC=C3)(C)C1C#C"
+            },
+            {
+                "Idt": "61'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C1(B2OC(C(C)(C)O2)(C)C)CC(C)(C3=CC=CC=C3)C1C#C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCF₃",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1bh",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O1C(C)(C)C(C)(C)OB1C(B1OC(C(C)(C)O1)(C)C)(CC=C)CC(C2=CC=CC=C2)=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "62",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "55%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:2",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C1(B2OC(C(C)(C)O2)(C)C)CC(C3=CC=CC=C3)(C)C1C=C"
+            },
+            {
+                "Idt": "62'",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C1(B2OC(C(C)(C)O2)(C)C)CC(C)(C3=CC=CC=C3)C1C=C"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "2 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "PhCF₃",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "9 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs ",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1az",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "54",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.1",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=CC=C1"
+            },
+            {
+                "Idt": "54‘",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol %",
+                        "Idt": "Ir-F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 × 30 W 450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1ba",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=C(OC(F)(F)F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "55",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.2",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=C(OC(F)(F)F)C=C1"
+            },
+            {
+                "Idt": "55'",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=C(OC(F)(F)F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol%",
+                        "Idt": "Ir-F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1bb",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=C(C(F)(F)F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "56",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "64%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=C(C(F)(F)F)C=C1"
+            },
+            {
+                "Idt": "56'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=C(C(F)(F)F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "4 mol%",
+                        "Idt": "Ir-F"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1bc",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=C(F)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "57",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "68%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.7",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=C(F)C=C1"
+            },
+            {
+                "Idt": "57'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=C(F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "4 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1bd",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=C(Cl)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "58",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.4",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=C(Cl)C=C1"
+            },
+            {
+                "Idt": "58‘",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "4 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1be",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=C(C#N)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "59",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1.7",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=C(C#N)C=C1"
+            },
+            {
+                "Idt": "59’",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=C(C#N)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "4 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": "0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs with a cooling fan",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1bf",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "O2C(C)(C)C(C)(C)OB2C(B2OC(C(C)(C)O2)(C)C)(CC(C3=CC=CC=C3)=C)CC1=CC=C(C(OC)=O)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "60",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "51%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "2.2:1",
+                "other_info": "the product of two isomers could be separated through column chromatography in most cases",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C4=CC=CC=C4)(C)C1C1=CC=C(C(OC)=O)C=C1"
+            },
+            {
+                "Idt": "60'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1(B3OC(C(C)(C)O3)(C)C)CC(C)(C4=CC=CC=C4)C1C1=CC=C(C(OC)=O)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Ir-F",
+                        "amount": "4 mol%",
+                        "Idt": ""
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "MeCN",
+                        "ratio": "",
+                        "amount": " 0.1 M;2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "RT",
+                "light_condition": "4 x 30 W 450 nm blue LEDs",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "71_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

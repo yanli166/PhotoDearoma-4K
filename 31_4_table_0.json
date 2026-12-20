@@ -1,0 +1,684 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "95%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0:1",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]\n",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0: 1.\n",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30°C",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0: 1",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": " 1.1:1 to 2.0: 1",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n",
+                        "other_info": "THF = tetrahydrofuran."
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs (λₘₐₓ= 455 nm)\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0: 1.\n",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₃CN",
+                        "ratio": "\n",
+                        "amount": "0.1 M;1.0 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs (455 nm)\n",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0: 1",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n",
+                        "other_info": "DMF = dimethyl formamide."
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs ( 455 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0:1",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "H₂O",
+                        "amount": "1%"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs ( 455 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0:1",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "0.75 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "blue LEDs (455 nm)",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "4a",
+                "content": "",
+                "amount": "0.10 mmol\n",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3/C=C/C(=O)N(C(C2=CC=C(OC)C=C2))C(=O)C1=CC=CC=N1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "5a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.1:1 to 2.0: 1.\n",
+                "other_info": "Yield was determined by crude ¹H NMR analysis with CH₂Br₂ as internal standard.\n[4+2]",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC3(N=C2)C(=O)N(C(C6=CC=C(OC)C=C6))C(=O)C13[H]"
+            },
+            {
+                "other_info": "[2+2]\nnot observed",
+                "SMILES": "C5=CC=CC=C5C1C2C=CC=NC23C(=O)N(C(C4=CC=C(OC)C=C4))C(=O)C13"
+            },
+            {
+                "other_info": "[3+2]\nnot observed",
+                "SMILES": "C6=CC=CC=C6C1C2C3C=NC4(C(=O)N(C(C5=CC=C(OC)C=C5))C(=O)C14)C32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]@polymer",
+                        "amount": "1.5 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "acetone",
+                        "ratio": "",
+                        "amount": "0.1 M;1.0 mL\n"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "5 h",
+                "reaction_temperature": "25 to 30 °C",
+                "light_condition": "In the dark",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "31_4_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

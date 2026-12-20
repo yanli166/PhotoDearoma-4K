@@ -1,0 +1,1737 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC2=C(C=C1)N(C(=O)CC([H])([H])/C=C/[H])C=C2C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "15",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "89% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "＞20:1 ",
+                "SMILES": "N#CC1=CC=C2C(=C1)[C@@]1(/C=C/C(OCC)=O)C[C@H]3CCC(=O)N2[C@H]31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil  400 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC3=CC=C(C=C3)S(=O)(=O)OC1=CC2=C(C=C1)N(C(=O)CC([H])([H])/C=C/[H])C=C2C([H])=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "16",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC5=CC=C(C=C5)S(=O)(=O)OC1=CC=C2C(=C1)[C@@]1(/C=C/C(OCC)=O)C[C@H]3CCC(=O)N2[C@H]31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC(F)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "17",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC=C(F)C=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "O3C(C)(C)C(C)(C)OB3C1=CC=C2C(=C1)C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "18",
+                "content": "",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "O5C(C)(C)C(C)(C)OB5C1=CC=C2C(=C1)[C@@]1(/C=C/C(OCC)=O)C[C@H]3CCC(=O)N2[C@H]31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC2=C(C=C1)C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "19",
+                "content": "",
+                "yield_ratio": "69%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC1=CC=C2C(=C1)N1C(=O)CC[C@@H]3C[C@@]2(/C=C/C(OCC)=O)[C@@H]31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "Idt": "",
+                        "amount": "2.5 equiv.",
+                        "other_info": "",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t."
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC2=C(C=C1)C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "20",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC(C(=O)OC)=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "2d",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "FC(F)(F)C1=CC2=C(C=C1)C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "21",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC(C(F)(F)F)=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 400 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=C(Br)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "22",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC(Br)=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=C(F)C=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "23",
+                "content": "",
+                "yield_ratio": "44%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC(F)=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=C2C(=CC=C1)C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "24",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "88%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC1=C2C(=CC=C1)[C@@]1(/C=C/C(OCC)=O)C[C@H]3CCC(=O)N2[C@H]31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "Idt": "",
+                        "amount": "2.5 equiv.",
+                        "other_info": "",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t."
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C(Cl)=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "25",
+                "content": "",
+                "yield_ratio": "46%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "72%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=C(Cl)C=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "2d",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 400 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "Idt": "",
+                        "amount": "2.5 equiv.",
+                        "other_info": "",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t."
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "26",
+                "content": "",
+                "yield_ratio": "40%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCCC(=O)N(C4=CC=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)(/C=C/[H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "27",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@]12C[C@@H]3[C@H]1N(C(=O)CC3(C)C)C1=CC=CC=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "2d",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "Idt": "",
+                        "amount": "2.5 equiv.",
+                        "other_info": "",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t."
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "28",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "75%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "9:1",
+                "SMILES": "CCOC(=O)/C=C/[C@]12C3=CC=CC=C3N3C(=O)CC[C@H]([C@H]1C)[C@@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "3 h",
+                "reaction_temperature": "0 °C",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC=CC=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "10",
+                "content": "",
+                "yield_ratio": "77%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CC1=C2C(=CC=C1)N1C(=O)CC[C@@H]3C[C@@]2(/C=C/C(OCC)=O)[C@@H]31"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "2d",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": " Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC=C2Br"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "11",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC=CC(Br)=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC=C2F"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "12",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=C1C(F)=CC=C4)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "amount": "2.5 equiv.",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "N#CC1=CC=CC2=C1C(C([H])=O)=CN2C(=O)CC([H])([H])/C=C/[H]"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "13",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "82%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "N#CC1=C2C(=CC=C1)N1C(=O)CC[C@@H]3C[C@@]2(/C=C/C(OCC)=O)[C@@H]31"
+            },
+            {
+                "Idt": "2d",
+                "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "2d",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃/PhCl",
+                        "ratio": "1:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 400 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2.5 equiv.",
+                        "SMILES": "CCOC(=O)C=P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "[H]/C=C/C([H])([H])CC(=O)N1C=C(C([H])=O)C2=C1C=CC(Br)=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "14",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "88%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">20:1",
+                "SMILES": "CCOC(=O)/C=C/[C@@]12C[C@H]3CCC(=O)N(C4=CC=C(Br)C=C41)[C@H]32"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "TFA",
+                        "amount": "2.5 equiv."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "2d",
+                        "content": "",
+                        "amount": "20 mol%",
+                        "SMILES": "C2=CC=CC=C2[C@H](N)[C@H](C2=CC=CC=C2)N1CCCC1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CHCl₃",
+                        "ratio": "",
+                        "amount": "0.25 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "6 h",
+                "reaction_temperature": "r.t.",
+                "light_condition": "Kessil 427 nm",
+                "atmosphere": "Ar",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "Idt": "",
+                        "amount": "2.5 equiv.",
+                        "other_info": "",
+                        "SMILES": "P(C1C=CC=CC=1)(C1C=CC=CC=1)(C1C=CC=CC=1)=CC(OCC)=O"
+                    }
+                ],
+                "reaction_time": "16 h",
+                "reaction_temperature": "r.t."
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "15_5_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

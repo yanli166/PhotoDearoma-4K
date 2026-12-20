@@ -1,0 +1,412 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(=O)OC"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4a-endo",
+                "content": "",
+                "yield_ratio": "99%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "74%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1.5:1 (endo:exo)",
+                "other_info": "ee:77%(under air)\nτ=0.52μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4a-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "89%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "ee:91%(under air)\nτ=0.52μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "Λ-[Ir(A)₂(B)]BArF"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_scope_1",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3b",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(=O)OCC"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4b-endo",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "65%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:1 (endo:exo)",
+                "other_info": "ee:67%(under air)\nτ=0.40μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(OCC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4b-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "81%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "ee:82%(under air)\nτ=0.40μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(OCC)=O)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "Λ-[Ir(A)₂(B)]BArF"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_scope_1",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3c",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(=O)OC(C)(C)C"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4c-endo ",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:4 (endo:exo)",
+                "other_info": "τ=2.8μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(=O)OC(C)(C)C)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4c-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "55%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "ee:77%(under air)\nτ=2.8μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(=O)OC(C)(C)C)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "Λ-[Ir(A)₂(B)]BArF"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3d",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC=CC=C1C(=O)C(=O)OC(C)(CC)CC"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4d-endo",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:5 (endo:exo)",
+                "other_info": "τ=3.1μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@](C4=CC=CC=C4)(C(=O)OC(C)(CC)CC)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4d-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "56%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "ee:77%(under air)\nτ=3.1μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C4=CC=CC=C4)(C(=O)OC(C)(CC)CC)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "Λ-[Ir(A)₂(B)]BArF"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "3e",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "C5=CC=CC=C5C(=O)C(=O)OC12CC3CC(CC(C3)C1)C2"
+            },
+            {
+                "Idt": "2",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC(C)OC1=CC2=C(C=CC=C2)NC1=O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "4e-endo",
+                "content": "",
+                "yield_ratio": "74%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "27%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "1:5 (endo:exo)",
+                "other_info": "ee:62%(under air)\nτ=3.2μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@](C8=CC=CC=C8)(C(=O)OC34CC5CC(CC(C5)C3)C4)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            },
+            {
+                "Idt": "4e-exo",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "",
+                "enantiomeric_excess": "56%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "ee=78%(under air)\nτ=3.2μs\nExcited-state lifetimes (τ) determined by time-resolved emission spectroscopy",
+                "SMILES": "CC(C)O[C@@]12O[C@@](C8=CC=CC=C8)(C(=O)OC34CC5CC(CC(C5)C3)C4)[C@]1([H])C1=C(C=CC=C1)NC2=O"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "3.5 mol%",
+                        "Idt": "Λ-[Ir(A)₂(B)]BArF"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "pentanes:CH₂Cl₂",
+                        "ratio": "2:1",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "4 h",
+                "reaction_temperature": "-78 °C",
+                "light_condition": "hv",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "36_2_scope_1",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

@@ -1,0 +1,1353 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "[H]C1=CC=C(C(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)F)C2=C1C=CC=N2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "55",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC=CN=C3C2(C(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)F)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "COC(=O)C1=CC=C(C)C2=C1N=C(C)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=COC(=O)CCCC"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "56",
+                "content": "",
+                "yield_ratio": "84%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Light blue circles represent the substitution at the vinyl ester coupling partners.",
+                "SMILES": "COC(=O)C12CC(OC(=O)CCCC)C=CC1(C)C1=CC=C(C)N=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "COC(=O)C1=CC=C(C)C2=C1N=C(C)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "C=COC(=O)C/C=C/C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "57",
+                "content": "",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Light blue circles represent the substitution at the vinyl ester coupling partners.",
+                "SMILES": "COC(=O)C12CC(OC(=O)C/C=C/C)C=CC1(C)C1=CC=C(C)N=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "COC(=O)C1=CC=C(C)C2=C1N=C(C)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(C)(C)C1=CC=C(CC(=O)OC=C)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "58",
+                "content": "",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "92:8",
+                "other_info": "Light blue circles represent the substitution at the vinyl ester coupling partners.",
+                "SMILES": "COC(=O)C12CC(OC(=O)CC3=CC=C(C(C)(C)C)C=C3)C=CC1(C)C1=CC=C(C)N=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines",
+                "SMILES": "COC(=O)C1=CC=C(C)C2=C1N=C(C)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes\n",
+                "SMILES": "C=COC(=O)CCCCCC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "59",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "in 1,4-dioxane",
+                "SMILES": "COC(=O)C12CC(OC(=O)CCCCCC(=O)OC=C)C=CC1(C)C1=CC=C(C)N=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Me\nquinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC1=CC=C(C(=O)OC)C2=C1C=CC=N2"
+            },
+            {
+                "other_info": "alkenes",
+                "amount": "1.0 mmol",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "4",
+                "yield_ratio": "97%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "R² = Me\nAc, acetyl\n",
+                "SMILES": "CC(=O)OC1C=CC2(C)C3=CC=CN=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv.;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP",
+                        "Idt": "[Ir-F]"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ= 450 nm)",
+                "atmosphere": "argon",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": "4, R² = Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = CF₃\nquinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "FC(F)(F)C1=CC=C(C(=O)OC)C2=C1C=CC=N2"
+            },
+            {
+                "other_info": "alkenes",
+                "amount": "1.0 mmol",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "44",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "R² = CF₃\nAc, acetyl ",
+                "SMILES": "CC(=O)OC1C=CC2(C(F)(F)F)C3=CC=CN=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl   ",
+                        "amount": "2 equiv.;4 M;0.4 mmol  ",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP ",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h ",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ= 450 nm) ",
+                "atmosphere": "argon     ",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "1",
+            "ref_info": "44, R² = CF₃"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Cl\nquinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.\n\n",
+                "SMILES": "COC(=O)C1=CC=C(Cl)C2=C1N=CC=C2"
+            },
+            {
+                "other_info": "alkenes",
+                "amount": "1.0 mmol",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "45",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "R² = Cl\nAc, acetyl",
+                "SMILES": "CC(=O)OC1C=CC2(Cl)C3=CC=CN=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv.;4 M;0.4 mmol ",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP ",
+                        "amount": "1 ml"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h ",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ= 450 nm) ",
+                "atmosphere": "argon ",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "2",
+            "ref_info": "45, R² = Cl"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8. \nquinolines",
+                "SMILES": "COC(=O)C1=CC=C(C)C2=C1N=C(C)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "46",
+                "content": "",
+                "yield_ratio": "68%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5 d.r.",
+                "other_info": "Ac, acetyl; d.r., diastereomeric ratio. ",
+                "SMILES": "CC(=O)OC1C=CC2(C)C3=CC=C(C)N=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 euqiv.;4 M;0.4 mmol ",
+                        "other_info": "1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450m)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R¹ = 2-Me\nquinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8. ",
+                "SMILES": "COC(=O)C1=CC=C([H])C2=C1N=C(C)C=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes ",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "47",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "R¹ = 2-Me\nAc, acetyl; d.r., diastereomeric ratio. ",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC=C(C)N=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 euqiv.;4 M;0.4 mmol ",
+                        "other_info": "1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450m)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": "R¹ = 2-Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nR¹ = 3-Me\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "COC(=O)C1=CC=C([H])C2=C1N=CC(C)=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes\n",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "48",
+                "content": "",
+                "yield_ratio": "58%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "94:6",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC(C)=CN=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "Idt": "",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": "4 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "1",
+            "ref_info": "48,R¹ = 3-Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nR¹ = 4-Me\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "COC(=O)C1=CC=C([H])C2=C1N=CC=C2C"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "49",
+                "content": "",
+                "yield_ratio": "82%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "89:11",
+                "other_info": "R¹ = 4-Me\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=C(C)C=CN=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "2",
+            "ref_info": "49,R¹ = 4-Me"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nR¹ = 4-Et\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "COC(=O)C1=CC=C([H])C2=C1N=CC=C2CC"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "50",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "90:10",
+                "other_info": "R¹ = 4-Et\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=C(CC)C=CN=C3C2(C(=O)OC)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "5",
+            "rxn_id": "3",
+            "ref_info": "50,R¹ = 4-Et"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "COC(=O)C1=CC=C([H])C2=C1N=CC=C2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "51",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC=CN=C3C2(C(OC)=O)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "[H]C1=CC=C(C(=O)OCC=C)C2=C1C=CC=N2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "52",
+                "content": "",
+                "yield_ratio": "66%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC=CN=C3C2(C(=O)OCC=C)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "[H]C1=CC=C(C(=O)OCCC#C)C2=C1C=CC=N2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "53",
+                "content": "",
+                "yield_ratio": "59%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "93:7 ",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC=CN=C3C2(C(=O)OCCC#C)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "quinolines\nGreen circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "[H]C1=CC=C(C(=O)OCCC2=CC=C(Cl)C=C2)C2=C1C=CC=N2"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "alkenes",
+                "SMILES": "CC(=O)OC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "54",
+                "content": "",
+                "yield_ratio": "70%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">95:5",
+                "other_info": "Green circles highlight the formal C=C bond cleavage between C7 and C8.",
+                "SMILES": "CC(=O)OC1C=CC2([H])C3=CC=CN=C3C2(C(=O)OCCC2=CC=C(Cl)C=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HCl",
+                        "amount": "2 equiv;4 M;0.4 mmol",
+                        "other_info": "in 1,4-dioxane"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir-F]",
+                        "amount": "2 mol%",
+                        "other_info": "in HFIP"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "1 ml"
+                    },
+                    {
+                        "content": "1,4-dioxane",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "48 h",
+                "reaction_temperature": "25-30 °C",
+                "light_condition": "30 W blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "argon",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "38_5_scope_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

@@ -1,0 +1,301 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "7a",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Thiazole",
+                "SMILES": "C2=CC=CC=C2C1=NC=CS1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "C3=CC=CC=C3C12CC1(C(=O)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C5=CC=CC=C5C1=NC2([H])C3(C5=CC=CC=C5)CC(C(=O)OC)(C3)C2([H])S1"
+            },
+            {
+                "Idt": "8a'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "17%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-ray]",
+                "SMILES": "C4=CC=CC=C4/C1=N/C=C\\C2(C(=O)OC)CC(C4=CC=CC=C4)(C2)S1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(dFppy)₃",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7b",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Thiazole",
+                "SMILES": "COC1=CC=C(C2=NC=CS2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "C3=CC=CC=C3C12CC1(C(=O)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8b",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "27%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "C6=CC=CC=C6C12CC(C(=O)OC)(C1)C1([H])SC(C3=CC=C(OC)C=C3)=NC21[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(dFppy)₃",
+                        "amount": "2 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7c",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "BrC1=CC=C(C2=NC=CS2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "C3=CC=CC=C3C12CC1(C(=O)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8c",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "32%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "[X-ray]",
+                "SMILES": "C6=CC=CC=C6C12CC(C(=O)OC)(C1)C1([H])SC(C3=CC=C(Br)C=C3)=NC21[H]"
+            },
+            {
+                "Idt": "8c'",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "16%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": ""
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(dFppy)₃",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "7d",
+                "content": "",
+                "amount": "1.0 equiv;0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "Thiazole",
+                "SMILES": "C2=CC=CC=C2C(=O)C1=NC(C)=CS1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "C3=CC=CC=C3C12CC1(C(=O)OC)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8d",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "28%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "CC12N=C(C(C5=CC=CC=C5)=O)SC1([H])C1(C(=O)OC)CC2(C5=CC=CC=C5)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(dFppy)₃",
+                        "amount": "2 mol %"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "18 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "18_7_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

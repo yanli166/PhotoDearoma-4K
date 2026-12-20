@@ -1,0 +1,2361 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC1=CC(/C([H])=C/C(=O)C2=CC=CC=C2)=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "63",
+                "content": "",
+                "yield_ratio": "90%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC(C)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "COC1=CC=C(/C([H])=C/C(=O)C2=CC=CC=C2)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "64",
+                "content": "",
+                "yield_ratio": "61%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "94%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=C(OC)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "COC1=CC(/C([H])=C/C(=O)C2=CC=CC=C2)=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "65",
+                "content": "",
+                "yield_ratio": "80%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "94% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC(OC)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "COC1=CC=CC=C1/C([H])=C/C(=O)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "66",
+                "content": "",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=C(OC)C=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=C2C=CC=CC2=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "67",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC2=CC=CC=C2C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=CS1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "68",
+                "content": "",
+                "yield_ratio": "62%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=CS1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "C/C([H])=C/C(=O)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "CC(C)(C)OC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "69",
+                "content": "",
+                "yield_ratio": "49%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "87% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "C[C@]1([H])[C@@H](C(=O)C2=CC=CC=C2)C2CC3=C(C=CC=C3)[C@@]1(C(=O)OC(C)(C)C)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H5",
+                        "SMILES": "CCN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "60 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CCC/C([H])=C/C(=O)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "CC(C)(C)OC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "70",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "85% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "CCC[C@]1([H])[C@@H](C(=O)C2=CC=CC=C2)C2CC3=C(C=CC=C3)[C@@]1(C(=O)OC(C)(C)C)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H5",
+                        "SMILES": "CCN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "60 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1CC1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "CC(C)(C)OC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "71",
+                "content": "",
+                "yield_ratio": "47%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "CC(C)(C)OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1CC1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H5",
+                        "SMILES": "CCN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "60 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC(Cl)=C1)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "72",
+                "content": "",
+                "yield_ratio": "54%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC(Cl)=CC=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=C(Br)C=C1)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "73",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=C(Br)C=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC1=CC=C(C(=O)/C=C(\\[H])C2=CC=CC=C2)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "74",
+                "content": "",
+                "yield_ratio": "53%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=C(C)C=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC1=CC(C(=O)/C=C(\\[H])C2=CC=CC=C2)=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "75",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC(C)=CC=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "COC1=CC=C(C(=O)/C=C(\\[H])C2=CC=CC=C2)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "76",
+                "content": "",
+                "yield_ratio": "52%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=C(OC)C=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC(C)C1=CC2=CC[C@]3([H])[C@](C)(CCC[C@@]3(C)C(=O)OC3=CC=C(C(=O)/C=C(\\[H])C4=CC=CC=C4)C=C3)[C@@]2([H])CC1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "77",
+                "content": "",
+                "yield_ratio": "67%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "84%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=C(OC(=O)[C@]3(C)CCC[C@@]4(C)[C@@]3([H])CC=C3C=C(C(C)C)CC[C@@]34[H])C=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "1.2 equiv.",
+                        "Idt": "H12",
+                        "SMILES": "CCOC(=O)C1=C(C)NC(C)=C(C(OCC)=O)C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "40 h",
+                "reaction_temperature": "-20 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "COC1=CC(C(=O)/C=C(\\[H])C2=CC=CC=C2)=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "78",
+                "content": "",
+                "yield_ratio": "52%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC(OC)=CC=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "COC1=C(C(=O)/C=C(\\[H])C2=CC=CC=C2)C=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "79",
+                "content": "",
+                "yield_ratio": "50%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "86% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1OC)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "27",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CS1)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "80",
+                "content": "",
+                "yield_ratio": "91%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "87%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CS1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "1.2 equiv.",
+                        "Idt": "H12",
+                        "SMILES": "CCOC(=O)C1=C(C)NC(C)=C(C(OCC)=O)C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "-20 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "28",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC(C)=CC(=O)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "CCOC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "81",
+                "content": "",
+                "yield_ratio": "72%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "86%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "CC1(C)[C@@H](C(=O)C2=CC=CC=C2)C2CC3=C(C=CC=C3)[C@@]1(C(=O)OCC)N2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H5",
+                        "SMILES": "CCN(CC)C1=CC=CC=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "60 h",
+                "reaction_temperature": "-10 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "29",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "54",
+                "content": "",
+                "yield_ratio": "75%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "C/C(C(=O)C1=CC=CC=C1)=C(/[H])C1=CC=CC=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "CC(C)(C)OC(=O)C1=NC=CC2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "82",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "SMILES": "CC(C)(C)OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@](C)(C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "1.2 equiv.",
+                        "Idt": "H12",
+                        "SMILES": "CCOC(=O)C1=C(C)NC(C)=C(C(OCC)=O)C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "40 h",
+                "reaction_temperature": "-20 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "30",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "FC(F)(F)C1=CC=C(/C([H])=C/C(=O)C2=CC=CC=C2)C=C1"
+            },
+            {
+                "other_info": "R = 4-CF₃ \nisoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "55",
+                "yield_ratio": "56%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "R = 4-CF₃",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=C(C(F)(F)F)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "H18",
+                        "amount": "2 equiv.",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl)pyrazine-2,3-dicarbonitrile."
+                    },
+                    {
+                        "Idt": "C4",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": "55, R = 4-CF₃, 56% yield, 90% ee, >19:1 dr"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=CC(F)=C1"
+            },
+            {
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "56",
+                "yield_ratio": "71%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 19:1",
+                "other_info": "",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC(F)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "H18",
+                        "amount": "2 equiv.",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile."
+                    },
+                    {
+                        "Idt": "C4",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "1",
+            "ref_info": "56, R=3-F, 71%yield, 93%ee, > 19:1dr"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=C(Cl)C=C1"
+            },
+            {
+                "other_info": "R = 4-Cl\nisoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "57",
+                "yield_ratio": "85%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": " >19:1",
+                "other_info": "R = 4-Cl",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=C(Cl)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "Idt": "H18",
+                        "amount": "2 equiv.",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "",
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl)pyrazine-2,3-dicarbonitrile."
+                    },
+                    {
+                        "Idt": "C4",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "2",
+            "ref_info": "57, R = 4-Cl, 85% yield, 91% ee, > 19:1 dr"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=CC(Cl)=C1"
+            },
+            {
+                "other_info": "R = 3-Cl\nisoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "58",
+                "yield_ratio": "81%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "91%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "other_info": "R = 3-Cl",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC(Cl)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "Idt": "H18",
+                        "amount": "2 equiv.",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl)pyrazine-2,3-dicarbonitrile."
+                    },
+                    {
+                        "Idt": "C4",
+                        "amount": "20 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "3",
+            "ref_info": "58, R = 3-Cl, 81% yield, 91% ee. >19:1 dr"
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=C(Br)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "59",
+                "content": "",
+                "yield_ratio": "63%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=C(Br)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl)pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "[H]/C(=C\\C(=O)C1=CC=CC=C1)C1=CC=CC(Br)=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "60",
+                "content": "",
+                "yield_ratio": "64%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "90% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC(Br)=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC(C)[C@H]1CC[C@H](C)CC1OC(=O)C1=CC=C(/C([H])=C/C(=O)C2=CC=CC=C2)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "61",
+                "content": "",
+                "yield_ratio": "83%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "92% ",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1 ",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=C(C(=O)OC2C[C@@H](C)CC[C@@H]2C(C)C)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "1.2 equiv.",
+                        "Idt": "H12",
+                        "SMILES": "CCOC(=O)C1=C(C)NC(C)=C(C(OCC)=O)C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "10 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "-20 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "enones",
+                "SMILES": "CC1=CC=C(/C([H])=C/C(=O)C2=CC=CC=C2)C=C1"
+            },
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "isoquinolines",
+                "SMILES": "COC1=C(OC(=O)C2=NC=CC3=C2C=CC=C3)C=CC=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "62",
+                "content": "",
+                "yield_ratio": "74%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "93%",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": ">19:1",
+                "SMILES": "COC1=CC=CC=C1OC(=O)[C@@]12NC(CC3=C1C=CC=C3)[C@H](C(=O)C1=CC=CC=C1)[C@@]2([H])C1=CC=C(C)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "",
+                        "amount": "2 equiv.",
+                        "Idt": "H18",
+                        "SMILES": "ClC1=CC=C(N2CCCC2)C=C1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DPZ",
+                        "amount": "1 mol%",
+                        "other_info": "DPZ = 5,6-bis(5-methoxythiophen-2-yl) pyrazine-2,3-dicarbonitrile. "
+                    },
+                    {
+                        "content": "",
+                        "amount": "20 mol%",
+                        "Idt": "C4"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "THF",
+                        "ratio": "",
+                        "amount": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "20 h",
+                "reaction_temperature": "-40 °C",
+                "light_condition": "3 W Blue LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.20 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "87_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

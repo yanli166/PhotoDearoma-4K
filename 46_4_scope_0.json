@@ -1,0 +1,416 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "52",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "56",
+                "content": "",
+                "yield_ratio": "32%/10%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "3:1",
+                "diastereomeric_ratio": "5:1/1.2:1",
+                "other_info": "8- to-5 pdt\nvalues of dr, rr, arnd E/Z were determined by NMR analysis of the unpurified reaction mixture.",
+                "SMILES": "CC(C)C/C([H])=C1/C2C=CC(C)(C3=C2N=CC=C3)C1(CC(C)C)[H]"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "SMILES": "CC(C)CC=C=CCC(C)C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_4_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "52",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "57",
+                "content": "",
+                "yield_ratio": "63%/34%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": ">20:1",
+                "diastereomeric_ratio": "2:1",
+                "other_info": "8- to-5 pdt\nvalues of dr, rr, arnd E/Z were determined by NMR analysis of the unpurified reaction mixture.",
+                "SMILES": "CC12C=CC(/C3=C(\\[H])CCCCCCC31[H])C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "SMILES": "C1=CCCCCCCC=1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_4_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "52",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "58",
+                "content": "",
+                "yield_ratio": "93%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "5:1",
+                "other_info": "8- to-5 pdt\nvalues of dr, rr, arnd E/Z were determined by NMR analysis of the unpurified reaction mixture.\nCombined yield of both diastereomers. Average of two runs.",
+                "SMILES": "CC1([H])C(=C2CCCCC2)C2C=CC1(C)C1=C2N=CC=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "SMILES": "CC=C=C1CCCCC1"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_4_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "52",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "53",
+                "content": "",
+                "yield_ratio": "51%/14%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "5:1",
+                "diastereomeric_ratio": "",
+                "other_info": "values of dr, rr, arnd E/Z were determined by NMR analysis of the unpurified reaction mixture.\n8- to-5 pdt",
+                "SMILES": "C5CCCCC5/C([H])=C1\\CC2(C)C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "SMILES": "C1CCCCC1C=C=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "52",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "54",
+                "content": "",
+                "yield_ratio": "55%/37%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "1.8:1",
+                "diastereomeric_ratio": "",
+                "other_info": "8- to-5 pdt\nvalues of dr, rr, arnd E/Z were determined by NMR analysis of the unpurified reaction mixture.",
+                "SMILES": "C5=CC=CC=C5/C(C)=C1\\CC2(C)C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "SMILES": "C1=CC=CC=C1C(C)=C=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "52",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CC1=CC=CC2=C1C=CC=N2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "55",
+                "content": "",
+                "yield_ratio": "96%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": ">20:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "8- to-5 pdt\nvalues of dr, rr, arnd E/Z were determined by NMR analysis of the unpurified reaction mixture.",
+                "SMILES": "CC(C)=C1CC2(C)C=CC1C1=C2C=CC=N1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "BF₃·OEt₂",
+                        "amount": "1.25 eq."
+                    },
+                    {
+                        "SMILES": "CC(C)=C=C"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "[Ir(dFCF₃ppy)₂dtbbpy]PF₆",
+                        "amount": "1 mol%"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DCM",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LED",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.25 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "46_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

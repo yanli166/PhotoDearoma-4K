@@ -1,0 +1,645 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "87%",
+                "isolated_yield": "80%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%):Determined by ultra performance liquid chromatography (UPLC) with benzonitrile as internal standard. ",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu   ",
+                        "amount": "1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL  ",
+                        "amount": "10 mol%",
+                        "other_info": "R = ᵗBu",
+                        "SMILES": "CC(C)(C)C1=CC2=C(C=C1)C(C1=C(O)C(C(C)(C)C)=CC3=C1C=CC(C(C)(C)C)=C3)=C(O)C(C(C)(C)C)=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "52%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%):Determined by ultra performance liquid chromatography (UPLC) with benzonitrile as internal standard. ",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu ",
+                        "amount": "1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "BINOL",
+                        "amount": "10 mol%",
+                        "other_info": "R = H",
+                        "SMILES": "[H]C1=CC2=C(C=C1)C(C1=C(O)C([H])=CC3=C1C=CC([H])=C3)=C(O)C([H])=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "55%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu  ",
+                        "amount": "1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "DBPP",
+                        "amount": "10 mol%",
+                        "SMILES": "CC(C)(C)C1=C(O)C(C(C)(C)C)=CC(C2=CC=CC=C2)=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "17%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu  ",
+                        "amount": "1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "4CzIPN",
+                        "amount": "2 mol%",
+                        "other_info": "Cz = carbazolyl",
+                        "SMILES": "N(1C2C=CC=CC=2C3C=CC=CC=31)C1=C(N(1C2C=CC=CC=2C3C=CC=CC=31))C(C#N)=C(N(1C2C=CC=CC=2C3C=CC=CC=31))C(C#N)=C1N(1C2C=CC=CC=2C3C=CC=CC=31)"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "6%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu   ",
+                        "amount": " 1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "fac-Ir(ppy)₃",
+                        "amount": "2 mol%",
+                        "other_info": "ppy = 2-phenylpyridine",
+                        "SMILES": "C1=CC2C3=CC=CC=N3->[Ir]34(C=2C=C1)(C1=CC=CC=C1C1=N->3C=CC=C1)C1=C(C2=CC=CC=N->42)C=CC=C1"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "73%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu   ",
+                        "amount": "1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL ",
+                        "amount": "2 mol%",
+                        "other_info": "R = ᵗBu",
+                        "SMILES": "CC(C)(C)C1=CC2=C(C=C1)C(C1=C(O)C(C(C)(C)C)=CC3=C1C=CC(C(C)(C)C)=C3)=C(O)C(C(C)(C)C)=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "11%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu    ",
+                        "amount": "1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": "",
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": ""
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "N.D.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL   ",
+                        "amount": "10 mol%",
+                        "other_info": "R = ᵗBu",
+                        "SMILES": "CC(C)(C)C1=CC2=C(C=C1)C(C1=C(O)C(C(C)(C)C)=CC3=C1C=CC(C(C)(C)C)=C3)=C(O)C(C(C)(C)C)=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "30 W 395 nm LEDs",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "0.2 mmol",
+                "diastereomeric_ratio": null,
+                "SMILES": "C1=CC2=C(C=C1)OC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "(NHBoc)₂",
+                "amount": "1.0 mmol",
+                "diastereomeric_ratio": null
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3aa",
+                "content": "",
+                "yield_ratio": "N.D.",
+                "isolated_yield": "",
+                "enantiomeric_excess": null,
+                "regioisomeric_ratio": null,
+                "enantiomeric_ratio": null,
+                "alkene_configuration": null,
+                "diastereomeric_ratio": null,
+                "other_info": "Yield of 3aa (%): determined by ultra-performance liquid chromatography (UPLC) with benzonitrile as internal standard.",
+                "SMILES": "CC(C)(C)OC(=O)NNC(=O)OC(C)(C)CC1COC2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "KOᵗBu   ",
+                        "amount": " 1.5 equiv.;0.3 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "3,3',6,6'-ᵗBu₄-BINOL   ",
+                        "amount": "10 mol%",
+                        "other_info": "R = ᵗBu",
+                        "SMILES": "CC(C)(C)C1=CC2=C(C=C1)C(C1=C(O)C(C(C)(C)C)=CC3=C1C=CC(C(C)(C)C)=C3)=C(O)C(C(C)(C)C)=C2"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": null,
+                        "amount": "3.5 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "36 h",
+                "reaction_temperature": "R.T.",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "76_1_table_1",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

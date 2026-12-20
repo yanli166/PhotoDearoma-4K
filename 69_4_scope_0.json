@@ -1,0 +1,1261 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1W",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "COC1=CC=C2CCCC2=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Wt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "52%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC3=C(C=C12)CCC3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1X",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "COC1=C(C)C=C(O[Si](C(C)C)(C(C)C)C(C)C)C=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Xt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "35%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "13:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC(C)=C(OC)C=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1Y",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "COC1=CC(OC)=C(OC)C=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Yt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "57%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC(OC)=C(OC)C=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1Z",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "ClC1=CC(OC)=CC(OC)=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Zt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "20%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "10:1",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC(OC)=CC(Cl)=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1V-3",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC=C2OCOC2=C1"
+            },
+            {
+                "Idt": "2u",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C2=CC=C(C)C=C2)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Vu",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "CC1=CC=C([C@]23C[C@](C(=O)C4=CC=C(O)C=C4)(C2)C2=CC4=C(C=C23)OCO4)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1V-3",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC=C2OCOC2=C1"
+            },
+            {
+                "Idt": "2v",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C2=CC=C(F)C=C2)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Vv",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "O=C(C1=CC=C(O)C=C1)[C@]12C[C@](C3=CC=C(F)C=C3)(C1)C1=CC3=C(C=C12)OCO3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(OC)=CC(C)=C1"
+            },
+            {
+                "Idt": "2f",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "O=C(C1=CC=C2C=CC=CC2=C1)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Tf",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R³ = R⁴ ",
+                "SMILES": "CC1=CC(C)=C2C(=C1)[C@]1(C(=O)C3=CC=C4C=CC=CC4=C3)C[C@@]2(C2=CC=CC=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(OC)=CC(C)=C1"
+            },
+            {
+                "Idt": "2g",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "O=C(C1=CC=CC=C1)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Tg",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "49%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R³ = R⁴",
+                "SMILES": "CC1=CC(C)=C2C(=C1)[C@]1(C(=O)C3=CC=CC=C3)C[C@@]2(C2=CC=CC=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(OC)=CC(C)=C1"
+            },
+            {
+                "Idt": "2h",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "COC1=CC=C(C(=O)C23CC2(C2=CC=CC=C2)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Th",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "41%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R³ = R⁴",
+                "SMILES": "COC1=CC=C(C(=O)[C@]23C[C@](C4=CC=CC=C4)(C2)C2=C(C)C=C(C)C=C23)C=C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(OC)=CC(C)=C1"
+            },
+            {
+                "Idt": "2l",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "O=C(C1=CC2=C(C=C1)OCO2)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Tl",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R³ = R⁴",
+                "SMILES": "CC1=CC(C)=C2C(=C1)[C@]1(C(=O)C3=CC=C4OCOC4=C3)C[C@@]2(C2=CC=CC=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(OC)=CC(C)=C1"
+            },
+            {
+                "Idt": "2o",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CCCCC(=O)C12CC1(C1=CC=CC=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3To",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "30%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R³ = R⁴",
+                "SMILES": "CCCCC(=O)[C@]12C[C@](C3=CC=CC=C3)(C1)C1=C(C)C=C(C)C=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(C)=CC(OC)=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Tt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "72%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC(C)=CC(C)=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1T-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC1=CC(C)=CC(O)=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Tt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "81%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC(C)=CC(C)=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1U",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CCC1=CC(CC)=CC(O)=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ut",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "83%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C6=CC=CC=C6[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC(CC)=CC(CC)=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1V-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "COC1=CC=C2OCOC2=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Vt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "73%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC3=C(C=C12)OCO3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1V-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "OC1=CC=C2OCOC2=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Vt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "47%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC3=C(C=C12)OCO3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1V-3",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "phenol derivative",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC=C2OCOC2=C1"
+            },
+            {
+                "Idt": "2t",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "BCB",
+                "SMILES": "CC(C)(C)OC1=CC=C(C(=O)C23CC2(C4=CC=CC=C4)C3)C=C1"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Vt",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "63%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R⁴ = 4-OHC₆H₄",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC=C(O)C=C3)(C1)C1=CC3=C(C=C12)OCO3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "HOTf",
+                        "amount": "1 equiv.;0.20 mmol"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "rt",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_4_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

@@ -1,0 +1,716 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "77%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Ir-F",
+                        "other_info": "photocatalyst"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "<5%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "69%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "5 mol%",
+                        "Idt": "TXT",
+                        "other_info": "photocatalyst"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 405 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "86%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "1.0 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Ir-F",
+                        "other_info": "photocatalyst"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1.5 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "76%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "1.0 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Ir-F",
+                        "other_info": "photocatalyst"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "60%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "1.0 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Ir-F",
+                        "other_info": "photocatalyst"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "92%",
+                "isolated_yield": "89%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "0.5 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2 mol%",
+                        "Idt": "Ir-F",
+                        "other_info": "photocatalyst"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "43%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "1.0 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "15%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "p-TsOH·H₂O",
+                        "amount": "1.0 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "light_condition": "blue LEDs (λₘₐₓ = 450 nm)",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "2.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC1=CC2=C(C=CC=N2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "1.0 equiv",
+                "diastereomeric_ratio": "",
+                "SMILES": "CON(C)C(=O)C12CC1C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3a",
+                "content": "",
+                "yield_ratio": "n.d.",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields were determined by ¹H NMR spectroscopy using CH₂Br₂ as the internal standard.",
+                "SMILES": "[H]C12C3=C(C=CC1(OC)C1(C(=O)N(C)OC)CC2C1)C=CC=N3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "Sc(OTf)₃",
+                        "amount": "1.0 equiv",
+                        "other_info": "additive"
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "CH₂Cl₂",
+                        "ratio": "",
+                        "amount": "0.05 M"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "overnight",
+                "reaction_temperature": "rt",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": "0.10 mmol",
+                "light_condition": "in the absence of light"
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "42_1_table_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

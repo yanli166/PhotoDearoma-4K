@@ -1,0 +1,1663 @@
+[
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1I",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=CC(C)=C2"
+            },
+            {
+                "Idt": "2k",
+                "amount": "0.20 mmol",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3Ik",
+                "yield_ratio": "",
+                "isolated_yield": "94%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=CC=C3C=CC(C)=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "10",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1J-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=CC(Br)=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Jk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "73%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=CC=C3C=CC(Br)=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "11",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1K-1",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C(Br)=C1"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Kk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "73%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=CC(Br)=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "12",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1L",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C=C1C"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Lk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "84%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=C(C)C=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "13",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1M",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=CC=C2)C2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Mk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "89%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "C8=CC=CC=C8[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=C3C=CC=CC3=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "14",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1N",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C3C=CC=CC3=CC=C2C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthy  \nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Na",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = H, Ar = 2-naphthy  \n",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC4=C(C=CC=C4)C3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "15",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "16",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1A-4",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "C3=CC=CC=C3COC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Aa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "48%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "17",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1O",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=CC(CC(OC)=O)=C2"
+            },
+            {
+                "Idt": "2a",
+                "amount": "0.20 mmol",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3Oa",
+                "yield_ratio": "",
+                "isolated_yield": "75%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "COC(=O)CC1=CC2=C3C(=CC=C2C=C1)[C@]1(C(=O)C2=CC4=C(C=CC=C4)C=C2)C[C@@]3([H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "18",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1P",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=C(B3OC(C(C)(C)O3)(C)C)C=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Pa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "65%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "O8C(C)(C)C(C)(C)OB8C1=CC2=CC=C3C(=C2C=C1)[C@]1([H])C[C@@]3(C(=O)C2=CC3=C(C=CC=C3)C=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "19",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1Q",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=C(C(C)=O)C=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Qa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "35%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "CC(=O)C1=CC2=CC=C3C(=C2C=C1)[C@]1([H])C[C@@]3(C(=O)C2=CC3=C(C=CC=C3)C=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "20",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1A-3",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "OC1=CC2=C(C=CC=C2)C=C1"
+            },
+            {
+                "Idt": "2f",
+                "amount": "0.20 mmol",
+                "other_info": "R² = Ph, Ar = 2-naphthyl\nBCB",
+                "SMILES": "C5=CC=CC=C5C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3Af",
+                "yield_ratio": "",
+                "isolated_yield": "54%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = Ph, Ar = 2-naphthy",
+                "SMILES": "C8=CC=CC=C8[C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "21",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1C-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=C(OC)C=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ca",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "50%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "COC1=CC2=CC=C3C(=C2C=C1)[C@]1([H])C[C@@]3(C(=O)C2=CC3=C(C=CC=C3)C=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "22",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1R",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=C(CC)C=C2"
+            },
+            {
+                "Idt": "2a",
+                "amount": "0.20 mmol",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3Ra",
+                "yield_ratio": "",
+                "isolated_yield": "85%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy",
+                "SMILES": "CCC1=CC2=CC=C3C(=C2C=C1)[C@]1([H])C[C@@]3(C(=O)C2=CC3=C(C=CC=C3)C=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "23",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1S",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=CC(OC)=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Sa",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "36%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "COC1=CC2=C3C(=CC=C2C=C1)[C@]1(C(=O)C2=CC4=C(C=CC=C4)C=C2)C[C@@]3([H])C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "24",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1J-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=C1)C=CC(Br)=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ja",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "36%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC=C3C=CC(Br)=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "25",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1K-2",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC1=CC2=C(C=CC=C2)C(Br)=C1"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = H, Ar = 2-naphthyl\nBCB",
+                "SMILES": "[H]C12CC1(C(=O)C1=CC3=C(C=CC=C3)C=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Ka",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "43%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthols and their methyl ethers\nR² = H, Ar = 2-naphthy\n",
+                "SMILES": "[H][C@]12C[C@](C(=O)C3=CC4=C(C=CC=C4)C=C3)(C1)C1=CC(Br)=C3C=CC=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "In(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol\n"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "26",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1B",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC1=CC2=C(C=C1)C=C(O[Si](C(C)C)(C(C)C)C(C)C)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Bk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "90%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "CC1=CC2=CC=C3C(=C2C=C1)[C@]1(C7=CC=CC=C7)C[C@@]3(C(=O)C2=CC(C(F)(F)F)=CC(C(F)(F)F)=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1C-1",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=C(OC)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "amount": "0.20 mmol",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3Ck",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃",
+                "SMILES": "COC1=CC2=CC=C3C(=C2C=C1)[C@]1(C7=CC=CC=C7)C[C@@]3(C(=O)C2=CC(C(F)(F)F)=CC(C(F)(F)F)=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1D",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=C(F)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB\n",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Dk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "93%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=CC=C3C=C(F)C=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "content": "",
+                "Idt": "1E",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "CC(C)[Si](C(C)C)(C(C)C)OC1=CC2=C(C=C1)C=C(Cl)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "amount": "0.20 mmol",
+                "other_info": "R² = Ph, Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "content": "",
+                "Idt": "3Ek",
+                "yield_ratio": "",
+                "isolated_yield": "74%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph, Ar = 3,5-diCF₃C₆H₃",
+                "SMILES": "C7=CC=CC=C7[C@]12C[C@](C(=O)C3=CC(C(F)(F)F)=CC(C(F)(F)F)=C3)(C1)C1=CC=C3C=C(Cl)C=CC3=C12"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "description": "",
+                "PH": "",
+                "speed": "",
+                "vacuum_condition": "",
+                "cooling_heating_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1F",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "N#CC1=CC2=C(C=C1)C=C(O[Si](C(C)C)(C(C)C)C(C)C)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Fk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "73%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "N#CC1=CC2=CC=C3C(=C2C=C1)[C@]1(C7=CC=CC=C7)C[C@@]3(C(=O)C2=CC(C(F)(F)F)=CC(C(F)(F)F)=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "7",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1G",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "COC(=O)C1=CC2=C(C=C1)C=C(O[Si](C(C)C)(C(C)C)C(C)C)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Gk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "94%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "COC(=O)C1=CC2=CC=C3C(=C2C=C1)[C@]1(C7=CC=CC=C7)C[C@@]3(C(=O)C2=CC(C(F)(F)F)=CC(C(F)(F)F)=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "8",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1H",
+                "content": "",
+                "amount": "0.6 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "naphtholic ether",
+                "SMILES": "O=CC1=CC2=C(C=C1)C=C(O[Si](C(C)C)(C(C)C)C(C)C)C=C2"
+            },
+            {
+                "Idt": "2k",
+                "content": "",
+                "amount": "0.20 mmol",
+                "diastereomeric_ratio": "",
+                "other_info": "R² = Ph,Ar = 3,5-diCF₃C₆H₃\nBCB",
+                "SMILES": "C4=CC=CC=C4C12CC1(C(=O)C1=CC(C(F)(F)F)=CC(C(F)(F)F)=C1)C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "3Hk",
+                "content": "",
+                "yield_ratio": "",
+                "isolated_yield": "69%",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Naphthol silyl ethers\nR² = Ph,Ar = 3,5-diCF₃C₆H₃\n",
+                "SMILES": "O=CC1=CC2=CC=C3C(=C2C=C1)[C@]1(C7=CC=CC=C7)C[C@@]3(C(=O)C2=CC(C(F)(F)F)=CC(C(F)(F)F)=C2)C1"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [
+                    {
+                        "content": "Bi(OTf)₃\n",
+                        "amount": "5 mol%;0.01 mmol"
+                    }
+                ],
+                "solvents": [
+                    {
+                        "content": "HFIP",
+                        "ratio": "",
+                        "amount": "2 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "12 h",
+                "reaction_temperature": "RT",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "69_3_scope_0",
+            "entry_idx": "9",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

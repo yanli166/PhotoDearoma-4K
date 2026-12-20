@@ -1,0 +1,122 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1=C([H])C2=C(C=CC=C2)N1C(=O)CCC#C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "2a",
+                "content": "",
+                "yield_ratio": "78%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "0.70 g",
+                "SMILES": "CCOC(=O)C12C3=CC1C1=C(C=CC=C1)N2C(=O)CC3"
+            }
+        ],
+        "stages": [
+            {}
+        ],
+        "meta_info": {
+            "root_img_name": "67_7_scope_1",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=C([H])N(C(=O)CCC=C)C2=C1C=CC=C2"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6i",
+                "content": "",
+                "yield_ratio": "98%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "1.10 g",
+                "SMILES": "CCOC(=O)C12CC3CCC(=O)N(C4=C1C=CC=C4)C32"
+            }
+        ],
+        "stages": [
+            {}
+        ],
+        "meta_info": {
+            "root_img_name": "67_7_scope_1",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "CCOC(=O)C1=C([H])C2=C(C=CC(Br)=C2)N1C(=O)CCC=C"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "6p",
+                "content": "",
+                "yield_ratio": "89%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "0.89 g",
+                "SMILES": "CCOC(=O)C12C3CCC(=O)N1C1=C(C=C(Br)C=C1)C2C3"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [],
+                "catalysts": [],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "",
+                "reaction_temperature": "",
+                "light_condition": "",
+                "atmosphere": "",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": "",
+                "scale": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "67_7_scope_1",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]

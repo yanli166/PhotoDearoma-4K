@@ -1,0 +1,552 @@
+[
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ad",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C(=O)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "45%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5",
+                "other_info": "Yields and the ratio of diastereomers were determined by GC-FID or ¹H NMR.",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C1CC2([H])C3([H])C(=O)C(C1(C2CC3CC(CC1C3)C2))C4=CC=CC=C4C3(C(=O)OC)C2(C(=O)OC)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "",
+                        "Idt": "PC"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hν",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiBr",
+                        "amount": "2.0 eq."
+                    },
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (456 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_3_table_2",
+            "entry_idx": "1",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "other_info": "R = Ad",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C(=O)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and the ratio of diastereomers were determined by GC-FID or ¹H NMR",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C1CC2([H])C3([H])C(=O)C(C1(C2CC3CC(CC1C3)C2))C4=CC=CC=C4C3(C(=O)OC)C2(C(=O)OC)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃ ",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "2.0 mol%",
+                        "Idt": "PC-3",
+                        "other_info": "[Ir(dF(CF₃)ppy)₂(dtbbpy)]PF₆"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hν",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiBr",
+                        "amount": "2.0 eq."
+                    },
+                    {
+                        "content": "K₂CO₃ ",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (456 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_3_table_2",
+            "entry_idx": "2",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ad",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C(=O)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "26%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "> 95:5",
+                "other_info": "Yields and the ratio of diastereomers were determined by GC-FID or ¹H NMR",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C1CC2([H])C3([H])C(=O)C(C1(C2CC3CC(CC1C3)C2))C4=CC=CC=C4C3(C(=O)OC)C2(C(=O)OC)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "Idt": "PC"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hν",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiBr",
+                        "amount": "2.0 eq."
+                    },
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMF",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (456 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_3_table_2",
+            "entry_idx": "3",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "diastereomeric_ratio": "",
+                "other_info": "R = Ad",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C(=O)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and the ratio of diastereomers were determined by GC-FID or ¹H NMR",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C1CC2([H])C3([H])C(=O)C(C1(C2CC3CC(CC1C3)C2))C4=CC=CC=C4C3(C(=O)OC)C2(C(=O)OC)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "",
+                        "Idt": "PC"
+                    }
+                ],
+                "solvents": [],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hν",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiBr",
+                        "amount": "2.0 eq."
+                    },
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (456 nm)",
+                "atmosphere": "N₂",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_3_table_2",
+            "entry_idx": "4",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "other_info": " R = Ad",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C(=O)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and the ratio of diastereomers were determined by GC-FID or ¹H NMR",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C1CC2([H])C3([H])C(=O)C(C1(C2CC3CC(CC1C3)C2))C4=CC=CC=C4C3(C(=O)OC)C2(C(=O)OC)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "catalysts": [
+                    {
+                        "content": "",
+                        "Idt": "PC",
+                        "amount": "",
+                        "other_info": ""
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hν",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiBr",
+                        "amount": "2.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "blue LEDs (456 nm)",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_3_table_2",
+            "entry_idx": "5",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    },
+    {
+        "reactants": [
+            {
+                "Idt": "1a",
+                "content": "",
+                "amount": "",
+                "SMILES": "COC(=O)C1=CC=CC2=C1C=CC=C2"
+            },
+            {
+                "Idt": "2a",
+                "content": "",
+                "amount": "",
+                "other_info": " R = Ad",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C(=O)O"
+            }
+        ],
+        "products": [
+            {
+                "Idt": "8a",
+                "content": "",
+                "yield_ratio": "0%",
+                "isolated_yield": "",
+                "enantiomeric_excess": "",
+                "regioisomeric_ratio": "",
+                "enantiomeric_ratio": "",
+                "alkene_configuration": "",
+                "diastereomeric_ratio": "",
+                "other_info": "Yields and the ratio of diastereomers were determined by GC-FID or ¹H NMR",
+                "SMILES": "C1(C2CC3CC(CC1C3)C2)C1CC2([H])C3([H])C(=O)C(C1(C2CC3CC(CC1C3)C2))C4=CC=CC=C4C3(C(=O)OC)C2(C(=O)OC)C2=C1C=CC=C2"
+            }
+        ],
+        "stages": [
+            {
+                "reagents": [
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [
+                    {
+                        "content": "",
+                        "amount": "",
+                        "Idt": "PC"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "light_condition": "hν",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            },
+            {
+                "reagents": [
+                    {
+                        "content": "LiBr",
+                        "amount": "2.0 eq."
+                    },
+                    {
+                        "content": "K₂CO₃",
+                        "amount": "1.0 eq."
+                    }
+                ],
+                "catalysts": [],
+                "solvents": [
+                    {
+                        "content": "DMSO",
+                        "ratio": "",
+                        "amount": "1 mL"
+                    }
+                ],
+                "ligand": [],
+                "pressure": "",
+                "reaction_time": "24 h",
+                "reaction_temperature": "RT",
+                "light_condition": "In the dark",
+                "atmosphere": "air",
+                "PH": "",
+                "stir_speed": "",
+                "vacuum_condition": "",
+                "current_conditions": ""
+            }
+        ],
+        "meta_info": {
+            "root_img_name": "34_3_table_2",
+            "entry_idx": "6",
+            "rxn_id": "0",
+            "ref_info": null
+        }
+    }
+]
